@@ -38,7 +38,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-1.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Retail Sales y/y",
@@ -50,7 +51,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "MI Inflation Gauge m/m",
@@ -1282,5 +1284,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-11-29T23:51:31.419769+00:00"
 }
