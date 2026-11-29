@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-11-29T22:18:20.988020+00:00",
+  "fetched_at": "2026-11-29T22:48:04.058776+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Data Due On Monday",
+      "description": "Japan is scheduled to release a raft of data on Monday, headlining a busy day for Asia-Pacific economic activity. On tap are October figures for industrial production, retail sales, construction orders and housing starts.",
+      "date": "2026-11-29T21:35:04.055429+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-data-due-on-monday/57042"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57020"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Poised To Open Higher",
-      "description": "European stocks are set to open on a firm note on Friday despite long-term anxieties surrounding the AI trade, lingering Middle East tensions and expectations for higher-for-longer interest rates.",
-      "date": "2026-11-27T04:46:05.309773+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-poised-to-open-higher/57018"
     }
   ]
 }
