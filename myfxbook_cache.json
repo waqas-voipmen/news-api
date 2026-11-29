@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-11-29T23:33:15.659126+00:00",
+  "fetched_at": "2026-11-29T23:48:08.101413+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia May Reclaim The 1,600-Point Level",
+      "description": "The Malaysia stock market has finished higher in four straight sessions, gathering more than 40 points or 2.6 percent along the way. The Kuala Lumpur Composite Index now sits just shy of the 1,590-point plateau, and it's expected to open to the upside again on Monday.",
+      "date": "2026-11-29T22:34:08.074919+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-may-reclaim-the-1600-point-level/57047"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-set-for-weekly-gain-amid-gulf-attacks/57031"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Extend Rally As AI Jitters Ease, Metal Prices Recover",
-      "description": "European stocks surged on Friday, extending sharp gains from the previous session, led by mining and technology stocks.",
-      "date": "2026-11-27T08:30:11.049663+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-extend-rally-as-ai-jitters-ease-metal-prices-recover/57030"
     }
   ]
 }
