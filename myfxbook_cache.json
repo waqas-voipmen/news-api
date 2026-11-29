@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-29T23:03:04.529480+00:00",
+  "fetched_at": "2026-11-29T23:18:17.134450+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Industrial Output Slips 3.6% In October",
+      "description": "The value of industrial production in South Korea was down a seasonally adjusted 3.6 percent on month in October, Statistics Korea said on Monday.",
+      "date": "2026-11-29T22:10:17.116151+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-industrial-output-slips-36-in-october/57044"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Extend Winning Streak",
+      "description": "The South Korea stock market has moved higher in back-to-back trading days, rallying almost 220 points or 4.4 percent along the way. The KOSPI now sits just above the 4,915-point plateau and it's got a firm lead again for Monday's trade.",
+      "date": "2026-11-29T22:04:17.117537+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-winning-streak/57043"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/antipodean-currencies-rise-amid-risk-on-mood/57025"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Advances Against Most Majors",
-      "description": "The New Zealand dollar strengthened against most major currencies in the Asian session on Friday.",
-      "date": "2026-11-27T06:41:11.050904+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-advances-against-most-majors/57023"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Rises Against Majors",
-      "description": "The Australian dollar strengthened against other major currencies in the Asian session on Friday.",
-      "date": "2026-11-27T06:31:11.051103+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57020"
     }
   ]
 }
