@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-29T23:18:17.134450+00:00",
+  "fetched_at": "2026-11-29T23:33:15.659126+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Industrial Production Sinks 3.6% In October",
+      "description": "The value of industrial output in South Korea fell a seasonally adjusted 3.6 percent on month in October, Statistics Korea said on Monday. That missed expectations for an increase of 0.1 percent following the 9.0 percent jump in September.",
+      "date": "2026-11-29T22:28:15.643973+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-industrial-production-sinks-36-in-october/57046"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Continued Support Predicted For Japan Stock Market",
+      "description": "The Japan stock market has climbed higher in consecutive trading days, advancing almost 1,700 points or 3.2 percent in that span. The Nikkei 225 now sits just above the 58,700-point plateau and it's expected to add to its winnings again on Monday.",
+      "date": "2026-11-29T22:19:15.646371+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/continued-support-predicted-for-japan-stock-market/57045"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-extend-rally-as-ai-jitters-ease-metal-prices-recover/57030"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Asian Shares Rally On Hopes Of Policy Support",
-      "description": "Asian stocks advanced on Friday after South Korea and Beijing signaled more support to stabilize their stock markets. Tech stocks soared after recent volatility amid a market holiday on Wall Street for Thanksgiving.",
-      "date": "2026-11-27T07:48:11.049904+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-rally-on-hopes-of-policy-support/57026"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Antipodean Currencies Rise Amid Risk-On Mood",
-      "description": "The antipodean currencies such as the Australia and the New Zealand dollars strengthened against their major currencies in the Asian session on Friday, as Asian stock markets traded higher as traders return to buy semiconductor and technology stocks on stabilized sentiment over AI trade following a sharp sell-off earlier in the week. They also stepped in to pick up recently beaten-down shares.",
-      "date": "2026-11-27T07:31:11.050584+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/antipodean-currencies-rise-amid-risk-on-mood/57025"
     }
   ]
 }
