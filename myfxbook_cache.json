@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-11-30T22:03:04.726402+00:00",
+  "fetched_at": "2026-11-30T22:18:07.954862+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Advances As Fed Rate Hike Expectations Continue To Increase",
+      "description": "The U.S. Dollar value moved higher on Monday amid reinforced expectations of an increase in the U.S. interest rates next week by market participants as inflation remains well above the 2.00% target.",
+      "date": "2026-11-30T21:01:07.915689+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-advances-as-fed-rate-hike-expectations-continue-to-increase/57091"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/clariant-to-buy-ashland-for-47-bln-to-divest-adsorbents-unit-to-mti-for-957-mln/57071"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Markets Seen Opening On A Positive Note",
-      "description": "Sentiment in European stock markets is expected to remain positive on Monday amidst a strengthening recovery in the AI trade. Renewed optimism surrounding the artificial intelligence trade, improved risk appetite as well as a broad rally in global equities over the previous session is expected to cheer markets on Monday.",
-      "date": "2026-11-30T05:29:04.541124+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-markets-seen-opening-on-a-positive-note/57061"
     }
   ]
 }
