@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-30T23:33:06.702857+00:00",
+  "fetched_at": "2026-11-30T23:48:06.150432+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Win Streak May Continue For Japan Stock Market",
+      "description": "The Japan stock market has climbed higher in three consecutive trading days, advancing almost 3,050 points or 5.5 percent in that span. The Nikkei 225 now sits just above the 60,070-point plateau and it's expected to add to its winnings again on Tuesday.",
+      "date": "2026-11-30T22:46:06.141138+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-japan-stock-market/57093"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Overbought KOSPI Tipped To Open In The Green",
+      "description": "The South Korea stock market has moved higher in three straight sessions, rallying almost 525 points or 10.6 percent along the way. The KOSPI now sits just above the 5,220-point plateau and it's got a firm lead again for Tuesday's trade.",
+      "date": "2026-11-30T22:39:06.142717+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/overbought-kospi-tipped-to-open-in-the-green/57092"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-markets-surge-ahead/57073"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Falls Against Majors",
-      "description": "The New Zealand dollar weakened against other major currencies in the European session on Monday.",
-      "date": "2026-11-30T09:26:06.422214+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-falls-against-majors/57072"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Clariant To Buy Ashland For $4.7 Bln; To Divest Adsorbents Unit To MTI For $957 Mln",
-      "description": "With a view to becoming a Consumer Solutions major, Swiss specialty chemical company Clariant AG on Monday announced its definitive agreement to acquire U.S.-based additives and specialty ingredients company Ashland Inc. for $74 per share in cash, reflecting an enterprise value of around $4.7 billion. Clariant also agreed to divest its Adsorbents business to Minerals Technologies Inc. for $957 mln",
-      "date": "2026-11-30T08:47:06.422441+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/clariant-to-buy-ashland-for-47-bln-to-divest-adsorbents-unit-to-mti-for-957-mln/57071"
     }
   ]
 }
