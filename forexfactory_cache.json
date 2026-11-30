@@ -76,7 +76,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "57.0",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Company Operating Profits q/q",
@@ -1285,5 +1286,5 @@
       }
     ]
   },
-  "actuals_at": "2026-11-29T23:51:31.419769+00:00"
+  "actuals_at": "2026-11-30T00:01:48.470128+00:00"
 }
