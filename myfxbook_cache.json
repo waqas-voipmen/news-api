@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-30T00:03:07.187708+00:00",
+  "fetched_at": "2026-11-30T00:18:05.229037+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Add To Its Winnings On Monday",
+      "description": "The Singapore stock market has moved higher in consecutive trading days, improving almost 65 points or 1.3 percent in that span. The Straits Times Index now sits just shy of the 5,000-point plateau, and it's expected to break through that barrier on Monday.",
+      "date": "2026-11-29T23:04:05.221612+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-add-to-its-winnings-on-monday/57049"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Industrial Output Sinks 1.6% In October",
+      "description": "Industrial production in Japan was down a seasonally adjusted 1.6 percent on month in October, the Ministry of Economy, Trade and Industry said on Monday.",
+      "date": "2026-11-29T23:01:05.223628+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-industrial-output-sinks-16-in-october/57048"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-tumble-as-it-financials-drag/57034"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Rallies On Softer Dollar, Tech Rebound",
-      "description": "Gold prices rallied on Friday, recovering from their lowest levels since August 2025, due to a softer dollar and improving technology sentiment.",
-      "date": "2026-11-27T09:09:11.049207+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-rallies-on-softer-dollar-tech-rebound/57033"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Set For Weekly Gain Amid Gulf Attacks",
-      "description": "Oil prices traded higher on Friday and remained on track for their first weekly gain this month due to rising attacks on energy infrastructure in the Middle East and vessels transiting the Strait of Hormuz.",
-      "date": "2026-11-27T08:44:11.049404+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-set-for-weekly-gain-amid-gulf-attacks/57031"
     }
   ]
 }
