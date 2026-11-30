@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T09:18:13.006450+00:00",
+  "fetched_at": "2026-11-30T11:32:15.606855+00:00",
   "periods": {
     "week": [
       {
@@ -241,11 +241,12 @@
         "date": "2026-11-30T04:30:00-05:00",
         "impact": "Low",
         "forecast": "0.2%",
-        "previous": "0.1%",
+        "previous": "0.0%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Mortgage Approvals",
@@ -253,23 +254,25 @@
         "date": "2026-11-30T04:30:00-05:00",
         "impact": "Low",
         "forecast": "53K",
-        "previous": "53K",
+        "previous": "54K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "54K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Net Lending to Individuals m/m",
         "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
+        "date": "2026-11-30T04:32:00-05:00",
         "impact": "Low",
         "forecast": "5.6B",
-        "previous": "5.8B",
+        "previous": "5.7B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "5.9B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Italian Prelim CPI m/m",
@@ -281,7 +284,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "GDP m/m",
