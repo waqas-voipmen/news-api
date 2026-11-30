@@ -361,7 +361,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Capital Spending q/y",
@@ -1316,5 +1317,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-11-30T23:31:02.404923+00:00"
 }
