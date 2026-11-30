@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T17:33:12.822061+00:00",
+  "fetched_at": "2026-11-30T17:48:12.728114+00:00",
   "periods": {
     "week": [
       {
@@ -355,7 +355,7 @@
         "country": "JPY",
         "date": "2026-11-30T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "4.3%",
+        "forecast": "4.2%",
         "previous": "1.6%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -367,7 +367,7 @@
         "country": "GBP",
         "date": "2026-11-30T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "2.4%",
+        "forecast": "2.3%",
         "previous": "2.1%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -379,7 +379,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-3.7%",
+        "forecast": "-3.8%",
         "previous": "5.1%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -391,7 +391,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-25.2B",
+        "forecast": "-25.5B",
         "previous": "-27.2B",
         "source": "ForexFactory",
         "type": "calendar",
@@ -415,7 +415,7 @@
         "country": "CNY",
         "date": "2026-11-30T20:45:00-05:00",
         "impact": "Low",
-        "forecast": "51.5",
+        "forecast": "51.4",
         "previous": "52.0",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1255,6 +1255,18 @@
         "actual": ""
       },
       {
+        "title": "German Buba President Nagel Speaks",
+        "country": "EUR",
+        "date": "2026-12-04T09:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": ""
+      },
+      {
         "title": "Ivey PMI",
         "country": "CAD",
         "date": "2026-12-04T10:00:00-05:00",
@@ -1285,18 +1297,6 @@
         "impact": "Medium",
         "forecast": "",
         "previous": "3.7%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "actual": ""
-      },
-      {
-        "title": "German Buba President Nagel Speaks",
-        "country": "EUR",
-        "date": "2026-12-04T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
