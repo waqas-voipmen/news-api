@@ -64,7 +64,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ANZ Business Confidence",
@@ -1286,5 +1287,5 @@
       }
     ]
   },
-  "actuals_at": "2026-11-30T00:01:48.470128+00:00"
+  "actuals_at": "2026-11-30T00:02:16.854352+00:00"
 }
