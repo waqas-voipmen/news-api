@@ -219,7 +219,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "KOF Economic Barometer",
@@ -231,7 +232,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "106.1",
+        "actual_src": "forexfactory"
       },
       {
         "title": "M4 Money Supply m/m",
@@ -1294,5 +1296,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-11-30T08:00:29.581251+00:00"
 }
