@@ -323,7 +323,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "57.4",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ECB President Lagarde Speaks",
@@ -1302,5 +1303,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-11-30T14:45:14.970027+00:00"
 }
