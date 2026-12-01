@@ -683,7 +683,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "55.4",
+        "actual_src": "forexfactory"
       },
       {
         "title": "JOLTS Job Openings",
@@ -707,7 +708,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "FOMC Member Bowman Speaks",
@@ -731,7 +733,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "70.2",
+        "actual_src": "forexfactory"
       },
       {
         "title": "RCM/TIPP Economic Optimism",
@@ -1337,5 +1340,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-01T15:00:50.416276+00:00"
 }
