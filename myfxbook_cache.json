@@ -1,161 +1,161 @@
 {
-  "fetched_at": "2026-12-01T00:18:07.228808+00:00",
+  "fetched_at": "2026-12-01T08:10:06.214604+00:00",
   "events": [
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "South Korea November Trade Surplus $48.61 Billion",
-      "description": "South Korea posted a merchandise trade surplus of $48.61 billion in November, the Customs Office said on Tuesday.",
-      "date": "2026-11-30T23:16:07.220328+00:00",
+      "title": "European Shares Seen Tad Higher At Open",
+      "description": "European stocks are seen opening a tad higher on Tuesday after a largely choppy month for the artificial intelligence trade.",
+      "date": "2026-12-01T04:40:06.202805+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-november-trade-surplus-4861-billion/57097"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Unemployment Rate Steady At 2.4%",
-      "description": "The jobless rate in Japan came in at a seasonally adjusted 2.4 percent in October, the Ministry of Internal Affairs and Communication said on Tuesday.",
-      "date": "2026-11-30T23:11:07.222023+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-unemployment-rate-steady-at-24/57096"
+      "link": "https://www.myfxbook.com/news/european-shares-seen-tad-higher-at-open/57123"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "Rebound Anticipated For Singapore Stock Market",
-      "description": "The Singapore stock market on Monday snapped the two-day winning streak in which it had climbed almost 65 points or 1.3 percent in that span. The Straits Times Index now sits just shy of the 4,990-point plateau, although it's expected to bounce higher again on Tuesday.",
-      "date": "2026-11-30T22:58:11.780769+00:00",
+      "title": "China Manufacturing Growth Softens",
+      "description": "China's manufacturing activity continued to expand in November but the pace of growth eased to the lowest in three months, survey data from S&P Global showed Tuesday. The RatingDog manufacturing Purchasing Managers' Index fell to a three-month low of 51.6 in November from 52.0 in October. The reading was seen at 51.4.",
+      "date": "2026-12-01T04:30:06.204346+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/rebound-anticipated-for-singapore-stock-market/57095"
+      "link": "https://www.myfxbook.com/news/china-manufacturing-growth-softens/57122"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "Malaysia Stock Market May See Additional Support On Tuesday",
-      "description": "The Malaysia stock market has finished higher in five straight sessions, gathering more than 60 points or 3.9 percent along the way. The Kuala Lumpur Composite Index now sits just shy of the 1,610-point plateau, and it's expected to open to the upside again on Tuesday.",
-      "date": "2026-11-30T22:50:11.786998+00:00",
+      "title": "Indian Shares Modestly Lower In Early Trade",
+      "description": "Indian shares opened lower on Tuesday, a day after benchmark indexes Sensex and Nifty soared over 2 percent each to log their strongest monthly performance since 2020 and close at nearly 11-month highs, propelled by record foreign fund inflows and heavy buying in blue-chip bank stocks.",
+      "date": "2026-12-01T03:12:06.204982+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-see-additional-support-on-tuesday/57094"
+      "link": "https://www.myfxbook.com/news/indian-shares-modestly-lower-in-early-trade/57119"
     },
     {
       "source": "Myfxbook",
       "type": "news",
-      "country": "JPY",
-      "title": "Win Streak May Continue For Japan Stock Market",
-      "description": "The Japan stock market has climbed higher in three consecutive trading days, advancing almost 3,050 points or 5.5 percent in that span. The Nikkei 225 now sits just above the 60,070-point plateau and it's expected to add to its winnings again on Tuesday.",
-      "date": "2026-11-30T22:46:06.141138+00:00",
+      "country": "AUD",
+      "title": "Australian Market Extends Early Gains In Mid-market",
+      "description": "The Australian stock market is extending its early gains in mid-market trading on Tuesday, adding to the gains in the previous three sessions, following the broadly positive cues from Wall Street overnight. The benchmark S&P/ASX 200 index is moving well above the 8,950 level, with gains is financial, energy and technology stocks partially offset by weakness in mining stocks.",
+      "date": "2026-12-01T02:27:06.205771+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-japan-stock-market/57093"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Overbought KOSPI Tipped To Open In The Green",
-      "description": "The South Korea stock market has moved higher in three straight sessions, rallying almost 525 points or 10.6 percent along the way. The KOSPI now sits just above the 5,220-point plateau and it's got a firm lead again for Tuesday's trade.",
-      "date": "2026-11-30T22:39:06.142717+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/overbought-kospi-tipped-to-open-in-the-green/57092"
+      "link": "https://www.myfxbook.com/news/australian-market-extends-early-gains-in-mid-market/57118"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "USD",
-      "title": "U.S. Dollar Advances As Fed Rate Hike Expectations Continue To Increase",
-      "description": "The U.S. Dollar value moved higher on Monday amid reinforced expectations of an increase in the U.S. interest rates next week by market participants as inflation remains well above the 2.00% target.",
-      "date": "2026-11-30T21:01:07.915689+00:00",
+      "title": "Asian Markets Track Wall Street Higher",
+      "description": "Asian stock markets are trading mostly higher on Tuesday, following the broadly positive cues from Wall Street overnight, boosted by markets in South Korea and Taiwan where semiconductor and technology stocks continued their rebound, mirroring their peers on tech-heavy Nasdaq. Meanwhile, markets are bracing for a likely interest rate hike by the US Fed next week amid sticky inflation.",
+      "date": "2026-12-01T02:17:06.206346+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-advances-as-fed-rate-hike-expectations-continue-to-increase/57091"
+      "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-higher/57117"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "FTSE 100 Adds To Gains",
-      "description": "The FTSE 100 benchmark extended gains on Monday amidst a sentiment in favour of AI-related themes. The FTSE 100 of the London Stock Exchange which had closed at 10,698.81 on Friday traded between 10,702.24 and 10,750.10 on Monday.",
-      "date": "2026-11-30T13:23:08.142109+00:00",
+      "title": "Indian Shares Seen Little Changed At Open",
+      "description": "Indian shares are seen opening little changed on Tuesday, tracking mixed cues from global markets and amid caution ahead of RBI's December monetary policy decision, with a 25-bps hike largely factored in as inflation holds above the upper end of the central bank's target range.",
+      "date": "2026-12-01T01:34:06.207275+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-adds-to-gains/57086"
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-little-changed-at-open/57116"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "CAC 40 Extends Winning Streak",
-      "description": "A renewed interest in the artificial intelligence trade supported gains in AI-related scrips, helping the CAC 40 index extend its winning streak to the third day. S&P's decision to revise the country's credit outlook to negative however weighed on sentiment.",
-      "date": "2026-11-30T12:54:08.144576+00:00",
+      "title": "Thai Stock Market Tipped To Open In The Green",
+      "description": "The Thai stock market has finished higher in back-to-back trading days, advancing almost 60 points or 4 percent in that span. The Stock Exchange of Thailand now sits just above the 1,470-point plateau and it's looking at a higher open again on Tuesday.",
+      "date": "2026-12-01T01:01:06.208202+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-extends-winning-streak/57085"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Slides Against Majors",
-      "description": "The Australian dollar weakened against other major currencies in the European session on Monday, due to a recovery in artificial intelligence (AI) trade and aggressive Federal Reserve (Fed) forecasts.",
-      "date": "2026-11-30T12:54:08.148495+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-slides-against-majors/57084"
+      "link": "https://www.myfxbook.com/news/thai-stock-market-tipped-to-open-in-the-green/57115"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "Targa Resources To Buy Kinetik For $13.3 Bln; Kinetik Shares Drop",
-      "description": "Midstream energy company Targa Resources Corp. announced Monday its agreement to acquire Kinetik Holdings Inc. in a cash-and-stock transaction valued at around $13.3 billion, including about $4.1 billion of debt. In pre-market trading on the NYSE, Kinetik shares were trading 7.3 percent lower at $55.30 after closing Friday's trading 9.3% higher. Further, Targa shares were gaining 1.6 percent, tra",
-      "date": "2026-11-30T12:50:08.149666+00:00",
+      "title": "Higher Open Called For Indonesia Shares",
+      "description": "The Indonesia stock market has moved higher in three consecutive trading days, improving almost 200 points or 3.8 percent along the way. The Jakarta Composite Index now sits just shy of the 5,400-point plateau and it's got a solid lead again for Tuesday's trade.",
+      "date": "2026-12-01T00:31:06.209734+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/targa-resources-to-buy-kinetik-for-133-bln-kinetik-shares-drop/57083"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Falls Against Majors",
-      "description": "The Australian dollar weakened against other major currencies in the European session on Monday.",
-      "date": "2026-11-30T11:53:08.150983+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/57081"
+      "link": "https://www.myfxbook.com/news/higher-open-called-for-indonesia-shares/57114"
     },
     {
       "source": "Myfxbook",
       "type": "news",
       "country": "General",
-      "title": "DAX Extends Gains On Monday",
-      "description": "Lifted by the momentum in AI-related stocks, the DAX benchmark is close to recording a three-day gaining streak. Renewed enthusiasm in artificial intelligence related themes boosted market sentiment and valuations. Gains were limited by anxiety ahead of release of flash inflation readings for November.",
-      "date": "2026-11-30T11:46:08.153938+00:00",
+      "title": "Malaysia Manufacturing Sector Stagnates In November - S&P Global",
+      "description": "The manufacturing sector in Malaysia was stagnant in November, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 50.0.",
+      "date": "2026-12-01T00:29:06.210825+00:00",
       "impact": "News",
       "forecast": "",
       "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-extends-gains-on-monday/57080"
+      "link": "https://www.myfxbook.com/news/malaysia-manufacturing-sector-stagnates-in-november---sp-global/57113"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Notably Lower",
+      "description": "The Japanese stock market is trading notably lower on Tuesday after opening in the green, snapping a three-session losing streak, despite the broadly positive cues from Wall Street overnight, with the Nikkei 225 falling below the 59,950 level, with weakness in automakers and a mixed performance across most other sectors.",
+      "date": "2026-12-01T00:27:06.211732+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57112"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Vietnam Manufacturing Sector Ebbs In November - S&P Global",
+      "description": "The manufacturing sector in Vietnam continued to expand in November, albeit at a slower rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 52.1.",
+      "date": "2026-12-01T00:26:06.212447+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/vietnam-manufacturing-sector-ebbs-in-november---sp-global/57111"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Philippines Manufacturing PMI Falls To 48.4 In November - S&P Global",
+      "description": "The manufacturing sector in the Philippines continued to contract in November, and at a faster rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 48.4.",
+      "date": "2026-12-01T00:24:06.213274+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/philippines-manufacturing-pmi-falls-to-484-in-november---sp-global/57110"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Manufacturing PMI Ticks Higher In November - S&P Global",
+      "description": "The manufacturing sector in Japan continued to expand in November, and at a faster rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 53.6.",
+      "date": "2026-12-01T00:22:06.213789+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-manufacturing-pmi-ticks-higher-in-november---sp-global/57109"
     }
   ]
 }
