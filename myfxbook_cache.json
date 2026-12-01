@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T09:18:04.564458+00:00",
+  "fetched_at": "2026-12-01T09:33:03.920897+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "FTSE 100 Edges Up Led By Miners",
+      "description": "U.K. stocks traded higher on Tuesday as higher commodity prices lifted mining stocks.",
+      "date": "2026-12-01T08:31:03.916788+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-edges-up-led-by-miners/57132"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/higher-open-called-for-indonesia-shares/57114"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Malaysia Manufacturing Sector Stagnates In November - S&P Global",
-      "description": "The manufacturing sector in Malaysia was stagnant in November, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 50.0.",
-      "date": "2026-12-01T00:29:06.210825+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-manufacturing-sector-stagnates-in-november---sp-global/57113"
     }
   ]
 }
