@@ -798,7 +798,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Monetary Base y/y",
@@ -1343,5 +1344,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-01T21:46:02.113708+00:00"
+  "actuals_at": "2026-12-01T21:47:14.636773+00:00"
 }
