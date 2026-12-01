@@ -813,7 +813,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-13.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "GDP q/q",
@@ -1345,5 +1346,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-01T23:50:17.838625+00:00"
 }
