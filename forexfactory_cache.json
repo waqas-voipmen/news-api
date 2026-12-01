@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:10:16.225094+00:00",
+  "fetched_at": "2026-12-01T08:18:12.885863+00:00",
   "periods": {
     "week": [
       {
@@ -576,7 +576,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "52.3",
+        "actual_src": "fxstreet"
       },
       {
         "title": "Final Manufacturing PMI",
@@ -1327,6 +1328,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-01T08:15:15.821802+00:00"
+  }
 }
