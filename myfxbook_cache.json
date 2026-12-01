@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T22:33:05.453969+00:00",
+  "fetched_at": "2026-12-01T22:48:06.163633+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia GDP Data Due On Wednesday",
+      "description": "Australia will on Wednesday release Q3 figures for gross domestic product, highlighting a modest day for Asia-Pacific economic activity.",
+      "date": "2026-12-01T21:35:06.158316+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-gdp-data-due-on-wednesday/57150"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-edge-higher-with-inflation-data-in-focus/57134"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "FTSE 100 Edges Up Led By Miners",
-      "description": "U.K. stocks traded higher on Tuesday as higher commodity prices lifted mining stocks.",
-      "date": "2026-12-01T08:31:03.916788+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-edges-up-led-by-miners/57132"
     }
   ]
 }
