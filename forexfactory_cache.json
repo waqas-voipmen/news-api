@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T11:03:12.272435+00:00",
+  "fetched_at": "2026-12-01T14:00:22.296225+00:00",
   "periods": {
     "week": [
       {
@@ -747,7 +747,7 @@
       {
         "title": "GDT Price Index",
         "country": "NZD",
-        "date": "2026-12-01T10:50:00-05:00",
+        "date": "2026-12-01T10:51:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": "0.0%",

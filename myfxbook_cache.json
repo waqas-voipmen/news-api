@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T11:03:04.762031+00:00",
+  "fetched_at": "2026-12-01T14:00:14.813665+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Rises After China PMI Data",
+      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday, after the latest survey data showed that China's manufacturing activity continued to expand in November, though the pace of growth was the slowest in three months.",
+      "date": "2026-12-01T11:53:14.806333+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-rises-after-china-pmi-data/57141"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/china-manufacturing-growth-softens/57122"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Modestly Lower In Early Trade",
-      "description": "Indian shares opened lower on Tuesday, a day after benchmark indexes Sensex and Nifty soared over 2 percent each to log their strongest monthly performance since 2020 and close at nearly 11-month highs, propelled by record foreign fund inflows and heavy buying in blue-chip bank stocks.",
-      "date": "2026-12-01T03:12:06.204982+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-modestly-lower-in-early-trade/57119"
     }
   ]
 }
