@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-01T15:48:08.378050+00:00",
+  "fetched_at": "2026-12-01T16:03:09.228496+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Construction Spending Jumps More Than Expected In October",
+      "description": "The Commerce Department released a report on Tuesday showing a sharp increase in construction spending in the U.S. in the month of October. The report said construction spending surged by 1.7 percent to an annual rate of $2.216 trillion in October after tumbling by 1.2 percent to a revised rate of $2.180 trillion in September. Economists had expected construction spending to increase by 0.8 perce",
+      "date": "2026-12-01T14:53:09.221013+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-construction-spending-jumps-more-than-expected-in-october/57145"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Manufacturing Index Edges Slightly Lower In November",
+      "description": "A report released by the Institute for Supply Management on Tuesday showed a slight decrease by its reading on U.S. manufacturing activity in the month of November. The ISM said its manufacturing PMI edged down to 55.4 in November after rising to 55.5 in October, although a reading above 50 still indicates growth. Economists had expected the index to dip to 55.0.",
+      "date": "2026-12-01T14:48:09.221644+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-manufacturing-index-edges-slightly-lower-in-november/57144"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-shares-mixed-ahead-of-nvidia-chiefs-testimony/57128"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Seen Tad Higher At Open",
-      "description": "European stocks are seen opening a tad higher on Tuesday after a largely choppy month for the artificial intelligence trade.",
-      "date": "2026-12-01T04:40:06.202805+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-tad-higher-at-open/57123"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Manufacturing Growth Softens",
-      "description": "China's manufacturing activity continued to expand in November but the pace of growth eased to the lowest in three months, survey data from S&P Global showed Tuesday. The RatingDog manufacturing Purchasing Managers' Index fell to a three-month low of 51.6 in November from 52.0 in October. The reading was seen at 51.4.",
-      "date": "2026-12-01T04:30:06.204346+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-manufacturing-growth-softens/57122"
     }
   ]
 }
