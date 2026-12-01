@@ -606,7 +606,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CPI Flash Estimate y/y",
@@ -618,7 +619,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "MPC Member Breeden Speaks",
