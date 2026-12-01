@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T21:48:11.628757+00:00",
+  "fetched_at": "2026-12-01T22:03:15.480953+00:00",
   "periods": {
     "week": [
       {
@@ -761,7 +761,8 @@
         "type": "calendar",
         "link": null,
         "time_label": "All Day",
-        "actual": ""
+        "actual": "15.7M",
+        "actual_src": "forexfactory"
       },
       {
         "title": "API Weekly Statistical Bulletin",
@@ -773,7 +774,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.41",
+        "actual_src": "fxstreet"
       },
       {
         "title": "Building Consents m/m",
@@ -781,7 +783,7 @@
         "date": "2026-12-01T16:45:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "-7.9%",
+        "previous": "-8.0%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -794,7 +796,7 @@
         "date": "2026-12-01T16:45:00-05:00",
         "impact": "Low",
         "forecast": "3.1%",
-        "previous": "-9.0%",
+        "previous": "-8.7%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,

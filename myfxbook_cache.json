@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T21:48:04.902843+00:00",
+  "fetched_at": "2026-12-01T22:03:05.455813+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "NZD",
+      "title": "New Zealand Building Consents Slip 1.1% In October",
+      "description": "The total value of building permits issued in New Zealand was down a seasonally adjusted 1.1 percent on month in October, Statistics New Zealand said on Wednesday - coming in at 3,159.",
+      "date": "2026-12-01T20:55:05.450703+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/new-zealand-building-consents-slip-11-in-october/57147"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/uk-house-price-growth-stalls-nationwide/57130"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Edges Higher Led By Banks And Tech Stocks",
-      "description": "German stocks traded higher on Tuesday after a recovery in AI-related and semiconductor shares helped all three major U.S. indexes finish higher overnight.",
-      "date": "2026-12-01T07:56:12.155429+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-edges-higher-led-by-banks-and-tech-stocks/57129"
     }
   ]
 }
