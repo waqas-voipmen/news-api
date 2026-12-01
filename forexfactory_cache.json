@@ -657,7 +657,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "53.8",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ISM Manufacturing PMI",
@@ -1336,5 +1337,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-01T14:43:20.994352+00:00"
+  "actuals_at": "2026-12-01T14:45:28.550888+00:00"
 }
