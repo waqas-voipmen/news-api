@@ -785,7 +785,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-1.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Overseas Trade Index q/q",
@@ -1341,5 +1342,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-01T21:46:02.113708+00:00"
 }
