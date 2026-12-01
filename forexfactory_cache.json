@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T14:18:11.867179+00:00",
+  "fetched_at": "2026-12-01T14:48:33.530227+00:00",
   "periods": {
     "week": [
       {
@@ -635,6 +635,19 @@
         "actual": ""
       },
       {
+        "title": "GDT Price Index",
+        "country": "NZD",
+        "date": "2026-12-01T09:13:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": "-3.6%",
+        "actual_src": "forexfactory"
+      },
+      {
         "title": "Manufacturing PMI",
         "country": "CAD",
         "date": "2026-12-01T09:30:00-05:00",
@@ -744,18 +757,6 @@
         "type": "calendar",
         "link": null,
         "time_label": "All Day",
-        "actual": ""
-      },
-      {
-        "title": "GDT Price Index",
-        "country": "NZD",
-        "date": "2026-12-01T10:51:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
         "actual": ""
       },
       {
@@ -1336,6 +1337,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-01T14:45:28.550888+00:00"
+  }
 }
