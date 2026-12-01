@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T18:03:05.993023+00:00",
+  "fetched_at": "2026-12-01T18:18:05.729060+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Markets Rise On Lower Inflation",
+      "description": "The major European markets tracked to the upside on Tuesday after softening Eurozone inflation eased interest rate concerns.",
+      "date": "2026-12-01T17:15:05.725766+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-rise-on-lower-inflation/57146"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/dax-edges-higher-led-by-banks-and-tech-stocks/57129"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Mixed Ahead Of Nvidia Chief's Testimony",
-      "description": "Asian stocks turned in a mixed performance on Tuesday, struggling to build on Wall Street's overnight momentum as investors awaited Nvidia CEO Jensen Huang's scheduled testimony before the Senate Banking Committee on December 3 as well the release of U.S. nonfarm payrolls data set to be released on Friday for direction.",
-      "date": "2026-12-01T07:39:12.155838+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mixed-ahead-of-nvidia-chiefs-testimony/57128"
     }
   ]
 }
