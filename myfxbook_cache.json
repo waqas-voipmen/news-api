@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T09:48:03.932216+00:00",
+  "fetched_at": "2026-12-01T10:18:11.341372+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Shares Edge Higher With Inflation Data In Focus",
+      "description": "European stocks traded higher on Tuesday ahead of Nvidia CEO Jensen Huang's scheduled testimony before the Senate Banking Committee on December 3 and the release of U.S. nonfarm payrolls report later in the week.",
+      "date": "2026-12-01T08:51:11.328978+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-with-inflation-data-in-focus/57134"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/thai-stock-market-tipped-to-open-in-the-green/57115"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Higher Open Called For Indonesia Shares",
-      "description": "The Indonesia stock market has moved higher in three consecutive trading days, improving almost 200 points or 3.8 percent along the way. The Jakarta Composite Index now sits just shy of the 5,400-point plateau and it's got a solid lead again for Tuesday's trade.",
-      "date": "2026-12-01T00:31:06.209734+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/higher-open-called-for-indonesia-shares/57114"
     }
   ]
 }
