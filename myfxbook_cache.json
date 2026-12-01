@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-01T10:48:04.937500+00:00",
+  "fetched_at": "2026-12-01T11:03:04.762031+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Rises Against Majors",
+      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday.",
+      "date": "2026-12-01T09:59:04.756480+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57139"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares Decline On Profit Taking",
+      "description": "Indian shares fell sharply on Tuesday, a day after benchmark indexes Sensex and Nifty soared over 2 percent each to log their strongest monthly performance since 2020 and close at nearly 11-month highs, propelled by record foreign fund inflows and heavy buying in blue-chip bank stocks.",
+      "date": "2026-12-01T09:59:04.757298+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-decline-on-profit-taking/57138"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-modestly-lower-in-early-trade/57119"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Extends Early Gains In Mid-market",
-      "description": "The Australian stock market is extending its early gains in mid-market trading on Tuesday, adding to the gains in the previous three sessions, following the broadly positive cues from Wall Street overnight. The benchmark S&P/ASX 200 index is moving well above the 8,950 level, with gains is financial, energy and technology stocks partially offset by weakness in mining stocks.",
-      "date": "2026-12-01T02:27:06.205771+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-extends-early-gains-in-mid-market/57118"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Markets Track Wall Street Higher",
-      "description": "Asian stock markets are trading mostly higher on Tuesday, following the broadly positive cues from Wall Street overnight, boosted by markets in South Korea and Taiwan where semiconductor and technology stocks continued their rebound, mirroring their peers on tech-heavy Nasdaq. Meanwhile, markets are bracing for a likely interest rate hike by the US Fed next week amid sticky inflation.",
-      "date": "2026-12-01T02:17:06.206346+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-higher/57117"
     }
   ]
 }
