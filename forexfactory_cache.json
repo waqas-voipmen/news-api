@@ -503,7 +503,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "52.3",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Manufacturing PMI",
@@ -1326,5 +1327,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-01T08:15:15.821802+00:00"
 }
