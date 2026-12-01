@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T23:18:13.503502+00:00",
+  "fetched_at": "2026-12-01T23:33:11.059471+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Tech Shares May Continue To Fuel Japan Stock Market",
+      "description": "The Japan stock market has climbed higher in four consecutive trading days, advancing almost 3,350 points or 6 percent in that span. The Nikkei 225 now sits just above the 60,350-point plateau and it's expected to add to its winnings again on Wednesday.",
+      "date": "2026-12-01T22:19:11.048130+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tech-shares-may-continue-to-fuel-japan-stock-market/57152"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-shines-as-dollar-dips-from-recent-highs/57136"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Prices Rebound Amid Rising Attacks On Tankers",
-      "description": "Oil prices rebounded on Tuesday after posting their first monthly drop since June.",
-      "date": "2026-12-01T09:15:04.677415+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-prices-rebound-amid-rising-attacks-on-tankers/57135"
     }
   ]
 }
