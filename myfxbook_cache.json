@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T23:03:07.100457+00:00",
+  "fetched_at": "2026-12-01T23:18:13.503502+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Reclaim 5,300-Point Level",
+      "description": "The South Korea stock market has moved higher in four straight sessions, rallying almost 590 points or 11.8 percent along the way. The KOSPI now sits just above the 5,280-point plateau and it's got a firm lead again for Wednesday's trade.",
+      "date": "2026-12-01T22:04:13.487690+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-reclaim-5300-point-level/57151"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-prices-rebound-amid-rising-attacks-on-tankers/57135"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Edge Higher With Inflation Data In Focus",
-      "description": "European stocks traded higher on Tuesday ahead of Nvidia CEO Jensen Huang's scheduled testimony before the Senate Banking Committee on December 3 and the release of U.S. nonfarm payrolls report later in the week.",
-      "date": "2026-12-01T08:51:11.328978+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-with-inflation-data-in-focus/57134"
     }
   ]
 }
