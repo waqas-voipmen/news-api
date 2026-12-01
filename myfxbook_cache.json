@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-01T08:18:04.670602+00:00",
+  "fetched_at": "2026-12-01T09:14:12.170287+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "CAC 40 Modestly Higher Ahead Of Eurozone Inflation Data",
+      "description": "French stocks were moving higher on Tuesday after ending little changed in the previous session.",
+      "date": "2026-12-01T08:11:12.153950+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-modestly-higher-ahead-of-eurozone-inflation-data/57131"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "UK House Price Growth Stalls: Nationwide",
+      "description": "UK house price growth stalled in November as geopolitical tensions and elevated energy prices weighed on economic outlook, data from Nationwide Building Society showed Tuesday.",
+      "date": "2026-12-01T08:02:12.155154+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-house-price-growth-stalls-nationwide/57130"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "DAX Edges Higher Led By Banks And Tech Stocks",
+      "description": "German stocks traded higher on Tuesday after a recovery in AI-related and semiconductor shares helped all three major U.S. indexes finish higher overnight.",
+      "date": "2026-12-01T07:56:12.155429+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-edges-higher-led-by-banks-and-tech-stocks/57129"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Shares Mixed Ahead Of Nvidia Chief's Testimony",
+      "description": "Asian stocks turned in a mixed performance on Tuesday, struggling to build on Wall Street's overnight momentum as investors awaited Nvidia CEO Jensen Huang's scheduled testimony before the Senate Banking Committee on December 3 as well the release of U.S. nonfarm payrolls data set to be released on Friday for direction.",
+      "date": "2026-12-01T07:39:12.155838+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-mixed-ahead-of-nvidia-chiefs-testimony/57128"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -108,54 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/malaysia-manufacturing-sector-stagnates-in-november---sp-global/57113"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Notably Lower",
-      "description": "The Japanese stock market is trading notably lower on Tuesday after opening in the green, snapping a three-session losing streak, despite the broadly positive cues from Wall Street overnight, with the Nikkei 225 falling below the 59,950 level, with weakness in automakers and a mixed performance across most other sectors.",
-      "date": "2026-12-01T00:27:06.211732+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57112"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Vietnam Manufacturing Sector Ebbs In November - S&P Global",
-      "description": "The manufacturing sector in Vietnam continued to expand in November, albeit at a slower rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 52.1.",
-      "date": "2026-12-01T00:26:06.212447+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/vietnam-manufacturing-sector-ebbs-in-november---sp-global/57111"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Philippines Manufacturing PMI Falls To 48.4 In November - S&P Global",
-      "description": "The manufacturing sector in the Philippines continued to contract in November, and at a faster rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 48.4.",
-      "date": "2026-12-01T00:24:06.213274+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/philippines-manufacturing-pmi-falls-to-484-in-november---sp-global/57110"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Manufacturing PMI Ticks Higher In November - S&P Global",
-      "description": "The manufacturing sector in Japan continued to expand in November, and at a faster rate, the latest survey from S&P Global revealed on Tuesday with a manufacturing PMI score of 53.6.",
-      "date": "2026-12-01T00:22:06.213789+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-manufacturing-pmi-ticks-higher-in-november---sp-global/57109"
     }
   ]
 }

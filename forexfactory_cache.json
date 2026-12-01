@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:18:12.885863+00:00",
+  "fetched_at": "2026-12-01T09:14:20.809445+00:00",
   "periods": {
     "week": [
       {
@@ -516,7 +516,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "56.7",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Italian Manufacturing PMI",
@@ -528,7 +529,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "50.6",
+        "actual_src": "forexfactory"
       },
       {
         "title": "French Final Manufacturing PMI",
@@ -540,7 +542,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "47.6",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Final Manufacturing PMI",
@@ -552,7 +555,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "55.1",
+        "actual_src": "forexfactory"
       },
       {
         "title": "MPC Member Pill Speaks",
@@ -576,8 +580,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": "52.3",
-        "actual_src": "fxstreet"
+        "actual": "53.0",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final Manufacturing PMI",
