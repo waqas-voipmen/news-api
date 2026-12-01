@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-01T23:33:11.059471+00:00",
+  "fetched_at": "2026-12-01T23:48:10.542060+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Rebound Anticipated For Malaysia Stock Market",
+      "description": "The Malaysia stock market on Tuesday snapped the five-day winning streak in which it had climbed more than 60 points or 3.9 percent. The Kuala Lumpur Composite Index now sits just shy of the 1,610-point plateau, although it's expected to bounce higher again on Wednesday.",
+      "date": "2026-12-01T22:34:10.526960+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rebound-anticipated-for-malaysia-stock-market/57153"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-decline-on-profit-taking/57138"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Shines As Dollar Dips From Recent Highs",
-      "description": "Gold prices edged higher on Tuesday as the dollar consolidated near a 20-month high after clocking its strongest monthly gain since July 2025.",
-      "date": "2026-12-01T09:35:04.932756+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-shines-as-dollar-dips-from-recent-highs/57136"
     }
   ]
 }
