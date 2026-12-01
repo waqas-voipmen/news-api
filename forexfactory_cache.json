@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T15:33:21.344991+00:00",
+  "fetched_at": "2026-12-01T15:48:22.180661+00:00",
   "periods": {
     "week": [
       {
@@ -740,7 +740,7 @@
       {
         "title": "RCM/TIPP Economic Optimism",
         "country": "USD",
-        "date": "2026-12-01T10:10:00-05:00",
+        "date": "2026-12-01T10:02:00-05:00",
         "impact": "Low",
         "forecast": "49.3",
         "previous": "48.5",
@@ -748,7 +748,7 @@
         "type": "calendar",
         "link": null,
         "actual": "45.4",
-        "actual_src": "fxstreet"
+        "actual_src": "forexfactory"
       },
       {
         "title": "Omdia Total Vehicle Sales",
@@ -936,7 +936,7 @@
         "country": "USD",
         "date": "2026-12-02T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "0.3M",
         "previous": "1.1M",
         "source": "ForexFactory",
         "type": "calendar",
