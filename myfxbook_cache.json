@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-11-30T23:48:06.150432+00:00",
+  "fetched_at": "2026-12-01T00:03:11.830022+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Rebound Anticipated For Singapore Stock Market",
+      "description": "The Singapore stock market on Monday snapped the two-day winning streak in which it had climbed almost 65 points or 1.3 percent in that span. The Straits Times Index now sits just shy of the 4,990-point plateau, although it's expected to bounce higher again on Tuesday.",
+      "date": "2026-11-30T22:58:11.780769+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rebound-anticipated-for-singapore-stock-market/57095"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May See Additional Support On Tuesday",
+      "description": "The Malaysia stock market has finished higher in five straight sessions, gathering more than 60 points or 3.9 percent along the way. The Kuala Lumpur Composite Index now sits just shy of the 1,610-point plateau, and it's expected to open to the upside again on Tuesday.",
+      "date": "2026-11-30T22:50:11.786998+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-see-additional-support-on-tuesday/57094"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/nz-dollar-falls-after-chinese-pmi-data/57078"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Economic Growth Eases To 0.2%",
-      "description": "Switzerland's economic growth eased markedly in the third quarter, matching flash estimate, on weak exports and government spending, official data showed on Monday. Real gross domestic product grew 0.2 percent on quarterly basis in the third quarter, which was unrevised from the previous estimate, the State Secretariat for Economic Affairs said. The second quarter growth rate was revised down to",
-      "date": "2026-11-30T09:56:06.420858+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-economic-growth-eases-to-02/57076"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Asian Markets Surge Ahead",
-      "description": "Asian stocks recorded an emphatic rally on Monday, tracking Wall Street's gains on Friday. Renewed optimism and appetite surrounding the artificial intelligence trade contributed to the rally. Korean Stock Exchange's KOSPI Index jumped 6.2 percent followed by the Japanese benchmark Nikkei 225 that rallied 2.3 percent.",
-      "date": "2026-11-30T09:32:06.421852+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-surge-ahead/57073"
     }
   ]
 }
