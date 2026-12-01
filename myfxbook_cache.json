@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-01T22:03:05.455813+00:00",
+  "fetched_at": "2026-12-01T22:18:05.104323+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Advances As Fed Rate Hike Bets Continue To Increase",
+      "description": "The U.S. Dollar value moved higher on Tuesday as investors reinforced their bets on a quarter-point interest rate hike by the U.S. Federal Reserve in its upcoming meeting after Iran stepped up its offensive against the U.S., triggering re-escalation concerns, which renewed oil-linked inflation worries.",
+      "date": "2026-12-01T21:01:05.099101+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-advances-as-fed-rate-hike-bets-continue-to-increase/57149"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "NZD",
+      "title": "New Zealand Terms Of Trade Rise 0.2% In Q3",
+      "description": "New Zealand's terms of trade were up a seasonally adjusted 0.2 percent on quarter in the third quarter of 2026, Statistics New Zealand said on Wednesday.",
+      "date": "2026-12-01T20:58:05.100600+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/new-zealand-terms-of-trade-rise-02-in-q3/57148"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-edges-up-led-by-miners/57132"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "CAC 40 Modestly Higher Ahead Of Eurozone Inflation Data",
-      "description": "French stocks were moving higher on Tuesday after ending little changed in the previous session.",
-      "date": "2026-12-01T08:11:12.153950+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-modestly-higher-ahead-of-eurozone-inflation-data/57131"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK House Price Growth Stalls: Nationwide",
-      "description": "UK house price growth stalled in November as geopolitical tensions and elevated energy prices weighed on economic outlook, data from Nationwide Building Society showed Tuesday.",
-      "date": "2026-12-01T08:02:12.155154+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-house-price-growth-stalls-nationwide/57130"
     }
   ]
 }
