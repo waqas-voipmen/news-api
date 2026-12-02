@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T04:33:06.432419+00:00",
+  "fetched_at": "2026-12-02T04:48:07.267714+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Tumble On Inflation Concerns",
+      "description": "Indian shares were sharply lower in early trade on Wednesday as rising crude oil prices and U.S. Treasury yields prompted traders to book profits at higher levels following recent string of gains. Investors also looked ahead to the RBI's monetary policy decision.",
+      "date": "2026-12-02T03:46:07.261605+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-tumble-on-inflation-concerns/57167"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-taiwan-stock-market/57155"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Stock Market May Extend Tuesday's Gains",
-      "description": "The Singapore stock market bounced higher again on Tuesday, one day after ending the two-day winning streak in which it had climbed almost 65 points or 1.3 percent. The Straits Times Index now sits just shy of the 5,000-point plateau, and it may open to the upside again on Wednesday.",
-      "date": "2026-12-01T23:04:10.395397+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-tuesdays-gains/57154"
     }
   ]
 }
