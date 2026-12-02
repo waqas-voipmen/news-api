@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T00:03:23.574631+00:00",
+  "fetched_at": "2026-12-02T01:35:24.013792+00:00",
   "periods": {
     "week": [
       {
@@ -822,11 +822,12 @@
         "date": "2026-12-01T19:30:00-05:00",
         "impact": "High",
         "forecast": "0.5%",
-        "previous": "0.4%",
+        "previous": "0.5%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Consumer Confidence",

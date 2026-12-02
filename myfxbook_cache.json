@@ -1,6 +1,78 @@
 {
-  "fetched_at": "2026-12-02T00:03:10.533186+00:00",
+  "fetched_at": "2026-12-02T01:35:10.407470+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indonesia Shares Tipped To Open In The Green",
+      "description": "The Indonesia stock market has moved higher in four consecutive trading days, improving almost 280 points or 5.3 percent along the way. The Jakarta Composite Index now sits just above the 5,475-point plateau and it's got a solid lead again for Wednesday's trade.",
+      "date": "2026-12-02T00:34:10.386778+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indonesia-shares-tipped-to-open-in-the-green/57159"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hong Kong Shares May Reverse Tuesday's Losses",
+      "description": "The Hong Kong stock market on Tuesday ended the three-day winning streak in which it had accelerated more than 940 points or 4.1 percent. The Hang Seng Index now sits just above the 22,800-point plateau although it's likely to find renewed support on Wednesday.",
+      "date": "2026-12-02T00:19:10.389151+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hong-kong-shares-may-reverse-tuesdays-losses/57158"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Notably Higher",
+      "description": "Australian shares are trading notably higher on Wednesday, extending the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving well below the 9,000 mark, following the broadly positive cues from Wall Street overnight, with gains in iron ore miners, energy and technology stocks.",
+      "date": "2026-12-02T00:16:10.390924+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-notably-higher/57157"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Stock Market May Move Back To The Upside",
+      "description": "The China stock market on Tuesday wrote a finish to the three-day winning streak in which it had picked up more than 200 points or 5.6 percent. The Shanghai Composite Index now sits just above the 3,650-point plateau although it figures to rebound on Wednesday.",
+      "date": "2026-12-02T00:04:10.391860+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-stock-market-may-move-back-to-the-upside/57156"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Win Streak May Continue For Taiwan Stock Market",
+      "description": "The Taiwan stock market has moved higher in four straight sessions, jumping more than 3,300 points or 8.6 percent along the way. The Taiwan Stock Exchange now sits just above the 41,540-point plateau and it's expected to open to the upside again on Wednesday.",
+      "date": "2026-12-01T23:34:10.393210+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-taiwan-stock-market/57155"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Extend Tuesday's Gains",
+      "description": "The Singapore stock market bounced higher again on Tuesday, one day after ending the two-day winning streak in which it had climbed almost 65 points or 1.3 percent. The Straits Times Index now sits just shy of the 5,000-point plateau, and it may open to the upside again on Wednesday.",
+      "date": "2026-12-01T23:04:10.395397+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-tuesdays-gains/57154"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -84,78 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/new-zealand-building-consents-slip-11-in-october/57147"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "European Markets Rise On Lower Inflation",
-      "description": "The major European markets tracked to the upside on Tuesday after softening Eurozone inflation eased interest rate concerns.",
-      "date": "2026-12-01T17:15:05.725766+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-markets-rise-on-lower-inflation/57146"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Construction Spending Jumps More Than Expected In October",
-      "description": "The Commerce Department released a report on Tuesday showing a sharp increase in construction spending in the U.S. in the month of October. The report said construction spending surged by 1.7 percent to an annual rate of $2.216 trillion in October after tumbling by 1.2 percent to a revised rate of $2.180 trillion in September. Economists had expected construction spending to increase by 0.8 perce",
-      "date": "2026-12-01T14:53:09.221013+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-construction-spending-jumps-more-than-expected-in-october/57145"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Manufacturing Index Edges Slightly Lower In November",
-      "description": "A report released by the Institute for Supply Management on Tuesday showed a slight decrease by its reading on U.S. manufacturing activity in the month of November. The ISM said its manufacturing PMI edged down to 55.4 in November after rising to 55.5 in October, although a reading above 50 still indicates growth. Economists had expected the index to dip to 55.0.",
-      "date": "2026-12-01T14:48:09.221644+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-manufacturing-index-edges-slightly-lower-in-november/57144"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Rises After China PMI Data",
-      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday, after the latest survey data showed that China's manufacturing activity continued to expand in November, though the pace of growth was the slowest in three months.",
-      "date": "2026-12-01T11:53:14.806333+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-rises-after-china-pmi-data/57141"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Rises Against Majors",
-      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday.",
-      "date": "2026-12-01T09:59:04.756480+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57139"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Decline On Profit Taking",
-      "description": "Indian shares fell sharply on Tuesday, a day after benchmark indexes Sensex and Nifty soared over 2 percent each to log their strongest monthly performance since 2020 and close at nearly 11-month highs, propelled by record foreign fund inflows and heavy buying in blue-chip bank stocks.",
-      "date": "2026-12-01T09:59:04.757298+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-decline-on-profit-taking/57138"
     }
   ]
 }
