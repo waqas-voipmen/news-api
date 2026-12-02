@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T03:18:05.690859+00:00",
+  "fetched_at": "2026-12-02T03:33:06.164327+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Maintains Early Gains In Mid-market",
+      "description": "The Australian stock market is maintaining its early gains in mid-market moves on Wednesday, extending the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving up to near the 9,050 level, following the broadly positive cues from Wall Street overnight, with gains in iron ore miners, energy and technology stocks.",
+      "date": "2026-12-02T02:21:06.159045+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-maintains-early-gains-in-mid-market/57166"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-tuesdays-gains/57154"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Rebound Anticipated For Malaysia Stock Market",
-      "description": "The Malaysia stock market on Tuesday snapped the five-day winning streak in which it had climbed more than 60 points or 3.9 percent. The Kuala Lumpur Composite Index now sits just shy of the 1,610-point plateau, although it's expected to bounce higher again on Wednesday.",
-      "date": "2026-12-01T22:34:10.526960+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/rebound-anticipated-for-malaysia-stock-market/57153"
     }
   ]
 }
