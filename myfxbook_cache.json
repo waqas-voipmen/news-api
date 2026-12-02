@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T01:35:10.407470+00:00",
+  "fetched_at": "2026-12-02T01:48:05.731298+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Inflation Dips 0.3% In November",
+      "description": "Consumer prices in South Korea were down a seasonally adjusted 0.3 percent on month in November, Statistics Korea said on Wednesday.",
+      "date": "2026-12-02T00:44:05.726867+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-inflation-dips-03-in-november/57160"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/new-zealand-terms-of-trade-rise-02-in-q3/57148"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "NZD",
-      "title": "New Zealand Building Consents Slip 1.1% In October",
-      "description": "The total value of building permits issued in New Zealand was down a seasonally adjusted 1.1 percent on month in October, Statistics New Zealand said on Wednesday - coming in at 3,159.",
-      "date": "2026-12-01T20:55:05.450703+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-zealand-building-consents-slip-11-in-october/57147"
     }
   ]
 }
