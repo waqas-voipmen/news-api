@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-02T12:18:04.489080+00:00",
+  "fetched_at": "2026-12-02T12:33:04.132636+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Warren Buffett: The Legacy Of A Legendary Investor",
+      "description": "Warren Buffett's death marked the end of an era for Berkshire Hathaway. The billionaire investor, who was the Chairman Emeritus of the company, left behind a legacy built on value investing and long-term compounding. Buffett, who headed the Omaha, Nebraska-based conglomerate since 1965 until he stepped down as chairman in September 2026, passed away peacefully, the company said in a statement.",
+      "date": "2026-12-02T11:27:04.124612+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/warren-buffett-the-legacy-of-a-legendary-investor/57189"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Eurozone Jobless Rate Rises To 6.6%",
+      "description": "The euro area unemployment rate edged up in October as geopolitical tensions and rising interest rates weighed on job creation, official data revealed Wednesday. The jobless rate rose to 6.6 percent in October from 6.5 percent in September, Eurostat reported. In the same period last year, the unemployment rate was 6.3 percent.",
+      "date": "2026-12-02T11:20:04.125076+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/eurozone-jobless-rate-rises-to-66/57188"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-likely-to-open-on-cautious-note/57168"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Tumble On Inflation Concerns",
-      "description": "Indian shares were sharply lower in early trade on Wednesday as rising crude oil prices and U.S. Treasury yields prompted traders to book profits at higher levels following recent string of gains. Investors also looked ahead to the RBI's monetary policy decision.",
-      "date": "2026-12-02T03:46:07.261605+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-tumble-on-inflation-concerns/57167"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Maintains Early Gains In Mid-market",
-      "description": "The Australian stock market is maintaining its early gains in mid-market moves on Wednesday, extending the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving up to near the 9,050 level, following the broadly positive cues from Wall Street overnight, with gains in iron ore miners, energy and technology stocks.",
-      "date": "2026-12-02T02:21:06.159045+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-maintains-early-gains-in-mid-market/57166"
     }
   ]
 }
