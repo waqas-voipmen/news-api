@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T02:33:08.961992+00:00",
+  "fetched_at": "2026-12-02T02:48:07.720166+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Set To Extend Losses As Oil Prices Surge",
+      "description": "Indian shares are seen opening notably lower on Wednesday as investors react to the revival in the AI trade, surging oil prices and elevated U.S. bond yields.",
+      "date": "2026-12-02T01:38:07.710972+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-set-to-extend-losses-as-oil-prices-surge/57164"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/tech-shares-may-continue-to-fuel-japan-stock-market/57152"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Reclaim 5,300-Point Level",
-      "description": "The South Korea stock market has moved higher in four straight sessions, rallying almost 590 points or 11.8 percent along the way. The KOSPI now sits just above the 5,280-point plateau and it's got a firm lead again for Wednesday's trade.",
-      "date": "2026-12-01T22:04:13.487690+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-reclaim-5300-point-level/57151"
     }
   ]
 }
