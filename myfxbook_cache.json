@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T10:33:04.355231+00:00",
+  "fetched_at": "2026-12-02T10:48:04.231390+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Extend Losses As Inflation Concerns Resurface Before RBI Decision",
+      "description": "Indian shares fell sharply on Wednesday, extending losses from the previous session as rising crude oil prices and higher U.S. Treasury yields prompted uncertainty ahead of the Reserve Bank of India's monetary policy decision this week.",
+      "date": "2026-12-02T09:36:04.226088+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-extend-losses-as-inflation-concerns-resurface-before-rbi-decision/57184"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/higher-open-predicted-for-thai-stock-market/57163"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Sharply Higher",
-      "description": "The Japanese stock market is trading sharply higher on Wednesday, extending the gains in the previous four sessions, following the broadly positive cues from Wall Street overnight. The Nikkei 225 is moving above the 61,650 level, with gains in financial and technology stocks partially offset by weakness in automaker stocks.",
-      "date": "2026-12-02T01:01:08.957006+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-sharply-higher/57162"
     }
   ]
 }
