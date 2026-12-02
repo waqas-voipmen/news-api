@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T11:03:03.919251+00:00",
+  "fetched_at": "2026-12-02T11:18:04.707352+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Falls Amid Risk-on Mood",
+      "description": "The Japanese yen weakened against other major currencies in the European session on Wednesday, as European stocks traded higher, holding near a two-week high after softer Eurozone inflation took near-term pressure off the European Central Bank.",
+      "date": "2026-12-02T10:06:04.703031+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-falls-amid-risk-on-mood/57185"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-set-to-extend-losses-as-oil-prices-surge/57164"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Higher Open Predicted For Thai Stock Market",
-      "description": "The Thai stock market on Tuesday ended the two-day winning streak in which it had spiked almost 60 points or 4 percent. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau although it figures to reverse those losses on Wednesday.",
-      "date": "2026-12-02T01:05:08.956171+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/higher-open-predicted-for-thai-stock-market/57163"
     }
   ]
 }
