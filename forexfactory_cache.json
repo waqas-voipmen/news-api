@@ -954,7 +954,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.3M",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ANZ Commodity Prices m/m",
@@ -1354,5 +1355,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-02T15:30:33.677074+00:00"
 }
