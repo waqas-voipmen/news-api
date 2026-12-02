@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-02T13:18:03.851375+00:00",
+  "fetched_at": "2026-12-02T13:33:04.562180+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Private Sector Employment Climbs Roughly In Line With Estimates In November",
+      "description": "A report released by payroll processor ADP on Wednesday showed private sector employment increased roughly in line with economist estimates in the month of November.",
+      "date": "2026-12-02T12:25:04.555086+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-private-sector-employment-climbs-roughly-in-line-with-estimates-in-november/57193"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Equities Set For Higher Open Amid Earnings Gains",
+      "description": "Canadian shares are poised to open higher Wednesday, supported by strong fourth-quarter earnings from Bank of Montreal and Bank of Nova Scotia, alongside firm commodity prices. Upcoming jobs reports from Canada and the U.S. may temper investor sentiment.",
+      "date": "2026-12-02T12:18:04.555390+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-equities-set-for-higher-open-amid-earnings-gains/57192"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-edge-higher-led-by-commodity-stocks/57179"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Shares Mixed In Cautious Trade",
-      "description": "Asian stocks ended mixed in cautious trade on Wednesday as a rebound in the AI trade following a volatile November offset concerns over rising crude oil prices and bond yields in international markets.",
-      "date": "2026-12-02T07:44:04.110215+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mixed-in-cautious-trade/57177"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australia Economy Expands At Slowest Pace Since Early 2025",
-      "description": "Australia's economy expanded at the slowest pace in more than a year in the third quarter on weak exports and household spending, data from the Australian Bureau of Statistics revealed Wednesday. Gross domestic product expanded 1.9 percent year-on-year in the third quarter, marking the weakest growth since the first quarter of 2025. The economy was forecast to grow 2.1 percent after rising 2.0 pe",
-      "date": "2026-12-02T07:12:06.941292+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australia-economy-expands-at-slowest-pace-since-early-2025/57174"
     }
   ]
 }
