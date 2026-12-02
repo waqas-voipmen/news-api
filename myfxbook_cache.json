@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T16:48:05.668187+00:00",
+  "fetched_at": "2026-12-02T17:03:05.497438+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends On Firm Note On Soft Inflation Data",
+      "description": "The Switzerland stock market closed on a firm note on Wednesday, in line with markets across Europe, as soft Swiss and Euro Area inflation data helped ease concerns about any monetary tightening by central banks in the region.",
+      "date": "2026-12-02T15:59:05.476409+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-on-firm-note-on-soft-inflation-data/57200"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-falls-against-majors/57183"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Edges Higher Ahead Of US ADP Employment Data",
-      "description": "Gold prices were moving higher in European trading on Wednesday, after having fallen 1 percent earlier in the session.",
-      "date": "2026-12-02T09:06:04.180701+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-edges-higher-ahead-of-us-adp-employment-data/57182"
     }
   ]
 }
