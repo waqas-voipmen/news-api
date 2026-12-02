@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T07:48:05.384201+00:00",
+  "fetched_at": "2026-12-02T08:18:06.946161+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia Economy Expands At Slowest Pace Since Early 2025",
+      "description": "Australia's economy expanded at the slowest pace in more than a year in the third quarter on weak exports and household spending, data from the Australian Bureau of Statistics revealed Wednesday. Gross domestic product expanded 1.9 percent year-on-year in the third quarter, marking the weakest growth since the first quarter of 2025. The economy was forecast to grow 2.1 percent after rising 2.0 pe",
+      "date": "2026-12-02T07:12:06.941292+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-economy-expands-at-slowest-pace-since-early-2025/57174"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-notably-higher/57157"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market May Move Back To The Upside",
-      "description": "The China stock market on Tuesday wrote a finish to the three-day winning streak in which it had picked up more than 200 points or 5.6 percent. The Shanghai Composite Index now sits just above the 3,650-point plateau although it figures to rebound on Wednesday.",
-      "date": "2026-12-02T00:04:10.391860+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-may-move-back-to-the-upside/57156"
     }
   ]
 }
