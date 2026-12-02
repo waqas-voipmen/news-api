@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-02T23:03:05.924931+00:00",
+  "fetched_at": "2026-12-02T23:18:08.444348+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Tech Shares May Weigh On Japan Stock Market",
+      "description": "The Japan stock market has climbed higher in five consecutive trading days, advancing almost 3,625 points or 6.5 percent in that span. The Nikkei 225 now sits just above the 60,630-point plateau although it may run out of steam on Thursday.",
+      "date": "2026-12-02T22:16:08.412879+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tech-shares-may-weigh-on-japan-stock-market/57205"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "KOSPI Due For Profit Taking On Thursday",
+      "description": "The South Korea stock market has moved higher in five straight sessions, rallying almost 650 points or 13 percent along the way. The KOSPI now sits just beneath the 5,350-point plateau although investors are likely to lock in gains on Thursday.",
+      "date": "2026-12-02T22:01:08.415369+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/kospi-due-for-profit-taking-on-thursday/57204"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/eurozone-jobless-rate-rises-to-66/57188"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "CAC 40 Rises Over 1% Despite Higher Oil Prices",
-      "description": "French stocks climbed higher on Wednesday despite oil prices posting their biggest single-day gain in almost three months on Tuesday amid cocncerns about supply disruptions following fresh attacks by Iran on commercial ships along the Strait of Hormuz, and Yemen's Houtih militants continuing to attack Saudi Arabia's energy infrastructure.",
-      "date": "2026-12-02T10:33:04.551068+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-rises-over-1-despite-higher-oil-prices/57187"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German DAX Rises 0.41% On Positive Economic Data",
-      "description": "German equities extended gains on easing inflation concerns. The benchmark DAX rose 0.41% to 25,682.86. Eurostat data showed Eurozone annual inflation fell to 3.7% in November from 4% in October, below forecasts of 3.9%.",
-      "date": "2026-12-02T10:13:04.372280+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-dax-rises-041-on-positive-economic-data/57186"
     }
   ]
 }
