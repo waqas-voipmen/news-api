@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T05:33:05.966408+00:00",
+  "fetched_at": "2026-12-02T05:48:06.261593+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "European Shares Likely To Open On Cautious Note",
+      "description": "European stocks are seen opening on a cautious note on Wednesday as rising crude oil prices and bond yields rekindled inflation and rate-hike concerns.",
+      "date": "2026-12-02T04:35:06.237392+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-likely-to-open-on-cautious-note/57168"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/china-stock-market-may-move-back-to-the-upside/57156"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Win Streak May Continue For Taiwan Stock Market",
-      "description": "The Taiwan stock market has moved higher in four straight sessions, jumping more than 3,300 points or 8.6 percent along the way. The Taiwan Stock Exchange now sits just above the 41,540-point plateau and it's expected to open to the upside again on Wednesday.",
-      "date": "2026-12-01T23:34:10.393210+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-taiwan-stock-market/57155"
     }
   ]
 }
