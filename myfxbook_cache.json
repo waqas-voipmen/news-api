@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T11:33:04.375787+00:00",
+  "fetched_at": "2026-12-02T11:48:04.561259+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "CAC 40 Rises Over 1% Despite Higher Oil Prices",
+      "description": "French stocks climbed higher on Wednesday despite oil prices posting their biggest single-day gain in almost three months on Tuesday amid cocncerns about supply disruptions following fresh attacks by Iran on commercial ships along the Strait of Hormuz, and Yemen's Houtih militants continuing to attack Saudi Arabia's energy infrastructure.",
+      "date": "2026-12-02T10:33:04.551068+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-rises-over-1-despite-higher-oil-prices/57187"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-maintains-early-gains-in-mid-market/57166"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Asian Markets Trade Mixed",
-      "description": "Asian stock markets are trading mixed on Wednesday, following the broadly positive cues from Wall Street overnight, with tech-heavy markets in South Korea and Japan continued to recover following the sell-off seen last month. A spike in cruder oil prices and the related global inflationary risk weighed on market sentiment. Asian markets closed mixed on Tuesday.",
-      "date": "2026-12-02T02:16:05.685636+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-trade-mixed/57165"
     }
   ]
 }
