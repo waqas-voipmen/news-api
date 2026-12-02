@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T01:48:05.731298+00:00",
+  "fetched_at": "2026-12-02T02:03:07.724433+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia GDP Adds 0.3% In Q3",
+      "description": "Australia's gross domestic product expanded a seasonally adjusted 0.3 percent on quarter in the third quarter of 2026, the Australian Bureau of Statistics said on Wednesday.",
+      "date": "2026-12-02T00:49:07.717936+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-gdp-adds-03-in-q3/57161"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-advances-as-fed-rate-hike-bets-continue-to-increase/57149"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "NZD",
-      "title": "New Zealand Terms Of Trade Rise 0.2% In Q3",
-      "description": "New Zealand's terms of trade were up a seasonally adjusted 0.2 percent on quarter in the third quarter of 2026, Statistics New Zealand said on Wednesday.",
-      "date": "2026-12-01T20:58:05.100600+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-zealand-terms-of-trade-rise-02-in-q3/57148"
     }
   ]
 }
