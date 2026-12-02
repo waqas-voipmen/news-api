@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T16:18:03.934687+00:00",
+  "fetched_at": "2026-12-02T16:33:06.882097+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Surges 1.11% On Banking, Energy Gains",
+      "description": "Canada's S&P/TSX Composite Index rose 389.51 points to 35,381.27 Wednesday, driven by strong earnings from Bank of Montreal and Bank of NovaScotia, alongside gains in energy, materials, and healthcare sectors.",
+      "date": "2026-12-02T15:24:06.877929+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-surges-111-on-banking-energy-gains/57199"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-edges-higher-ahead-of-us-adp-employment-data/57182"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Extends Gains Amid Renewed Supply Concerns",
-      "description": "Oil prices extended gains on Wednesday after rallying to their biggest single-day gain in nearly three months the previous day following fresh attacks by Iran on commercial ships transiting the Strait of Hormuz and continued attacks by Yemen's Houthi militants against Saudi Arabia' energy infrastructure.",
-      "date": "2026-12-02T08:43:05.767169+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-extends-gains-amid-renewed-supply-concerns/57180"
     }
   ]
 }
