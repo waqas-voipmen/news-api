@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T12:48:04.022339+00:00",
+  "fetched_at": "2026-12-02T13:03:04.449359+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "U.K. Stocks Rise 0.67% Led By Energy, Mining, Financials",
+      "description": "The FTSE 100 gained 72.15 points to 10,857.54 on Wednesday, driven by strength in energy, mining, and financial sectors. Oil prices climbed to $96.47 a barrel following Iranian attacks on commercial ships and Houthi strikes on Saudi energy infrastructure.",
+      "date": "2026-12-02T11:55:04.445058+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-stocks-rise-067-led-by-energy-mining-financials/57191"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australia-economy-expands-at-slowest-pace-since-early-2025/57174"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "European Shares Likely To Open On Cautious Note",
-      "description": "European stocks are seen opening on a cautious note on Wednesday as rising crude oil prices and bond yields rekindled inflation and rate-hike concerns.",
-      "date": "2026-12-02T04:35:06.237392+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-likely-to-open-on-cautious-note/57168"
     }
   ]
 }
