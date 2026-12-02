@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T08:48:04.552998+00:00",
+  "fetched_at": "2026-12-02T09:03:04.114800+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Asian Shares Mixed In Cautious Trade",
+      "description": "Asian stocks ended mixed in cautious trade on Wednesday as a rebound in the AI trade following a volatile November offset concerns over rising crude oil prices and bond yields in international markets.",
+      "date": "2026-12-02T07:44:04.110215+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-mixed-in-cautious-trade/57177"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/hong-kong-shares-may-reverse-tuesdays-losses/57158"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Notably Higher",
-      "description": "Australian shares are trading notably higher on Wednesday, extending the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving well below the 9,000 mark, following the broadly positive cues from Wall Street overnight, with gains in iron ore miners, energy and technology stocks.",
-      "date": "2026-12-02T00:16:10.390924+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-notably-higher/57157"
     }
   ]
 }
