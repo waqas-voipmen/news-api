@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T09:18:06.013344+00:00",
+  "fetched_at": "2026-12-02T09:33:03.662174+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Shares Edge Higher Led By Commodity Stocks",
+      "description": "European stocks traded higher on Wednesday, holding near a two-week high after softer Eurozone inflation took near-term pressure off the European Central Bank.",
+      "date": "2026-12-02T08:23:03.656546+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-led-by-commodity-stocks/57179"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indonesia-shares-tipped-to-open-in-the-green/57159"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Hong Kong Shares May Reverse Tuesday's Losses",
-      "description": "The Hong Kong stock market on Tuesday ended the three-day winning streak in which it had accelerated more than 940 points or 4.1 percent. The Hang Seng Index now sits just above the 22,800-point plateau although it's likely to find renewed support on Wednesday.",
-      "date": "2026-12-02T00:19:10.389151+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/hong-kong-shares-may-reverse-tuesdays-losses/57158"
     }
   ]
 }
