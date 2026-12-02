@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T22:03:05.385252+00:00",
+  "fetched_at": "2026-12-02T22:18:07.188584+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Ticks Higher As Investors Parse ADP Jobs Data Amid Fed Rate Hike Expectations",
+      "description": "The U.S. Dollar value crept up on Wednesday as traders re-assessed their bets on rate hike by the U.S. Federal Reserve in December and next year amid private business jobs data release.",
+      "date": "2026-12-02T21:01:07.182469+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-ticks-higher-as-investors-parse-adp-jobs-data-amid-fed-rate-hike-expectations/57202"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-falls-amid-risk-on-mood/57185"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Extend Losses As Inflation Concerns Resurface Before RBI Decision",
-      "description": "Indian shares fell sharply on Wednesday, extending losses from the previous session as rising crude oil prices and higher U.S. Treasury yields prompted uncertainty ahead of the Reserve Bank of India's monetary policy decision this week.",
-      "date": "2026-12-02T09:36:04.226088+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-extend-losses-as-inflation-concerns-resurface-before-rbi-decision/57184"
     }
   ]
 }
