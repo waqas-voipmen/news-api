@@ -903,7 +903,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "6.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Rate",
@@ -1351,5 +1352,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-02T09:01:11.244420+00:00"
 }
