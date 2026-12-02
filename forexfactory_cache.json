@@ -865,7 +865,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-134.2B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Spanish Unemployment Change",
@@ -1349,5 +1350,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-02T07:45:29.383247+00:00"
 }
