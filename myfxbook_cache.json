@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T10:03:05.594618+00:00",
+  "fetched_at": "2026-12-02T10:18:04.185167+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Edges Higher Ahead Of US ADP Employment Data",
+      "description": "Gold prices were moving higher in European trading on Wednesday, after having fallen 1 percent earlier in the session.",
+      "date": "2026-12-02T09:06:04.180701+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-edges-higher-ahead-of-us-adp-employment-data/57182"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australia-gdp-adds-03-in-q3/57161"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Inflation Dips 0.3% In November",
-      "description": "Consumer prices in South Korea were down a seasonally adjusted 0.3 percent on month in November, Statistics Korea said on Wednesday.",
-      "date": "2026-12-02T00:44:05.726867+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-inflation-dips-03-in-november/57160"
     }
   ]
 }
