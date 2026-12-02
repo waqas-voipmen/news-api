@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-02T02:03:07.724433+00:00",
+  "fetched_at": "2026-12-02T02:33:08.961992+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Higher Open Predicted For Thai Stock Market",
+      "description": "The Thai stock market on Tuesday ended the two-day winning streak in which it had spiked almost 60 points or 4 percent. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau although it figures to reverse those losses on Wednesday.",
+      "date": "2026-12-02T01:05:08.956171+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/higher-open-predicted-for-thai-stock-market/57163"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Sharply Higher",
+      "description": "The Japanese stock market is trading sharply higher on Wednesday, extending the gains in the previous four sessions, following the broadly positive cues from Wall Street overnight. The Nikkei 225 is moving above the 61,650 level, with gains in financial and technology stocks partially offset by weakness in automaker stocks.",
+      "date": "2026-12-02T01:01:08.957006+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-sharply-higher/57162"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-shares-may-reclaim-5300-point-level/57151"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australia GDP Data Due On Wednesday",
-      "description": "Australia will on Wednesday release Q3 figures for gross domestic product, highlighting a modest day for Asia-Pacific economic activity.",
-      "date": "2026-12-01T21:35:06.158316+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australia-gdp-data-due-on-wednesday/57150"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Advances As Fed Rate Hike Bets Continue To Increase",
-      "description": "The U.S. Dollar value moved higher on Tuesday as investors reinforced their bets on a quarter-point interest rate hike by the U.S. Federal Reserve in its upcoming meeting after Iran stepped up its offensive against the U.S., triggering re-escalation concerns, which renewed oil-linked inflation worries.",
-      "date": "2026-12-01T21:01:05.099101+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-advances-as-fed-rate-hike-bets-continue-to-increase/57149"
     }
   ]
 }
