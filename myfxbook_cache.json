@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T23:33:33.448477+00:00",
+  "fetched_at": "2026-12-02T23:48:11.448648+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Give Up 1,600-Point Level",
+      "description": "The Malaysia stock market has moved lower in back-to-back sessions, falling almost 7 points or 0.4 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,600-point plateau and it may remain stuck in neutral on Thursday.",
+      "date": "2026-12-02T22:31:11.419030+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-give-up-1600-point-level/57206"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/warren-buffett-the-legacy-of-a-legendary-investor/57189"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Eurozone Jobless Rate Rises To 6.6%",
-      "description": "The euro area unemployment rate edged up in October as geopolitical tensions and rising interest rates weighed on job creation, official data revealed Wednesday. The jobless rate rose to 6.6 percent in October from 6.5 percent in September, Eurostat reported. In the same period last year, the unemployment rate was 6.3 percent.",
-      "date": "2026-12-02T11:20:04.125076+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/eurozone-jobless-rate-rises-to-66/57188"
     }
   ]
 }
