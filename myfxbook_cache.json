@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T17:48:06.843591+00:00",
+  "fetched_at": "2026-12-02T18:03:09.315178+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Markets Close On Firm Note On Positive Economic Data, Corporate News",
+      "description": "European markets closed on a bright note on Wednesday, supported by firm commodity prices, soft euro area inflation data, report showing a drop in employment in major European economies, and some positive corporate news.",
+      "date": "2026-12-02T17:00:09.294093+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-close-on-firm-note-on-positive-economic-data-corporate-news/57201"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-extend-losses-as-inflation-concerns-resurface-before-rbi-decision/57184"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Falls Against Majors",
-      "description": "The Japanese yen weakened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-02T09:17:04.350806+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-falls-against-majors/57183"
     }
   ]
 }
