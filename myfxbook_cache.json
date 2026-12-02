@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T14:48:09.828957+00:00",
+  "fetched_at": "2026-12-02T15:18:08.441083+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Private Sector Adds 76,000 Jobs In November, Roughly In Line With Estimates",
+      "description": "A report released by payroll processor ADP on Wednesday showed private sector employment increased roughly in line with economist estimates in the month of November. ADP said private sector employment climbed by 76,000 jobs in November after rising by a downwardly revised 67,000 jobs in October.",
+      "date": "2026-12-02T13:51:08.426714+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-private-sector-adds-76000-jobs-in-november-roughly-in-line-with-estimates/57196"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-extends-gains-amid-renewed-supply-concerns/57180"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "European Shares Edge Higher Led By Commodity Stocks",
-      "description": "European stocks traded higher on Wednesday, holding near a two-week high after softer Eurozone inflation took near-term pressure off the European Central Bank.",
-      "date": "2026-12-02T08:23:03.656546+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-led-by-commodity-stocks/57179"
     }
   ]
 }
