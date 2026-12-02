@@ -916,7 +916,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "6.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "MPC Member Mann Speaks",
@@ -1352,5 +1353,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-02T10:00:31.334895+00:00"
 }
