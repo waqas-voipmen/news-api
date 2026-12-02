@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T09:33:03.662174+00:00",
+  "fetched_at": "2026-12-02T09:48:05.771664+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Extends Gains Amid Renewed Supply Concerns",
+      "description": "Oil prices extended gains on Wednesday after rallying to their biggest single-day gain in nearly three months the previous day following fresh attacks by Iran on commercial ships transiting the Strait of Hormuz and continued attacks by Yemen's Houthi militants against Saudi Arabia' energy infrastructure.",
+      "date": "2026-12-02T08:43:05.767169+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-extends-gains-amid-renewed-supply-concerns/57180"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-inflation-dips-03-in-november/57160"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indonesia Shares Tipped To Open In The Green",
-      "description": "The Indonesia stock market has moved higher in four consecutive trading days, improving almost 280 points or 5.3 percent along the way. The Jakarta Composite Index now sits just above the 5,475-point plateau and it's got a solid lead again for Wednesday's trade.",
-      "date": "2026-12-02T00:34:10.386778+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indonesia-shares-tipped-to-open-in-the-green/57159"
     }
   ]
 }
