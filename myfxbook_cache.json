@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T00:03:09.565416+00:00",
+  "fetched_at": "2026-12-03T00:18:08.215176+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Extend Wednesday's Losses",
+      "description": "The Singapore stock market has finished lower in two of three trading days since the end of the two-day winning streak in which it had climbed almost 65 points or 1.3 percent. The Straits Times Index now sits just above the 4,970-point plateau, and it may take further damage on Thursday.",
+      "date": "2026-12-02T23:01:08.206923+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-wednesdays-losses/57208"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/canadian-equities-set-for-higher-open-amid-earnings-gains/57192"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "U.K. Stocks Rise 0.67% Led By Energy, Mining, Financials",
-      "description": "The FTSE 100 gained 72.15 points to 10,857.54 on Wednesday, driven by strength in energy, mining, and financial sectors. Oil prices climbed to $96.47 a barrel following Iranian attacks on commercial ships and Houthi strikes on Saudi energy infrastructure.",
-      "date": "2026-12-02T11:55:04.445058+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-stocks-rise-067-led-by-energy-mining-financials/57191"
     }
   ]
 }
