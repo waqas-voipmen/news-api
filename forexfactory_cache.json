@@ -1131,11 +1131,12 @@
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
         "forecast": "-0.3%",
-        "previous": "1.0%",
+        "previous": "1.2%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Claims",
@@ -1147,7 +1148,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "181K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final Services PMI",
@@ -1354,5 +1356,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-03T13:30:47.509395+00:00"
 }
