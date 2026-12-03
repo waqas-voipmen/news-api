@@ -967,7 +967,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Goods Trade Balance",
@@ -1355,5 +1356,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-03T00:00:18.832484+00:00"
 }
