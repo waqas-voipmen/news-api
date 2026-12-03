@@ -1200,7 +1200,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-24B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "French Industrial Production m/m",
@@ -1359,5 +1360,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-03T15:30:16.648563+00:00"
 }
