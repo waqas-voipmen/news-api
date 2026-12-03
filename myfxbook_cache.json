@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T23:03:50.922283+00:00",
+  "fetched_at": "2026-12-03T23:18:14.857008+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares Overdue For Profit Taking",
+      "description": "The South Korea stock market has moved higher in six straight sessions, rallying almost 820 points or 16.2 percent along the way. The KOSPI now sits just beneath the 5,520-point plateau although investors are likely to lock in gains on Friday.",
+      "date": "2026-12-03T22:04:14.805218+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-overdue-for-profit-taking/57265"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57248"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "DAX Trades Near The Flatline",
-      "description": "The DAX benchmark that tracks the performance of the 40 largest companies listed on the Frankfurt Stock Exchange is trading mildly above the flatline. The index reflected the global caution ahead of Nvidia CEO Jensen Huang's public testimony before a U.S. Senate committee on Thursday. Worries about the potential disruption from AI models also swayed sentiment.",
-      "date": "2026-12-03T10:46:04.058354+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-trades-near-the-flatline/57246"
     }
   ]
 }
