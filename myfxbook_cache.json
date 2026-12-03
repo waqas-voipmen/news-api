@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T23:48:11.448648+00:00",
+  "fetched_at": "2026-12-03T00:03:09.565416+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia Services PMI Sinks To 46.3 In November - S&P Global",
+      "description": "The services sector in Australia continued to contract in November, and at a faster rate, the latest survey from S&P Global revealed on Thursday with a services PMI score of 46.3.",
+      "date": "2026-12-02T22:48:09.550128+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-services-pmi-sinks-to-463-in-november---sp-global/57207"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/uk-stocks-rise-067-led-by-energy-mining-financials/57191"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Warren Buffett: The Legacy Of A Legendary Investor",
-      "description": "Warren Buffett's death marked the end of an era for Berkshire Hathaway. The billionaire investor, who was the Chairman Emeritus of the company, left behind a legacy built on value investing and long-term compounding. Buffett, who headed the Omaha, Nebraska-based conglomerate since 1965 until he stepped down as chairman in September 2026, passed away peacefully, the company said in a statement.",
-      "date": "2026-12-02T11:27:04.124612+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/warren-buffett-the-legacy-of-a-legendary-investor/57189"
     }
   ]
 }
