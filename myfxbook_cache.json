@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-03T10:03:19.839836+00:00",
+  "fetched_at": "2026-12-03T11:31:31.114494+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Rises Against Majors",
+      "description": "The Japanese yen strengthened against other major currencies in the European session on Thursday.",
+      "date": "2026-12-03T09:36:31.106528+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-rises-against-majors/57242"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares End Off Day's Lows",
+      "description": "Indian shares cut early gains to end marginally lower on Thursday, extending losses for a third straight session as investors braced for the Reserve Bank of India's monetary policy decision on Friday, with a 25-basis point rate rise largely factored in by markets.",
+      "date": "2026-12-03T09:33:31.108057+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-end-off-days-lows/57241"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Extends Gains Ahead Of US Jobs Report",
+      "description": "Gold prices traded higher on Thursday, extending gains from the previous session as oil prices fell after a two-day gain and bond yields eased from recent highs.",
+      "date": "2026-12-03T09:18:31.108963+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-extends-gains-ahead-of-us-jobs-report/57240"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/lower-open-called-for-hong-kong-shares/57215"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market Mat Hand Back Wednesday's Gains",
-      "description": "The China stock market bounced higher again on Wednesday, one day after ending the three-day winning streak in which it had picked up more than 200 points or 5.6 percent. The Shanghai Composite Index now sits just beneath the 3,670-point plateau although it figures to head south again on Thursday.",
-      "date": "2026-12-03T00:01:05.180213+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-mat-hand-back-wednesdays-gains/57214"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australia Has A$1.538 Billion Trade Surplus In October",
-      "description": "Australia posted a seasonally adjusted merchandise trade surplus of A$1.538 billion in October, the Australian Bureau of Statistics said on Thursday.",
-      "date": "2026-12-02T23:55:05.181100+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australia-has-a1538-billion-trade-surplus-in-october/57213"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Services Sector Ebbs In November - S&P Global",
-      "description": "The services sector in Japan continue to expand in November, albeit at a slower pace, the latest survey from S&P Global revealed on Thursday with a services PMI score of 50.9.",
-      "date": "2026-12-02T23:49:05.181582+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-services-sector-ebbs-in-november---sp-global/57212"
     }
   ]
 }
