@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T23:18:14.857008+00:00",
+  "fetched_at": "2026-12-03T23:33:07.537580+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May Spin Its Wheels On Friday",
+      "description": "The Japan stock market has climbed higher in six consecutive trading days, advancing almost 4,600 points or 8.1 percent in that span. The Nikkei 225 now sits just above the 61,600-point plateau although it may run out of steam on Wednesday.",
+      "date": "2026-12-03T22:19:07.526655+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-spin-its-wheels-on-friday/57266"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-climbs-amid-rising-intervention-risks/57250"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides Against Majors",
-      "description": "The British pound weakened against other major currencies in the European session on Thursday.",
-      "date": "2026-12-03T11:26:04.617633+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57248"
     }
   ]
 }
