@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T09:48:04.249404+00:00",
+  "fetched_at": "2026-12-03T10:03:19.839836+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Slips After Two-day Gain",
+      "description": "Oil prices were moving lower on Thursday after rising for two straight sessions amid intensifying clashes between Washington and Tehran over the Strait of Hormuz.",
+      "date": "2026-12-03T08:46:19.812653+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-slips-after-two-day-gain/57232"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-services-sector-ebbs-in-november---sp-global/57212"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Hong Kong Private Sector Slumps In November - S&P Global",
-      "description": "The private sector in Hong Kong fell into contraction in November, the latest survey from S&P Global revealed on Thursday with a PMI score of 49.2.",
-      "date": "2026-12-02T23:45:06.893590+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/hong-kong-private-sector-slumps-in-november---sp-global/57211"
     }
   ]
 }
