@@ -980,7 +980,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.54B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "RatingDog Services PMI",
@@ -1356,5 +1357,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-03T00:30:32.497006+00:00"
 }
