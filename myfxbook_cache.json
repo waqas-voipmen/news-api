@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T23:33:07.537580+00:00",
+  "fetched_at": "2026-12-03T23:48:08.202991+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Little Movement Expected For Malaysia Stock Market",
+      "description": "The Malaysia stock market has moved lower in three straight sessions, falling almost 15 points or 0.9 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,600-point plateau and it's likely to remain in that neighborhood again on Friday.",
+      "date": "2026-12-03T22:34:08.183501+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/little-movement-expected-for-malaysia-stock-market/57267"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-rises-mildly/57251"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Climbs Amid Rising Intervention Risks",
-      "description": "The Japanese yen strengthened against other major currencies in the European session on Thursday, in anticipation of another potential wave of action by the Japanese government.",
-      "date": "2026-12-03T11:38:28.051338+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-climbs-amid-rising-intervention-risks/57250"
     }
   ]
 }
