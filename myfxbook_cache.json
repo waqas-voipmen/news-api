@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T22:03:07.832632+00:00",
+  "fetched_at": "2026-12-03T22:18:05.220227+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Ticks Higher As Investors Assess Jobs Data Amid Expectations Of Fed Rate Hike",
+      "description": "The U.S. Dollar value inched higher on Thursday, as market participants parsed a slew of jobs data released this week along with the initial jobless claims report from today. Economists have increased their bets on a rate hike in the U.S. next week.",
+      "date": "2026-12-03T21:01:05.216878+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-ticks-higher-as-investors-assess-jobs-data-amid-expectations-of-fed-rate-hike/57263"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-rises-against-majors/57242"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares End Off Day's Lows",
-      "description": "Indian shares cut early gains to end marginally lower on Thursday, extending losses for a third straight session as investors braced for the Reserve Bank of India's monetary policy decision on Friday, with a 25-basis point rate rise largely factored in by markets.",
-      "date": "2026-12-03T09:33:31.108057+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-off-days-lows/57241"
     }
   ]
 }
