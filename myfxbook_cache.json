@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T11:48:05.478158+00:00",
+  "fetched_at": "2026-12-03T12:03:04.062898+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "DAX Trades Near The Flatline",
+      "description": "The DAX benchmark that tracks the performance of the 40 largest companies listed on the Frankfurt Stock Exchange is trading mildly above the flatline. The index reflected the global caution ahead of Nvidia CEO Jensen Huang's public testimony before a U.S. Senate committee on Thursday. Worries about the potential disruption from AI models also swayed sentiment.",
+      "date": "2026-12-03T10:46:04.058354+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-trades-near-the-flatline/57246"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indonesia-shares-may-take-further-damage-on-thursday/57217"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Called For Hong Kong Shares",
-      "description": "The Hong Kong stock market has tracked lower in consecutive days, sinking almost 250 points or 1.2 percent in that span. The Hang Seng Index now sits just above the 22,660-point plateau and it's expected to continued consolidation on Thursday.",
-      "date": "2026-12-03T00:16:05.179528+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-called-for-hong-kong-shares/57215"
     }
   ]
 }
