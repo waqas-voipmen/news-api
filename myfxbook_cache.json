@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T15:48:13.353943+00:00",
+  "fetched_at": "2026-12-03T16:03:05.853428+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Factory Orders Jump 1.0% In October, Much More Than Expected",
+      "description": "A report released by the Commerce Department on Thursday showed new orders for U.S. manufactured goods increased by much more than expected in the month of October. The Commerce Department said factory orders shot up by 1.0 percent in October after surging by an upwardly revised 2.0 percent in September.",
+      "date": "2026-12-03T14:49:05.849940+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-factory-orders-jump-10-in-october-much-more-than-expected/57261"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-end-off-days-lows/57241"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Extends Gains Ahead Of US Jobs Report",
-      "description": "Gold prices traded higher on Thursday, extending gains from the previous session as oil prices fell after a two-day gain and bond yields eased from recent highs.",
-      "date": "2026-12-03T09:18:31.108963+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-extends-gains-ahead-of-us-jobs-report/57240"
     }
   ]
 }
