@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T13:21:05.748507+00:00",
+  "fetched_at": "2026-12-03T15:17:01.314256+00:00",
   "periods": {
     "week": [
       {
@@ -1144,7 +1144,7 @@
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
         "forecast": "192K",
-        "previous": "189K",
+        "previous": "191K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -1161,7 +1161,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "53.8",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ISM Services PMI",
@@ -1173,7 +1174,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "55.8",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Factory Orders m/m",
@@ -1181,11 +1183,12 @@
         "date": "2026-12-03T10:00:00-05:00",
         "impact": "Low",
         "forecast": "0.4%",
-        "previous": "1.8%",
+        "previous": "2.0%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Natural Gas Storage",

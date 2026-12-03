@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-03T12:48:28.054725+00:00",
+  "fetched_at": "2026-12-03T15:16:43.513298+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Jobless Claims Unexpectedly Fall To Multi-Decade Low",
+      "description": "A day ahead of the release of the more closely watched monthly jobs report, the Labor Department released a report on Thursday showing first-time claims for U.S. unemployment benefits unexpectedly declined in the week ended November 28th. The Labor Department said initial jobless claims fell to 181,000, a decrease of 10,000 from the previous week's revised level of 191,000.",
+      "date": "2026-12-03T13:50:43.495801+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-jobless-claims-unexpectedly-fall-to-multi-decade-low/57258"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Eurozone Producer Prices Rise Further On High Energy Costs",
+      "description": "Euro area industrial producer price inflation accelerated for fourth month in a row in October, driven by higher energy costs, preliminary data from the Eurostat showed on Thursday. The industrial producer price index for the domestic market rose 13.1 percent year-on-year following an 11.2 percent gain in the previous month. Economists had expected a 12.6 percent increase.",
+      "date": "2026-12-03T13:07:43.496354+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/eurozone-producer-prices-rise-further-on-high-energy-costs/57256"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hormel Foods Warns On FY27 Adj. Earnings Despite Turnaround In Q4; Stock Down",
+      "description": "Shares of Hormel Foods Corp. were losing around 8 percent in pre-market activity on the NYSE on Thursday, after the branded food company issued cautious outlook for fiscal 2027 adjusted earnings. The company also reported lower net sales in its fourth quarter. However, the company recorded a profit in its fourth quarter, compared to prior year's loss, and issued positive earnings...",
+      "date": "2026-12-03T12:45:43.497212+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hormel-foods-warns-on-fy27-adj-earnings-despite-turnaround-in-q4-stock-down/57255"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Weekly Jobless Claims Unexpectedly Fall To 181,000",
+      "description": "A day ahead of the release of the more closely watched monthly jobs report, the Labor Department released a report on Thursday showing first-time claims for U.S. unemployment benefits unexpectedly declined in the week ended November 28th.",
+      "date": "2026-12-03T12:39:43.498701+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-weekly-jobless-claims-unexpectedly-fall-to-181000/57254"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "FTSE 100 Edges Up",
+      "description": "The FTSE 100 benchmark extended gains on Thursday amidst a mildly positive market sentiment. Worries about the AI trade persisted as markets watched the fiasco surrounding chip giant NVIDIA. The Federal Reserve's interest rate decision next week also capped gains.",
+      "date": "2026-12-03T12:32:43.499596+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-edges-up/57253"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -96,66 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-slips-after-two-day-gain/57232"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Flat To Slightly Higher In Lackluster Trade",
-      "description": "European stocks were flat to slightly higher on Thursday ahead of Nvidia chief Jensen Huang's testimony before the Senate Banking Committee later today and the release of all-important U.S. nonfarm payrolls report on Friday, heading into next week's Federal Reserve policy meeting.",
-      "date": "2026-12-03T08:16:05.174663+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-flat-to-slightly-higher-in-lackluster-trade/57231"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Mixed As Traders Eye US Jobs Report",
-      "description": "Asian stocks ended mixed on Thursday as the U.S. inquiry into Nvidia widened and fighting intensified between Washington and Tehran over the Strait of Hormuz.",
-      "date": "2026-12-03T07:42:05.175830+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mixed-as-traders-eye-us-jobs-report/57229"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Poised For Mixed Open",
-      "description": "European stocks are seen opening mixed on Thursday, with tech stocks likely to be in focus after Nvidia chief Jensen Huang reportedly admitted under oath that some of the company's chips had been diverted to China. The reinstated CEO testifies before the Senate Banking Committee later today.",
-      "date": "2026-12-03T04:43:05.176057+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-poised-for-mixed-open/57223"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Service Sector Growth Strengthens",
-      "description": "China's service sector expanded at a faster pace in November, underpinned by rising new orders and slower cost inflation, survey data compiled by S&P Global showed on Thursday.\nThe headline RatingDog services Purchasing Managers' Index rose unexpectedly to 51.4 in November from 50.8 in October.",
-      "date": "2026-12-03T03:52:05.176357+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-service-sector-growth-strengthens/57222"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Give Up Early Gains",
-      "description": "Indian shares struggled for direction in early trade on Thursday, with rising oil prices and caution ahead of the RBI's rate decision keeping investors nervous.",
-      "date": "2026-12-03T03:40:05.177421+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57221"
     }
   ]
 }
