@@ -1105,11 +1105,12 @@
         "date": "2026-12-03T05:00:00-05:00",
         "impact": "Low",
         "forecast": "1.5%",
-        "previous": "2.5%",
+        "previous": "2.6%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "French 10-y Bond Auction",
@@ -1365,5 +1366,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-03T10:01:29.726115+00:00"
 }
