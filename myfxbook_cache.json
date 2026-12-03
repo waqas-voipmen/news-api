@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-03T12:33:04.622461+00:00",
+  "fetched_at": "2026-12-03T12:48:28.054725+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "CAC 40 Rises Mildly",
+      "description": "The CAC 40 index that tracks the 40 largest French stocks based on the Euronext Paris is trading in mildly positive territory, supported by favorable sentiment towards the artificial intelligence trade. However, caution lingers as markets weigh the impact of NVIDIA CEO's hearing before a U.S. Senate Committee. Renewed worries about the impact of AI on cryptography also weighed on risk appetite.",
+      "date": "2026-12-03T11:42:28.050159+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-rises-mildly/57251"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Climbs Amid Rising Intervention Risks",
+      "description": "The Japanese yen strengthened against other major currencies in the European session on Thursday, in anticipation of another potential wave of action by the Japanese government.",
+      "date": "2026-12-03T11:38:28.051338+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-climbs-amid-rising-intervention-risks/57250"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57221"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Seen Higher After Two-day Selloff",
-      "description": "Indian shares are seen opening on a positive note on Thursday as investors react to firm global cues and await the Reserve Bank of India's monetary policy decision on Friday, with a 25-basis point rate rise largely factored in by markets.",
-      "date": "2026-12-03T01:38:05.177963+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-after-two-day-selloff/57220"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Thai Stock Market May See Continued Consolidation On Thursday",
-      "description": "The Thai stock market has finished lower in two straight sessions, dropping more than a dozen points or 0.8 percent in that span. The Stock Exchange of Thailand now sits just beneath the 1,460-point plateau and it's likely to open under water again on Thursday.",
-      "date": "2026-12-03T01:01:05.178478+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/thai-stock-market-may-see-continued-consolidation-on-thursday/57218"
     }
   ]
 }
