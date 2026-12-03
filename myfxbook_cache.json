@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T15:18:07.912723+00:00",
+  "fetched_at": "2026-12-03T15:33:15.231205+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Services Index Unexpectedly Rises To Nine-Month High In November",
+      "description": "The Institute for Supply Management released a report on Thursday showing an unexpected increase by its reading on U.S. service sector activity in the month of November. The ISM said its services PMI rose to 55.8 in November after edging down to 54.5 in October, with a reading above 50 indicating growth. Economists had expected the index to come in unchanged.",
+      "date": "2026-12-03T14:27:15.223326+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-services-index-unexpectedly-rises-to-nine-month-high-in-november/57260"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-extends-gains-ahead-of-us-jobs-report/57240"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Slips After Two-day Gain",
-      "description": "Oil prices were moving lower on Thursday after rising for two straight sessions amid intensifying clashes between Washington and Tehran over the Strait of Hormuz.",
-      "date": "2026-12-03T08:46:19.812653+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-slips-after-two-day-gain/57232"
     }
   ]
 }
