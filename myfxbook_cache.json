@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-03T12:18:23.926426+00:00",
+  "fetched_at": "2026-12-03T12:33:04.622461+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "Pound Slides Against Majors",
+      "description": "The British pound weakened against other major currencies in the European session on Thursday.",
+      "date": "2026-12-03T11:26:04.617633+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57248"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/thai-stock-market-may-see-continued-consolidation-on-thursday/57218"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indonesia Shares May Take Further Damage On Thursday",
-      "description": "The Indonesia stock market on Wednesday ended the four-day winning streak in which it had jumped almost 280 points or 5.3 percent. The Jakarta Composite Index now sits just above the 5,430-point plateau and it's looking at another soft start again on Thursday.",
-      "date": "2026-12-03T00:31:05.178841+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indonesia-shares-may-take-further-damage-on-thursday/57217"
     }
   ]
 }
