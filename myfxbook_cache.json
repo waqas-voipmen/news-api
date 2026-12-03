@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-03T00:33:08.130463+00:00",
+  "fetched_at": "2026-12-03T00:48:06.903855+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hong Kong Private Sector Slumps In November - S&P Global",
+      "description": "The private sector in Hong Kong fell into contraction in November, the latest survey from S&P Global revealed on Thursday with a PMI score of 49.2.",
+      "date": "2026-12-02T23:45:06.893590+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hong-kong-private-sector-slumps-in-november---sp-global/57211"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Private Sector Accelerates In November - S&P Global",
+      "description": "The private sector in Singapore continued to expand in November, the latest survey from S&P Global revealed on Thursday with a PMI score of 57.0.",
+      "date": "2026-12-02T23:42:06.895176+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-private-sector-accelerates-in-november---sp-global/57210"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market Tipped To Open In The Red",
+      "description": "The Taiwan stock market on Wednesday wrote a finish to the four-day winning streak in which it had rallied more than 3,300 points or 8.6 percent. The Taiwan Stock Exchange now sits just above the 41,250-point plateau and it's expected to extend its losses on Thursday.",
+      "date": "2026-12-02T23:31:06.897134+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-tipped-to-open-in-the-red/57209"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/canadian-market-surges-111-on-banking-energy-gains/57199"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Private Sector Adds 76,000 Jobs In November, Roughly In Line With Estimates",
-      "description": "A report released by payroll processor ADP on Wednesday showed private sector employment increased roughly in line with economist estimates in the month of November. ADP said private sector employment climbed by 76,000 jobs in November after rising by a downwardly revised 67,000 jobs in October.",
-      "date": "2026-12-02T13:51:08.426714+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-private-sector-adds-76000-jobs-in-november-roughly-in-line-with-estimates/57196"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Private Sector Employment Climbs Roughly In Line With Estimates In November",
-      "description": "A report released by payroll processor ADP on Wednesday showed private sector employment increased roughly in line with economist estimates in the month of November.",
-      "date": "2026-12-02T12:25:04.555086+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-private-sector-employment-climbs-roughly-in-line-with-estimates-in-november/57193"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Canadian Equities Set For Higher Open Amid Earnings Gains",
-      "description": "Canadian shares are poised to open higher Wednesday, supported by strong fourth-quarter earnings from Bank of Montreal and Bank of Nova Scotia, alongside firm commodity prices. Upcoming jobs reports from Canada and the U.S. may temper investor sentiment.",
-      "date": "2026-12-02T12:18:04.555390+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/canadian-equities-set-for-higher-open-amid-earnings-gains/57192"
     }
   ]
 }
