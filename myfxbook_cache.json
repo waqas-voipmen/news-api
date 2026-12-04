@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-04T22:03:04.244706+00:00",
+  "fetched_at": "2026-12-04T22:18:06.021526+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Slips As Investors Weigh Rate Hike Possibilities Against Softer Jobs Report",
+      "description": "The U.S. Dollar value ticked lower on Friday, as traders recalibrated their bets on the rate hikes by the U.S. Federal Reserve in the next year following today's shockingly lower job growth report as it could force policymakers to rethink on an aggressively restricting monetary policy.",
+      "date": "2026-12-04T21:01:06.015354+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-slips-as-investors-weigh-rate-hike-possibilities-against-softer-jobs-report/57309"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-snap-three-day-losing-streak/57292"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Falls Against Majors",
-      "description": "The Australian dollar weakened against other major currencies in the European session on Friday.",
-      "date": "2026-12-04T09:28:05.879931+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/57291"
     }
   ]
 }
