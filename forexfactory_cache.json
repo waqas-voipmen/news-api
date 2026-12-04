@@ -1237,7 +1237,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Retail Sales m/m",
@@ -1249,7 +1250,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Employment Change",
@@ -1360,5 +1362,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-04T10:07:47.557368+00:00"
 }
