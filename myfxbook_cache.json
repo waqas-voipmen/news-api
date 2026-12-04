@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-04T10:18:05.373277+00:00",
+  "fetched_at": "2026-12-04T10:33:05.888852+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Snap Three-day Losing Streak",
+      "description": "Indian shares closed higher on Friday to snap a three-day losing streak, with investor sentiment underpinned by lower crude oil prices, a stronger rupee and a global slump in artificial intelligence stocks.",
+      "date": "2026-12-04T09:31:05.878405+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-snap-three-day-losing-streak/57292"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Falls Against Majors",
+      "description": "The Australian dollar weakened against other major currencies in the European session on Friday.",
+      "date": "2026-12-04T09:28:05.879931+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/57291"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/hong-kong-shares-may-find-traction-on-friday/57271"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market May Tick Higher On Friday",
-      "description": "The China stock market has finished lower in two of three trading days since the end of the three-day winning streak in which it had picked up more than 200 points or 5.6 percent. The Shanghai Composite Index now sits just above the 3,660-point plateau and it's likely to see little movement again on Friday.",
-      "date": "2026-12-04T00:04:11.462639+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-may-tick-higher-on-friday/57270"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Taiwan Stock Market May Be Stuck In Neutral",
-      "description": "The Taiwan stock market bounced higher again on Thursday, one day after snapping the four-day winning streak in which it had rallied more than 3,300 points or 8.6 percent. The Taiwan Stock Exchange now sits just beneath the 42,050-point plateau although it's expected to spin its wheels on Friday.",
-      "date": "2026-12-03T23:34:11.463317+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-be-stuck-in-neutral/57269"
     }
   ]
 }
