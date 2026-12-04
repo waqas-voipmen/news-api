@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T11:18:16.406556+00:00",
+  "fetched_at": "2026-12-04T15:21:16.536433+00:00",
   "periods": {
     "week": [
       {
@@ -1265,7 +1265,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "23.9K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Rate",
@@ -1277,7 +1278,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "6.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Average Hourly Earnings m/m",
@@ -1289,7 +1291,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Non-Farm Employment Change",
@@ -1297,11 +1300,12 @@
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
         "forecast": "92K",
-        "previous": "165K",
+        "previous": "144K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-6K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Rate",
@@ -1313,7 +1317,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Buba President Nagel Speaks",
@@ -1337,7 +1342,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "55.8",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Prelim UoM Consumer Sentiment",
@@ -1349,7 +1355,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "55.7",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Prelim UoM Inflation Expectations",
@@ -1361,7 +1368,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.5%",
+        "actual_src": "forexfactory"
       }
     ]
   }
