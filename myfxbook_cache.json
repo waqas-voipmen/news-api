@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-04T10:48:05.434732+00:00",
+  "fetched_at": "2026-12-04T11:03:05.885171+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "DAX Rises Mildly Amid AI Jitters",
+      "description": "Fresh AI jitters, the NVIDIA saga as well as caution about the Federal Reserve's monetary policy outlook swayed sentiment, limiting gains for the DAX. Anxiety ahead of the monthly payrolls data from the U.S. as well as the Fed's interest rate decision on Wednesday limited gains for the German benchmark scrips.",
+      "date": "2026-12-04T09:46:05.864813+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-rises-mildly-amid-ai-jitters/57293"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/steady-start-expected-for-indonesia-shares/57272"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Hong Kong Shares May Find Traction On Friday",
-      "description": "The Hong Kong stock market has tracked lower in three straight sessions, sinking almost 375 points or 1.8 percent in that span. The Hang Seng Index now sits just above the 22,530-point plateau although it may stop the bleeding on Friday.",
-      "date": "2026-12-04T00:19:11.462014+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/hong-kong-shares-may-find-traction-on-friday/57271"
     }
   ]
 }
