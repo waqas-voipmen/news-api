@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-04T00:03:03.945189+00:00",
+  "fetched_at": "2026-12-04T00:18:03.853082+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May See Mild Upside On Friday",
+      "description": "The Singapore stock market has alternated between positive and negative finishes through the last four trading days since the end of the two-day winning streak in which it had climbed almost 65 points or 1.3 percent. The Straits Times Index now sits just above the 5,010-point plateau and it's expected to remain rangebound again on Friday.",
+      "date": "2026-12-03T23:05:03.845694+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-see-mild-upside-on-friday/57268"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-edges-up/57253"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "CAC 40 Rises Mildly",
-      "description": "The CAC 40 index that tracks the 40 largest French stocks based on the Euronext Paris is trading in mildly positive territory, supported by favorable sentiment towards the artificial intelligence trade. However, caution lingers as markets weigh the impact of NVIDIA CEO's hearing before a U.S. Senate Committee. Renewed worries about the impact of AI on cryptography also weighed on risk appetite.",
-      "date": "2026-12-03T11:42:28.050159+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-rises-mildly/57251"
     }
   ]
 }
