@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T00:18:11.550699+00:00",
+  "fetched_at": "2026-12-04T10:08:24.523206+00:00",
   "periods": {
     "week": [
       {
@@ -1209,11 +1209,12 @@
         "date": "2026-12-04T02:45:00-05:00",
         "impact": "Low",
         "forecast": "0.2%",
-        "previous": "-0.5%",
+        "previous": "-0.6%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Construction PMI",
@@ -1225,7 +1226,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "43.0",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Italian Retail Sales m/m",
@@ -1362,6 +1364,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-04T10:07:47.557368+00:00"
+  }
 }
