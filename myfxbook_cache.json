@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T23:18:46.057313+00:00",
+  "fetched_at": "2026-12-06T23:33:04.382636+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May Take Further Damage On Monday",
+      "description": "The Japan stock market on Friday wrote a finish to the six-day winning streak in which it had rallied almost 4,600 points or 8.1 percent. The Nikkei 225 now sits just beneath the 59,950-point plateau and it's likely to open in the res again on Monday.",
+      "date": "2026-12-06T22:20:04.377204+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-take-further-damage-on-monday/57313"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-rises-against-majors/57298"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "CAC 40 Trades Above The Flatline",
-      "description": "The CAC 40 benchmark rose mildly on Friday despite fresh worries about the durability of the artificial intelligence trade, triggered by reports suggesting Open AI could miss its revenue goal, swaying sentiment globally.",
-      "date": "2026-12-04T10:26:08.061115+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-trades-above-the-flatline/57295"
     }
   ]
 }
