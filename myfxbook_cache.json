@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T23:03:04.751499+00:00",
+  "fetched_at": "2026-12-06T23:18:46.057313+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Extend Friday's Losses",
+      "description": "The South Korea stock market on Friday halted the six-day winning streak in which it had surged almost 820 points or 16.2 percent. The KOSPI now sits just above the 5,240-point plateau and it's likely to open under pressure again on Monday.",
+      "date": "2026-12-06T22:04:46.050720+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-fridays-losses/57312"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-trades-above-the-flatline/57295"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "DAX Rises Mildly Amid AI Jitters",
-      "description": "Fresh AI jitters, the NVIDIA saga as well as caution about the Federal Reserve's monetary policy outlook swayed sentiment, limiting gains for the DAX. Anxiety ahead of the monthly payrolls data from the U.S. as well as the Fed's interest rate decision on Wednesday limited gains for the German benchmark scrips.",
-      "date": "2026-12-04T09:46:05.864813+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-rises-mildly-amid-ai-jitters/57293"
     }
   ]
 }
