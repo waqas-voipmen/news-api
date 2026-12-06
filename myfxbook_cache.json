@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T22:33:17.227416+00:00",
+  "fetched_at": "2026-12-06T22:48:56.746169+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Retail Sales Data Due On Monday",
+      "description": "Singapore will on Monday release October numbers for retail sales, highlighting a light day for Asia-Pacific economic activity. In September, sales were down 1.0 percent on month and up 1.7 percent on year.",
+      "date": "2026-12-06T21:34:56.727754+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-retail-sales-data-due-on-monday/57311"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/dax-rises-mildly-amid-ai-jitters/57293"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Snap Three-day Losing Streak",
-      "description": "Indian shares closed higher on Friday to snap a three-day losing streak, with investor sentiment underpinned by lower crude oil prices, a stronger rupee and a global slump in artificial intelligence stocks.",
-      "date": "2026-12-04T09:31:05.878405+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-snap-three-day-losing-streak/57292"
     }
   ]
 }
