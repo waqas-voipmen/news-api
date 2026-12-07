@@ -116,7 +116,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.7",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final Employment Change q/q",
@@ -1257,5 +1258,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T09:31:03.544394+00:00"
 }
