@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T10:33:07.727716+00:00",
+  "fetched_at": "2026-12-07T10:48:05.740984+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "CAC 40 Advances As Euro Area Economy Expands In Q3",
+      "description": "The CAC 40 benchmark gained 33.53 points to 8,380.93 Monday morning, supported by Eurostat data showing Euro Area GDP expanded 1.3% year-over-year in Q3 2026. Tech stocks declined following Nvidia filing delays and OpenAI revenue target concerns.",
+      "date": "2026-12-07T09:37:05.730158+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-advances-as-euro-area-economy-expands-in-q3/57343"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares End Higher Led By IT Stocks",
+      "description": "Indian shares rose notably on Monday, with information technology stocks leading the surge, driven by persistent concerns surrounding AI-related investments.",
+      "date": "2026-12-07T09:34:05.732041+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-end-higher-led-by-it-stocks/57342"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-lower/57323"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Seen Little Changed At Open",
-      "description": "Indian shares are seen opening little changed on Monday, tracking mostly weak cues from global markets. Overall losses, if any, may remain capped by fading momentum in chip stocks globally and lingering cybersecurity concerns.",
-      "date": "2026-12-07T01:38:05.244442+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-little-changed-at-open/57322"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Notably Lower",
-      "description": "The Japanese stock market is notably lower on Monday after opening well in the green, extending the losses in the previous session, following the broadly negative cues from Wall Street on Friday. The Nikkei 225 is falling well below the 59,550 level, with weakness in financial and technology stocks partially offset by gains in automaker stocks.",
-      "date": "2026-12-07T00:46:05.617870+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57321"
     }
   ]
 }
