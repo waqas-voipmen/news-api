@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T10:18:04.883057+00:00",
+  "fetched_at": "2026-12-07T10:33:07.727716+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "German Stocks Slip On Weak Factory Orders Data",
+      "description": "Germany's DAX index posted modest losses Monday as factory orders fell 3.1% in October, defying forecasts for growth. Investors awaited the Federal Reserve's policy decision later in the week.",
+      "date": "2026-12-07T09:16:07.718311+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/german-stocks-slip-on-weak-factory-orders-data/57341"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57321"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Expected For Indonesia Shares",
-      "description": "The Indonesia stock market has tracked lower in three straight sessions, sliding more than 60 points or 1.1 percent along the way. The Jakarta Composite Index now sits just above the 5,410-point plateau and it's likely to open under water again on Monday.",
-      "date": "2026-12-07T00:35:05.618761+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-expected-for-indonesia-shares/57320"
     }
   ]
 }
