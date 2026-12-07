@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T14:48:04.450036+00:00",
+  "fetched_at": "2026-12-07T15:12:48.786404+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Jobs Data Limits Dollar's Surge",
+      "description": "The U.S. dollar extended gains against major currencies during the week ended December 4 amidst strong Fed rate hike expectations, renewed anxieties about the artificial intelligence trade, a slump in cryptocurrency prices as well as safe haven demand for the dollar. Gains were however limited by data showing an unexpected reduction in non-farm payrolls in the U.S. in the month of November.",
+      "date": "2026-12-07T13:55:48.772969+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/jobs-data-limits-dollars-surge/57348"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-shares-retreat-as-ai-concerns-deepen/57334"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "More Trade Time For Investors As Wall Street Opts For Just 1-hour Power Nap",
-      "description": "Well, Wall Street will henceforth have extended trading sessions on five days a week. Traders can make their moves 23 hours a day from hereon, accessing the market whenever they feel an entry is warranted.",
-      "date": "2026-12-07T07:51:16.186927+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/more-trade-time-for-investors-as-wall-street-opts-for-just-1-hour-power-nap/57333"
     }
   ]
 }
