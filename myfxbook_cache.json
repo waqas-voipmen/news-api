@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T17:03:04.752421+00:00",
+  "fetched_at": "2026-12-07T17:18:07.813155+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss SMI Closes Lower As Unemployment Rises To 8-Month High",
+      "description": "The Swiss equity benchmark SMI dropped 31.17 points or 0.21% to close at 15,144.25 Monday as investor caution weighed on sentiment following Switzerland's unemployment rate rising to 3.1% in November, up from 3% in October.",
+      "date": "2026-12-07T16:10:07.803493+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-smi-closes-lower-as-unemployment-rises-to-8-month-high/57352"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/uk-house-prices-rise-for-first-time-in-5-months/57337"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "European Shares Inch Lower Ahead Of Eurozone GDP Data",
-      "description": "European stocks were flat to slightly lower on Monday as investors awaited the release of revised third-quarter 2026 Eurozone GDP figures later in the day as well as Wednesday's Federal Reserve's rate decision for direction.",
-      "date": "2026-12-07T08:24:23.878555+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-inch-lower-ahead-of-eurozone-gdp-data/57335"
     }
   ]
 }
