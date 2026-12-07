@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T01:33:18.157061+00:00",
+  "fetched_at": "2026-12-07T02:03:05.622256+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Notably Lower",
+      "description": "The Japanese stock market is notably lower on Monday after opening well in the green, extending the losses in the previous session, following the broadly negative cues from Wall Street on Friday. The Nikkei 225 is falling well below the 59,550 level, with weakness in financial and technology stocks partially offset by gains in automaker stocks.",
+      "date": "2026-12-07T00:46:05.617870+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57321"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Expected For Indonesia Shares",
+      "description": "The Indonesia stock market has tracked lower in three straight sessions, sliding more than 60 points or 1.1 percent along the way. The Jakarta Composite Index now sits just above the 5,410-point plateau and it's likely to open under water again on Monday.",
+      "date": "2026-12-07T00:35:05.618761+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-expected-for-indonesia-shares/57320"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-markets-finished-mixed-on-friday/57308"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Consumer Sentiment Index Jumps To Ten-Month High In December",
-      "description": "Consumer sentiment in the U.S. has improved by much more than expected in the month of December, according to preliminary data released by the University of Michigan on Friday. The University of Michigan said its consumer sentiment index jumped to 55.7 in December after climbing to 51.5 in November. Economists had expected the index to rise to 53.0.",
-      "date": "2026-12-04T14:19:08.059234+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-consumer-sentiment-index-jumps-to-ten-month-high-in-december/57306"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Employment Unexpectedly Dips By 6,000 Jobs In November",
-      "description": "Employment in the U.S. unexpectedly saw a modest decrease in the month of November, according to a closely watched report released by the Labor Department on Friday. The Labor Department said non-farm payroll employment dipped by 6,000 jobs in November after jumping by a downwardly revised 144,000 jobs in October. Economists had expected employment to increase by about 88,000 jobs.",
-      "date": "2026-12-04T13:27:08.059512+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-employment-unexpectedly-dips-by-6000-jobs-in-november/57305"
     }
   ]
 }
