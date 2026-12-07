@@ -243,7 +243,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "5.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Current Account",
@@ -268,7 +269,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final GDP q/q",
@@ -280,7 +282,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "BRC Retail Sales Monitor y/y",
@@ -1278,5 +1281,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-07T23:51:11.724928+00:00"
+  "actuals_at": "2026-12-07T23:52:24.017150+00:00"
 }
