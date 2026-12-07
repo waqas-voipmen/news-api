@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T02:33:04.521022+00:00",
+  "fetched_at": "2026-12-07T02:48:05.249234+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares Seen Little Changed At Open",
+      "description": "Indian shares are seen opening little changed on Monday, tracking mostly weak cues from global markets. Overall losses, if any, may remain capped by fading momentum in chip stocks globally and lingering cybersecurity concerns.",
+      "date": "2026-12-07T01:38:05.244442+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-little-changed-at-open/57322"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-slips-as-investors-weigh-rate-hike-possibilities-against-softer-jobs-report/57309"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Markets Finished Mixed On Friday",
-      "description": "The major European stock market were mixed to higher on Friday, shrugging off early weakness as most of the regional bourse closed to the upside.",
-      "date": "2026-12-04T16:55:06.257138+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-markets-finished-mixed-on-friday/57308"
     }
   ]
 }
