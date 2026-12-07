@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T11:18:05.226107+00:00",
+  "fetched_at": "2026-12-07T11:33:05.673128+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Eurozone Sentix Investor Confidence Falls For Third Month",
+      "description": "Eurozone investor confidence deteriorated for the third straight month in December, pressured by German economic weakness, political uncertainty and soaring energy prices, survey data from the behavioral research institute Sentix showed Monday. The investor confidence index dropped more-than-expected to 0.7 in December, marking the lowest since July, and down from 2.4 in November. The reading was",
+      "date": "2026-12-07T10:25:05.667442+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/eurozone-sentix-investor-confidence-falls-for-third-month/57344"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-slips-slightly-lower-in-mid-market/57324"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Markets Track Wall Street Lower",
-      "description": "Asian markets are mostly lower on Monday, following the negative cues from Wall Street on Friday, as concerns about the outlook for the AI trade again resurfaced amid a U.S. warning on the possible security risks associated with advances in AI and the threat it poses to encryption-based software systems. Traders also remain cautious ahead of the US Fed's interest rate decision on Wednesday.",
-      "date": "2026-12-07T02:36:06.797739+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-lower/57323"
     }
   ]
 }
