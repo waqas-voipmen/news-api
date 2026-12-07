@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T12:03:05.685308+00:00",
+  "fetched_at": "2026-12-07T12:18:11.520758+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "FTSE 100 Up Marginally In Cautious Trade",
+      "description": "U.K. stocks moved in a tight range on Monday as investors largely refrained from making big moves, choosing to wait for fresh directional clues. Renewed concerns about returns on AI trade and anxiety ahead of the Federal Reserve's monetary policy announcement this week appeared to be rendering the mood cautious.",
+      "date": "2026-12-07T11:11:11.513699+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-up-marginally-in-cautious-trade/57345"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-edge-higher-as-it-stocks-surge-on-ai-worries/57325"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Slips Slightly Lower In Mid-market",
-      "description": "The Australian stock market is slightly lower in mid-market trading on Monday after opening well in the green, snapping a six session winning streak, following the broadly negative cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is falling to near the 9,150.00 level, with weakness in financial stocks partially offset by gains in mining and energy stocks.",
-      "date": "2026-12-07T02:40:06.796494+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-slips-slightly-lower-in-mid-market/57324"
     }
   ]
 }
