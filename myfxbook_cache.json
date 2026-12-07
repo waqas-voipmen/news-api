@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T00:33:06.224066+00:00",
+  "fetched_at": "2026-12-07T00:48:47.529956+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Open In The Red On Monday",
+      "description": "The Taiwan stock market has finished lower in two of three trading days since the end of the four-day winning streak in which it had rallied more than 3,300 points or 8.6 percent. The Taiwan Stock Exchange now sits just above the 40,960-point plateau and it may spin its wheels again on Monday.",
+      "date": "2026-12-06T23:34:47.525606+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-open-in-the-red-on-monday/57316"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-rises-on-strong-economic-data/57301"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "FTSE 100 Touches Record High",
-      "description": "The FTSE 100 benchmark surged ahead on Friday to touch an all-time high above 11,000.00. The index outperformed its European peers even as AI-related jitters and lingering anxiety ahead of the release of monthly jobs data from the U.S. capped further gains.",
-      "date": "2026-12-04T11:46:08.060466+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-touches-record-high/57300"
     }
   ]
 }

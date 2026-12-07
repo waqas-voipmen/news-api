@@ -1,31 +1,33 @@
 {
-  "fetched_at": "2026-12-07T00:33:13.775963+00:00",
+  "fetched_at": "2026-12-07T00:49:00.319066+00:00",
   "periods": {
     "week": [
       {
         "title": "ANZ Job Advertisements m/m",
         "country": "AUD",
-        "date": "2026-12-06T19:35:00-05:00",
+        "date": "2026-12-06T19:29:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "actual": ""
-      },
-      {
-        "title": "ANZ Job Advertisements m/m",
-        "country": "AUD",
-        "date": "2026-12-06T19:40:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "2.2%",
+        "previous": "0.6%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
         "time_label": "Oct data",
-        "actual": ""
+        "actual": "4.1%",
+        "actual_src": "forexfactory"
+      },
+      {
+        "title": "ANZ Job Advertisements m/m",
+        "country": "AUD",
+        "date": "2026-12-06T19:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "4.1%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": "-3.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Leading Indicators",
