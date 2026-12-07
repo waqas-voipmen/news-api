@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T09:21:24.274861+00:00",
+  "fetched_at": "2026-12-07T09:33:23.894094+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Shares Inch Lower Ahead Of Eurozone GDP Data",
+      "description": "European stocks were flat to slightly lower on Monday as investors awaited the release of revised third-quarter 2026 Eurozone GDP figures later in the day as well as Wednesday's Federal Reserve's rate decision for direction.",
+      "date": "2026-12-07T08:24:23.878555+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-inch-lower-ahead-of-eurozone-gdp-data/57335"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/soft-start-expected-for-china-stock-market/57317"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Taiwan Stock Market May Open In The Red On Monday",
-      "description": "The Taiwan stock market has finished lower in two of three trading days since the end of the four-day winning streak in which it had rallied more than 3,300 points or 8.6 percent. The Taiwan Stock Exchange now sits just above the 40,960-point plateau and it may spin its wheels again on Monday.",
-      "date": "2026-12-06T23:34:47.525606+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-open-in-the-red-on-monday/57316"
     }
   ]
 }
