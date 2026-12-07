@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T16:33:06.679502+00:00",
+  "fetched_at": "2026-12-07T16:48:07.187915+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "TSX Modestly Lower In Cautious Trade; Materials Stocks Down Sharply",
+      "description": "After a flat start and a subsequent march up north, the Canadian benchmark S&P/TSX Composite Index retreated and slipped into negative territory Monday morning.The mood in the market was cautious with investors awaiting the monetary policy announcements from the Bank of Canada and the Federal Reserve.",
+      "date": "2026-12-07T15:45:07.178486+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tsx-modestly-lower-in-cautious-trade-materials-stocks-down-sharply/57351"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-inch-lower-ahead-of-eurozone-gdp-data/57335"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Asian Shares Retreat As AI Concerns Deepen",
-      "description": "Asian stocks ended mostly lower on Monday as tech stocks fell due to lingering concerns over return on AI investments.",
-      "date": "2026-12-07T07:57:16.184144+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-retreat-as-ai-concerns-deepen/57334"
     }
   ]
 }
