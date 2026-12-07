@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T00:48:47.529956+00:00",
+  "fetched_at": "2026-12-07T01:05:27.076284+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Soft Start Expected For China Stock Market",
+      "description": "The China stock market has finished lower in two straight sessions, sinking almost 50 points or 1.3 percent in that span. The Shanghai Composite Index now sits just beneath the 3,620-point plateau and it may take further damage again on Monday.",
+      "date": "2026-12-07T00:04:27.066559+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/soft-start-expected-for-china-stock-market/57317"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-employment-unexpectedly-edges-modestly-lower-in-november/57302"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Rises On Strong Economic Data",
-      "description": "The U.S. dollar strengthened against other major currencies in the European session on Friday, due to a variety of improved U.S. economic statistics and rising Fed tightening bets.",
-      "date": "2026-12-04T11:48:08.060276+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-rises-on-strong-economic-data/57301"
     }
   ]
 }
