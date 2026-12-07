@@ -129,7 +129,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Revised GDP q/q",
@@ -141,7 +142,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "MPC Member Breeden Speaks",
@@ -1258,5 +1260,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T10:00:31.428411+00:00"
 }
