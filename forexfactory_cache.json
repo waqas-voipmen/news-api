@@ -217,7 +217,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Household Spending y/y",
@@ -229,7 +230,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-1.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Bank Lending y/y",
@@ -1274,5 +1276,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T23:30:42.340108+00:00"
 }
