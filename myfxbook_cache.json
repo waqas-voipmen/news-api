@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T00:03:45.191927+00:00",
+  "fetched_at": "2026-12-07T00:18:19.629385+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Give Up 5,000-Point Level",
+      "description": "The Singapore stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day winning streak in which it had climbed almost 65 points or 1.3 percent. The Straits Times Index now sits just beneath the 5,010-point plateau and the losses may accelerate on Monday.",
+      "date": "2026-12-06T23:04:19.615194+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-give-up-5000-point-level/57315"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-touches-record-high/57300"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Falls As European Shares Trade Lower",
-      "description": "The Australian dollar weakened against other major currencies in the European session on Friday, as European stocks traded lower, with technology stocks coming under heavy selling pressure after the Wall Street Journal reported that OpenAI is falling behind the internal targets for the fourth-quarter revenue.",
-      "date": "2026-12-04T11:24:08.060743+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-falls-as-european-shares-trade-lower/57299"
     }
   ]
 }
