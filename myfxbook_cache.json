@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T01:18:05.645818+00:00",
+  "fetched_at": "2026-12-07T01:33:18.157061+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Markets Modestly Higher",
+      "description": "The Australian stock market is modestly higher on Monday, extending the gains in the previous six sessions, despite the broadly negative cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is moving well above the 9,150.00 level, with gains in mining and technology stocks partially offset by weakness in financial stocks.",
+      "date": "2026-12-07T00:24:18.058863+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-markets-modestly-higher/57319"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "No Relief Yet For Hong Kong Shares",
+      "description": "The Hong Kong stock market has tracked lower in four straight sessions, sinking almost 650 points or 3 percent in that span. The Hang Seng Index now sits just above the 22,270-point plateau and it's looking at another soft start again on Monday.",
+      "date": "2026-12-07T00:19:18.149067+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/no-relief-yet-for-hong-kong-shares/57318"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-employment-unexpectedly-dips-by-6000-jobs-in-november/57305"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "India Central Bank Delivers Sharper Than Expected Rate Hike To Combat Inflation",
-      "description": "The Reserve Bank of India raised its benchmark interest rates by 50 basis points on Friday, as strong economic growth provided the room for a bigger-than-expected action to contain entrenching inflationary pressures. The Monetary Policy Committee, led by RBI Governor Sanjay Malhotra, voted 5-1 to raise the policy repo rate to 6.00 percent from 5.50 percent. Markets had anticipated only a quarter-",
-      "date": "2026-12-04T12:38:08.059718+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/india-central-bank-delivers-sharper-than-expected-rate-hike-to-combat-inflation/57303"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Employment Unexpectedly Edges Modestly Lower In November",
-      "description": "Employment in the U.S. unexpectedly saw a modest decrease in the month of November, according to a closely watched report released by the Labor Department on Friday.",
-      "date": "2026-12-04T12:37:08.060072+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-employment-unexpectedly-edges-modestly-lower-in-november/57302"
     }
   ]
 }
