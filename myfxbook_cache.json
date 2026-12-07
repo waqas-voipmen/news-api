@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T10:03:07.364536+00:00",
+  "fetched_at": "2026-12-07T10:18:04.883057+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Dips From Two-week Highs Ahead Of Fed Meeting",
+      "description": "Gold prices pulled back from two-week highs on Monday as U.S. Treasury yields edged up, helping underpin the dollar near its highest levels of the year ahead of this week's Federal Reserve policy meeting.",
+      "date": "2026-12-07T09:13:04.870096+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-dips-from-two-week-highs-ahead-of-fed-meeting/57340"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/lower-open-expected-for-indonesia-shares/57320"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Markets Modestly Higher",
-      "description": "The Australian stock market is modestly higher on Monday, extending the gains in the previous six sessions, despite the broadly negative cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is moving well above the 9,150.00 level, with gains in mining and technology stocks partially offset by weakness in financial stocks.",
-      "date": "2026-12-07T00:24:18.058863+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-markets-modestly-higher/57319"
     }
   ]
 }
