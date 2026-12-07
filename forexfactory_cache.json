@@ -187,11 +187,12 @@
         "date": "2026-12-07T15:00:00-05:00",
         "impact": "Low",
         "forecast": "12.6B",
-        "previous": "27.8B",
+        "previous": "26.1B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "6.2B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Manufacturing Sales q/q",
@@ -1272,5 +1273,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T20:01:14.715923+00:00"
 }
