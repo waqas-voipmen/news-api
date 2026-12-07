@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T23:18:18.512323+00:00",
+  "fetched_at": "2026-12-07T23:33:29.354611+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea October Current Account Surplus $50.36 Billion",
+      "description": "South Korea posted a current account surplus of $50.36 billion in October, the Bank of Korea said on Tuesday - down from $61.46 billion in September.",
+      "date": "2026-12-07T22:26:29.347591+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-october-current-account-surplus-5036-billion/57358"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/eurozone-sentix-investor-confidence-falls-for-third-month/57344"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "CAC 40 Advances As Euro Area Economy Expands In Q3",
-      "description": "The CAC 40 benchmark gained 33.53 points to 8,380.93 Monday morning, supported by Eurostat data showing Euro Area GDP expanded 1.3% year-over-year in Q3 2026. Tech stocks declined following Nvidia filing delays and OpenAI revenue target concerns.",
-      "date": "2026-12-07T09:37:05.730158+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-advances-as-euro-area-economy-expands-in-q3/57343"
     }
   ]
 }
