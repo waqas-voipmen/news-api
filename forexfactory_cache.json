@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T06:48:14.799115+00:00",
+  "fetched_at": "2026-12-07T07:04:34.892256+00:00",
   "periods": {
     "week": [
       {
@@ -52,7 +52,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-3.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Lloyds HPI m/m",
@@ -64,7 +65,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "fxstreet"
       },
       {
         "title": "Foreign Currency Reserves",
