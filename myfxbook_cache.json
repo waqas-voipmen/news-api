@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T12:49:16.408583+00:00",
+  "fetched_at": "2026-12-07T13:03:10.747199+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Bay Street May Open Flat Or Slightly Down",
+      "description": "Subdued precious metals markets and slighly weak oil prices point to a flat to negative start for the Canadian market Monday morning. \n\nWith the Canadian Central Bank and the Federal Reserve slated to make their monetary policy announcements on Wednesday, the mood in the market is likely to remain largely cautious.",
+      "date": "2026-12-07T11:47:10.711714+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/bay-street-may-open-flat-or-slightly-down/57346"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-seen-lower-at-open-as-ai-worries-deepen/57328"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Edge Higher As IT Stocks Surge On AI Worries",
-      "description": "Indian shares opened higher on Monday despite weak cues from global markets amid a deepening scandal at Nvidia Corp.",
-      "date": "2026-12-07T03:20:04.792110+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-edge-higher-as-it-stocks-surge-on-ai-worries/57325"
     }
   ]
 }
