@@ -255,7 +255,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.18T",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final GDP Price Index y/y",
@@ -1276,5 +1277,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T23:51:11.724928+00:00"
 }
