@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T00:04:24.923672+00:00",
+  "fetched_at": "2026-12-07T00:33:13.775963+00:00",
   "periods": {
     "week": [
       {
@@ -12,7 +12,6 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "time_label": "Tentative",
         "actual": ""
       },
       {
