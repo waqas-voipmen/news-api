@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T03:33:05.153098+00:00",
+  "fetched_at": "2026-12-07T03:48:06.802766+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Slips Slightly Lower In Mid-market",
+      "description": "The Australian stock market is slightly lower in mid-market trading on Monday after opening well in the green, snapping a six session winning streak, following the broadly negative cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is falling to near the 9,150.00 level, with weakness in financial stocks partially offset by gains in mining and energy stocks.",
+      "date": "2026-12-07T02:40:06.796494+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-slips-slightly-lower-in-mid-market/57324"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Markets Track Wall Street Lower",
+      "description": "Asian markets are mostly lower on Monday, following the negative cues from Wall Street on Friday, as concerns about the outlook for the AI trade again resurfaced amid a U.S. warning on the possible security risks associated with advances in AI and the threat it poses to encryption-based software systems. Traders also remain cautious ahead of the US Fed's interest rate decision on Wednesday.",
+      "date": "2026-12-07T02:36:06.797739+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-lower/57323"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-fridays-losses/57312"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Retail Sales Data Due On Monday",
-      "description": "Singapore will on Monday release October numbers for retail sales, highlighting a light day for Asia-Pacific economic activity. In September, sales were down 1.0 percent on month and up 1.7 percent on year.",
-      "date": "2026-12-06T21:34:56.727754+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-retail-sales-data-due-on-monday/57311"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Slips As Investors Weigh Rate Hike Possibilities Against Softer Jobs Report",
-      "description": "The U.S. Dollar value ticked lower on Friday, as traders recalibrated their bets on the rate hikes by the U.S. Federal Reserve in the next year following today's shockingly lower job growth report as it could force policymakers to rethink on an aggressively restricting monetary policy.",
-      "date": "2026-12-04T21:01:06.015354+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-slips-as-investors-weigh-rate-hike-possibilities-against-softer-jobs-report/57309"
     }
   ]
 }
