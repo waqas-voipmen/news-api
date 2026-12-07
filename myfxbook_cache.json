@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T23:33:29.354611+00:00",
+  "fetched_at": "2026-12-07T23:48:34.954847+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Household Spending Jumps 1.9% On Month In October",
+      "description": "The average of household spending in Japan was up a seasonally adjusted 1.9 percent on month in October, the Ministry of Internal Affairs and Communications said on Tuesday - coming in at 310,784 yen.",
+      "date": "2026-12-07T22:38:34.941413+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-household-spending-jumps-19-on-month-in-october/57360"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Take Further Damage Again On Tuesday",
+      "description": "The Malaysia stock market has moved lower in five straight sessions, falling almost 50 points or 2.9 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,565-point plateau and it's got another weak lead for Tuesday's trade.",
+      "date": "2026-12-07T22:31:34.943315+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-take-further-damage-again-on-tuesday/57359"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/bay-street-may-open-flat-or-slightly-down/57346"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "FTSE 100 Up Marginally In Cautious Trade",
-      "description": "U.K. stocks moved in a tight range on Monday as investors largely refrained from making big moves, choosing to wait for fresh directional clues. Renewed concerns about returns on AI trade and anxiety ahead of the Federal Reserve's monetary policy announcement this week appeared to be rendering the mood cautious.",
-      "date": "2026-12-07T11:11:11.513699+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-up-marginally-in-cautious-trade/57345"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Eurozone Sentix Investor Confidence Falls For Third Month",
-      "description": "Eurozone investor confidence deteriorated for the third straight month in December, pressured by German economic weakness, political uncertainty and soaring energy prices, survey data from the behavioral research institute Sentix showed Monday. The investor confidence index dropped more-than-expected to 0.7 in December, marking the lowest since July, and down from 2.4 in November. The reading was",
-      "date": "2026-12-07T10:25:05.667442+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/eurozone-sentix-investor-confidence-falls-for-third-month/57344"
     }
   ]
 }
