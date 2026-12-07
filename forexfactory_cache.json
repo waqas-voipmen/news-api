@@ -39,7 +39,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "117.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Factory Orders m/m",
@@ -1252,5 +1253,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-07T05:00:15.702364+00:00"
 }
