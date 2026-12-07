@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T09:52:27.477454+00:00",
+  "fetched_at": "2026-12-07T10:03:07.364536+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Edges Higher As Traders Weigh Supply Risks",
+      "description": "Oil prices traded higher on Monday after seeing sharp swings last week as traders weighed the implications of rising U.S. crude oil inventories against persisting Middle East supply-related uncertainty.",
+      "date": "2026-12-07T08:54:07.358201+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-edges-higher-as-traders-weigh-supply-risks/57338"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-markets-modestly-higher/57319"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "No Relief Yet For Hong Kong Shares",
-      "description": "The Hong Kong stock market has tracked lower in four straight sessions, sinking almost 650 points or 3 percent in that span. The Hang Seng Index now sits just above the 22,270-point plateau and it's looking at another soft start again on Monday.",
-      "date": "2026-12-07T00:19:18.149067+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/no-relief-yet-for-hong-kong-shares/57318"
     }
   ]
 }
