@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T22:03:26.896121+00:00",
+  "fetched_at": "2026-12-07T22:18:23.774929+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Slides As Focus Shifts To Wednesday's Fed Rate Decision",
+      "description": "The U.S. Dollar value inched lower on Monday, as investors braced for the interest rate announcement by the U.S. Federal Reserve on Wednesday as well as the updated monetary policy outlook to gather clues about the future rate trajectory.",
+      "date": "2026-12-07T21:01:23.769151+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-slides-as-focus-shifts-to-wednesdays-fed-rate-decision/57354"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-dips-from-two-week-highs-ahead-of-fed-meeting/57340"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Edges Higher As Traders Weigh Supply Risks",
-      "description": "Oil prices traded higher on Monday after seeing sharp swings last week as traders weighed the implications of rising U.S. crude oil inventories against persisting Middle East supply-related uncertainty.",
-      "date": "2026-12-07T08:54:07.358201+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-edges-higher-as-traders-weigh-supply-risks/57338"
     }
   ]
 }
