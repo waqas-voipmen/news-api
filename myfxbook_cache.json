@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-07T23:03:10.085360+00:00",
+  "fetched_at": "2026-12-07T23:18:18.512323+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Continued Consolidation Called For Japan Stock Market",
+      "description": "The Japan stock market has finished lower in two straight sessions, falling almost 2,000 points or 3.2 percent along the way. The Nikkei 225 now sits just beneath the 59,950-point plateau and it's likely to open in the red again on Tuesday.",
+      "date": "2026-12-07T22:16:18.493301+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/continued-consolidation-called-for-japan-stock-market/57357"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Extend Losing Streak",
+      "description": "The South Korea stock market has moved lower in back-to-back sessions, sinking almost 300 points or 5.3 percent along the way. The KOSPI now sits just beneath the 5,130-point plateau and it's likely to open under pressure again on Tuesday.",
+      "date": "2026-12-07T22:01:18.495206+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-losing-streak/57356"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-advances-as-euro-area-economy-expands-in-q3/57343"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares End Higher Led By IT Stocks",
-      "description": "Indian shares rose notably on Monday, with information technology stocks leading the surge, driven by persistent concerns surrounding AI-related investments.",
-      "date": "2026-12-07T09:34:05.732041+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-higher-led-by-it-stocks/57342"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Stocks Slip On Weak Factory Orders Data",
-      "description": "Germany's DAX index posted modest losses Monday as factory orders fell 3.1% in October, defying forecasts for growth. Investors awaited the Federal Reserve's policy decision later in the week.",
-      "date": "2026-12-07T09:16:07.718311+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-stocks-slip-on-weak-factory-orders-data/57341"
     }
   ]
 }
