@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T22:33:08.250140+00:00",
+  "fetched_at": "2026-12-07T22:48:14.112500+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Data On Tap For Tuesday",
+      "description": "Japan is scheduled to release a raft of data on Tuesday, headlining a busy day for Asia-Pacific economic activity. On tap are Q3 figures for gross domestic product, October data for household spending and current account and November numbers for bank lending and the eco watchers index.",
+      "date": "2026-12-07T21:32:14.087357+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-data-on-tap-for-tuesday/57355"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/german-stocks-slip-on-weak-factory-orders-data/57341"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Dips From Two-week Highs Ahead Of Fed Meeting",
-      "description": "Gold prices pulled back from two-week highs on Monday as U.S. Treasury yields edged up, helping underpin the dollar near its highest levels of the year ahead of this week's Federal Reserve policy meeting.",
-      "date": "2026-12-07T09:13:04.870096+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-dips-from-two-week-highs-ahead-of-fed-meeting/57340"
     }
   ]
 }
