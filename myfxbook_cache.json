@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T05:33:04.054228+00:00",
+  "fetched_at": "2026-12-07T05:48:06.351959+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Seen Lower At Open As AI Worries Deepen",
+      "description": "European stocks may drift lower at open on Monday as AI trade falters amid a deepening scandal at chip bellwether Nvidia Corp.",
+      "date": "2026-12-07T04:39:06.345670+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-seen-lower-at-open-as-ai-worries-deepen/57328"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-extend-losing-streak/57314"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market May Take Further Damage On Monday",
-      "description": "The Japan stock market on Friday wrote a finish to the six-day winning streak in which it had rallied almost 4,600 points or 8.1 percent. The Nikkei 225 now sits just beneath the 59,950-point plateau and it's likely to open in the res again on Monday.",
-      "date": "2026-12-06T22:20:04.377204+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-may-take-further-damage-on-monday/57313"
     }
   ]
 }
