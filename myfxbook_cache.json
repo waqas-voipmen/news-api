@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T04:18:05.095864+00:00",
+  "fetched_at": "2026-12-07T04:33:04.796231+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares Edge Higher As IT Stocks Surge On AI Worries",
+      "description": "Indian shares opened higher on Monday despite weak cues from global markets amid a deepening scandal at Nvidia Corp.",
+      "date": "2026-12-07T03:20:04.792110+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-edge-higher-as-it-stocks-surge-on-ai-worries/57325"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-stock-market-may-take-further-damage-on-monday/57313"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Extend Friday's Losses",
-      "description": "The South Korea stock market on Friday halted the six-day winning streak in which it had surged almost 820 points or 16.2 percent. The KOSPI now sits just above the 5,240-point plateau and it's likely to open under pressure again on Monday.",
-      "date": "2026-12-06T22:04:46.050720+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-fridays-losses/57312"
     }
   ]
 }
