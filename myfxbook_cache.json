@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T13:03:10.747199+00:00",
+  "fetched_at": "2026-12-07T13:18:04.454694+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "German Factory Orders Log Unexpected Decline On Weak Domestic Demand",
+      "description": "Germany's factory orders dropped unexpectedly in October on weak domestic demand, data from Destatis revealed Monday. New orders posted a monthly fall of 3.1 percent in October, confounding expectations for an increase of 0.9 percent. Moreover, the decline reversed September's revised 4.9 percent increase.",
+      "date": "2026-12-07T12:09:04.449982+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/german-factory-orders-log-unexpected-decline-on-weak-domestic-demand/57347"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/more-trade-time-for-investors-as-wall-street-opts-for-just-1-hour-power-nap/57333"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Seen Lower At Open As AI Worries Deepen",
-      "description": "European stocks may drift lower at open on Monday as AI trade falters amid a deepening scandal at chip bellwether Nvidia Corp.",
-      "date": "2026-12-07T04:39:06.345670+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-lower-at-open-as-ai-worries-deepen/57328"
     }
   ]
 }
