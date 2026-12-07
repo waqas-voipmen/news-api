@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T17:48:06.609830+00:00",
+  "fetched_at": "2026-12-07T18:03:04.598467+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Stocks Close Mixed After Cautious Session",
+      "description": "European stocks turned in a mixed performance on Monday as investors largely made cautious moves, reacting to the latest batch of regional economic data and looking ahead to the Federal Reserve's monetary policy announcement later in the week.",
+      "date": "2026-12-07T16:53:04.593643+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-close-mixed-after-cautious-session/57353"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-edges-higher-as-traders-weigh-supply-risks/57338"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK House Prices Rise For First Time In 5 Months",
-      "description": "UK house prices increased for the first time in five months in November, data published by Lloyds Banking Group showed Monday. House prices grew 0.2 percent on a monthly basis in November, in line with expectations, and reversed a 0.6 percent fall in October.",
-      "date": "2026-12-07T08:46:27.470334+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-house-prices-rise-for-first-time-in-5-months/57337"
     }
   ]
 }
