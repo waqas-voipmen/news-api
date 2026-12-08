@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T23:28:13.437593+00:00",
+  "fetched_at": "2026-12-08T23:48:07.881498+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Halt Losing Streak On Wednesday",
+      "description": "The Malaysia stock market has moved lower in six straight sessions, falling almost 70 points or 4.2 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,550-point plateau although it may stop the bleeding on Wednesday.",
+      "date": "2026-12-08T22:30:07.857253+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-halt-losing-streak-on-wednesday/57422"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/microsoft-urges-for-legal-limits-on-most-dangerous-ai-capabilities/57406"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Labor Productivity Surges Much More Than Previously Estimated In Q3",
-      "description": "Revised data released by the Labor Department on Tuesday showed U.S. labor productivity surged by much more than previously estimated in the third quarter of 2026.",
-      "date": "2026-12-08T12:40:06.426256+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-labor-productivity-surges-much-more-than-previously-estimated-in-q3/57405"
     }
   ]
 }
