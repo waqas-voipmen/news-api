@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T16:21:32.151637+00:00",
+  "fetched_at": "2026-12-08T16:33:25.310810+00:00",
   "periods": {
     "week": [
       {
@@ -12,6 +12,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "Oct data",
         "actual": "4.1%",
         "actual_src": "forexfactory"
       },
@@ -422,6 +423,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "All Day",
         "actual": ""
       },
       {
@@ -473,6 +475,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "Nov 14th",
         "actual": "16.5K",
         "actual_src": "forexfactory"
       },
@@ -947,6 +950,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -959,6 +963,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -971,6 +976,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "All Day",
         "actual": ""
       },
       {
@@ -1091,6 +1097,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -1223,6 +1230,7 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "time_label": "All Day",
         "actual": ""
       },
       {

@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T15:48:07.863052+00:00",
+  "fetched_at": "2026-12-08T16:33:09.378313+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Labor Productivity Surges 4.9% In Q3, Much More Than Previously Estimated",
+      "description": "Revised data released by the Labor Department on Tuesday showed U.S. labor productivity surged by much more than previously estimated in the third quarter of 2026. The Labor Department said labor productivity spiked by an upwardly revised 4.9 percent in the third quarter compared to the previously reported 3.6 percent jump.",
+      "date": "2026-12-08T15:08:09.366683+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-labor-productivity-surges-49-in-q3-much-more-than-previously-estimated/57411"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/german-stocks-rise-despite-sharp-industrial-production-drop/57396"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Give Up Early Gains",
-      "description": "Indian shares gave up early gains to end little changed on Tuesday after yields on U.S. Treasuries edged higher across maturities due to expectations of a Federal Reserve rate hike this week.",
-      "date": "2026-12-08T09:25:08.364221+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57395"
     }
   ]
 }
