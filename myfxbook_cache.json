@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-08T00:48:07.208501+00:00",
+  "fetched_at": "2026-12-08T02:03:07.009134+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Significantly Lower",
+      "description": "The Japanese market is trading significantly lower on Tuesday, extending the losses in the previous two sessions, following the broadly negative cues from Wall Street overnight. The Nikkei 225 is falling below the 58,950 level, with weakness across most other sectors led by exporters and technology stocks.",
+      "date": "2026-12-08T00:42:06.988924+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-significantly-lower/57369"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indonesia Shares Poised To Open In The Red",
+      "description": "The Indonesia stock market has tracked lower in four straight sessions, sliding more than 110 points or 2.1 percent along the way. The Jakarta Composite Index now sits just beneath the 5,360-point plateau and it's likely to open under water again on Tuesday.",
+      "date": "2026-12-08T00:32:06.989688+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indonesia-shares-poised-to-open-in-the-red/57368"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hong Kong Shares May Turn Lower Again On Tuesday",
+      "description": "The Hong Kong stock market on Monday ended the four-day losing streak in which it had stumbled almost 650 points or 3 percent. The Hang Seng Index now sits just above the 22,350-point plateau although it may head south again on Tuesday.",
+      "date": "2026-12-08T00:17:06.990002+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hong-kong-shares-may-turn-lower-again-on-tuesday/57367"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Modestly Higher",
+      "description": "The Australian market is trading modestly higher on Thursday, reversing the losses in the previous session, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is moving above the 9,150 level, with gains in financial stocks partially offset by weakness in mining and energy stocks.",
+      "date": "2026-12-08T00:10:06.990295+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-modestly-higher/57366"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Stock Market Likely To Open Under Water",
+      "description": "The China stock market has finished lower in three straight sessions, sinking almost 70 points or 1.8 percent in that span. The Shanghai Composite Index now sits just above the 3,600-point plateau and it may open under pressure again on Tuesday.",
+      "date": "2026-12-08T00:02:06.990488+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-stock-market-likely-to-open-under-water/57365"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -96,66 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/continued-consolidation-called-for-japan-stock-market/57357"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Extend Losing Streak",
-      "description": "The South Korea stock market has moved lower in back-to-back sessions, sinking almost 300 points or 5.3 percent along the way. The KOSPI now sits just beneath the 5,130-point plateau and it's likely to open under pressure again on Tuesday.",
-      "date": "2026-12-07T22:01:18.495206+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-losing-streak/57356"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Data On Tap For Tuesday",
-      "description": "Japan is scheduled to release a raft of data on Tuesday, headlining a busy day for Asia-Pacific economic activity. On tap are Q3 figures for gross domestic product, October data for household spending and current account and November numbers for bank lending and the eco watchers index.",
-      "date": "2026-12-07T21:32:14.087357+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-data-on-tap-for-tuesday/57355"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Slides As Focus Shifts To Wednesday's Fed Rate Decision",
-      "description": "The U.S. Dollar value inched lower on Monday, as investors braced for the interest rate announcement by the U.S. Federal Reserve on Wednesday as well as the updated monetary policy outlook to gather clues about the future rate trajectory.",
-      "date": "2026-12-07T21:01:23.769151+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-slides-as-focus-shifts-to-wednesdays-fed-rate-decision/57354"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Stocks Close Mixed After Cautious Session",
-      "description": "European stocks turned in a mixed performance on Monday as investors largely made cautious moves, reacting to the latest batch of regional economic data and looking ahead to the Federal Reserve's monetary policy announcement later in the week.",
-      "date": "2026-12-07T16:53:04.593643+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-stocks-close-mixed-after-cautious-session/57353"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss SMI Closes Lower As Unemployment Rises To 8-Month High",
-      "description": "The Swiss equity benchmark SMI dropped 31.17 points or 0.21% to close at 15,144.25 Monday as investor caution weighed on sentiment following Switzerland's unemployment rate rising to 3.1% in November, up from 3% in October.",
-      "date": "2026-12-07T16:10:07.803493+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-smi-closes-lower-as-unemployment-rises-to-8-month-high/57352"
     }
   ]
 }
