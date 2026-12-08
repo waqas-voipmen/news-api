@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T18:03:04.913055+00:00",
+  "fetched_at": "2026-12-08T18:18:26.564156+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Markets Close Weak Ahead Of Fed Rate Decision",
+      "description": "European markets declined Tuesday as investors awaited the Federal Reserve's widely expected 25 basis point rate increase on Wednesday. The pan-European Stoxx 600 fell 0.27%, with major indices retreating. Economic data showed weakness in UK retail sales and German industrial output.",
+      "date": "2026-12-08T17:10:26.536971+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-close-weak-ahead-of-fed-rate-decision/57413"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/french-equities-gain-ground-amid-lower-oil-bond-yields/57398"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "ThyssenKrupp Slips To Attributable Loss In FY26, Issues FY27 Outlook; Stock Drops 11%",
-      "description": "Shares of thyssenkrupp AG were losing around 11 percent in the German trading after the conglomerate on Tuesday reported a net loss attributable to shareholders in fiscal 2026, compared to prior year's profit, mainly on the absence of prior year's gains and slightly lower sales in a still challenging economic environment. However, full-year adjusted EBIT, a key earnings metric, and order intake",
-      "date": "2026-12-08T10:23:04.200444+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/thyssenkrupp-slips-to-attributable-loss-in-fy26-issues-fy27-outlook-stock-drops-11/57397"
     }
   ]
 }
