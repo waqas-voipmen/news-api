@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-08T00:03:11.306123+00:00",
+  "fetched_at": "2026-12-08T00:18:11.519877+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Overall Bank Lending Climbs 5.1% On Year In November",
+      "description": "The value of overall bank lending was up 5.1 percent on year in November, the Bank of Japan said on Tuesday - coming in at 685.661 trillion yen.",
+      "date": "2026-12-07T23:12:11.508645+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-overall-bank-lending-climbs-51-on-year-in-november/57363"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan GDP Contracts 0.2% In Q3",
+      "description": "Japan's gross domestic product was down a seasonally adjusted 0.2 percent on quarter in the second quarter of 2026, the Cabinet Office said on Tuesday.",
+      "date": "2026-12-07T23:03:11.510272+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-gdp-contracts-02-in-q3/57362"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Soft Start Seen For Singapore Stock Market",
+      "description": "The Singapore stock market has moved lower in consecutive trading days, retreating more than 70 points or 1.4 percent. The Straits Times Index now sits just above the 4,940-point plateau and it may open in the red again on Tuesday.",
+      "date": "2026-12-07T23:02:11.510678+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/soft-start-seen-for-singapore-stock-market/57361"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/tsx-modestly-lower-in-cautious-trade-materials-stocks-down-sharply/57351"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Jobs Data Limits Dollar's Surge",
-      "description": "The U.S. dollar extended gains against major currencies during the week ended December 4 amidst strong Fed rate hike expectations, renewed anxieties about the artificial intelligence trade, a slump in cryptocurrency prices as well as safe haven demand for the dollar. Gains were however limited by data showing an unexpected reduction in non-farm payrolls in the U.S. in the month of November.",
-      "date": "2026-12-07T13:55:48.772969+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/jobs-data-limits-dollars-surge/57348"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Factory Orders Log Unexpected Decline On Weak Domestic Demand",
-      "description": "Germany's factory orders dropped unexpectedly in October on weak domestic demand, data from Destatis revealed Monday. New orders posted a monthly fall of 3.1 percent in October, confounding expectations for an increase of 0.9 percent. Moreover, the decline reversed September's revised 4.9 percent increase.",
-      "date": "2026-12-07T12:09:04.449982+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-factory-orders-log-unexpected-decline-on-weak-domestic-demand/57347"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Bay Street May Open Flat Or Slightly Down",
-      "description": "Subdued precious metals markets and slighly weak oil prices point to a flat to negative start for the Canadian market Monday morning. \n\nWith the Canadian Central Bank and the Federal Reserve slated to make their monetary policy announcements on Wednesday, the mood in the market is likely to remain largely cautious.",
-      "date": "2026-12-07T11:47:10.711714+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-may-open-flat-or-slightly-down/57346"
     }
   ]
 }
