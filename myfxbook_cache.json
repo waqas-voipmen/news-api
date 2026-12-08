@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T14:03:06.432338+00:00",
+  "fetched_at": "2026-12-08T14:18:05.394097+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Microsoft Urges For Legal Limits On Most Dangerous AI Capabilities",
+      "description": "Microsoft Corp. has called the U.S. Congress to pass comprehensive artificial intelligence safety legislation by mid-2027, seeking strict legal limits on the most dangerous AI capabilities, with a view to protecting the public. The tech major also urged governments around the world to take bold action to control the development of cutting-edge artificial intelligence models, including systems",
+      "date": "2026-12-08T13:09:05.387935+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/microsoft-urges-for-legal-limits-on-most-dangerous-ai-capabilities/57406"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-holds-steady-as-fed-begins-two-day-meeting/57393"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Prices Little Changed After Three-day Slide",
-      "description": "Oil prices were little changed on Tuesday after falling for three straight sessions on expectations of oversupply and softening global demand.",
-      "date": "2026-12-08T08:40:08.365498+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-prices-little-changed-after-three-day-slide/57389"
     }
   ]
 }
