@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T13:33:17.944183+00:00",
+  "fetched_at": "2026-12-08T13:48:17.909512+00:00",
   "periods": {
     "week": [
       {
@@ -468,23 +468,24 @@
       {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
-        "date": "2026-12-08T08:15:00-05:00",
+        "date": "2026-12-08T08:14:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "",
+        "previous": "21.0K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": "9.0K",
+        "time_label": "Nov 14th",
+        "actual": "16.5K",
         "actual_src": "forexfactory"
       },
       {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
-        "date": "2026-12-08T08:16:00-05:00",
+        "date": "2026-12-08T08:15:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "21.0K",
+        "previous": "16.5K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
