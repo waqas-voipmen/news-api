@@ -457,7 +457,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "95.2",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ADP Weekly Employment Change",
@@ -1282,5 +1283,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-08T11:05:46.615700+00:00"
 }
