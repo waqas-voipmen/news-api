@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T02:03:07.009134+00:00",
+  "fetched_at": "2026-12-08T02:18:08.626621+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Anticipated For Thai Stock Market",
+      "description": "Ahead of Monday's holiday for late King Bhumibol Adulyadej the Great's Birthday, the Thai stock market turned lower again on Friday - one day after snapping the two-day slide in which it had fallen more than a dozen points or 0.8 percent. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau and the losses may accelerate on Tuesday.",
+      "date": "2026-12-08T01:02:08.605234+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-anticipated-for-thai-stock-market/57370"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-october-current-account-surplus-5036-billion/57358"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Continued Consolidation Called For Japan Stock Market",
-      "description": "The Japan stock market has finished lower in two straight sessions, falling almost 2,000 points or 3.2 percent along the way. The Nikkei 225 now sits just beneath the 59,950-point plateau and it's likely to open in the red again on Tuesday.",
-      "date": "2026-12-07T22:16:18.493301+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/continued-consolidation-called-for-japan-stock-market/57357"
     }
   ]
 }
