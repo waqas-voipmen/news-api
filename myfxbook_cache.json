@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T16:48:08.405964+00:00",
+  "fetched_at": "2026-12-08T17:18:11.105834+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "TSX Pares Early Gains, Flat At Noon; Tech Stocks Find Support",
+      "description": "The Canadian market was a bit subdued around noon on Tuesday with stocks showing a mixed trend as investors largely stayed cautious, looking ahead to the monetary policy announcements from the Bank of Canada and the Federal Reserve.",
+      "date": "2026-12-08T16:10:11.097255+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tsx-pares-early-gains-flat-at-noon-tech-stocks-find-support/57412"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/thyssenkrupp-slips-to-attributable-loss-in-fy26-issues-fy27-outlook-stock-drops-11/57397"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Stocks Rise Despite Sharp Industrial Production Drop",
-      "description": "German stocks gained ground Tuesday as lower oil prices and falling bond yields offset a larger-than-expected 2.8% month-on-month decline in October industrial production, driven by weakness in automobile manufacturing.",
-      "date": "2026-12-08T09:42:08.363556+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-stocks-rise-despite-sharp-industrial-production-drop/57396"
     }
   ]
 }
