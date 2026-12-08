@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-08T22:22:45.494529+00:00",
+  "fetched_at": "2026-12-08T23:28:13.437593+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May Add To Its Winnings On Wednesday",
+      "description": "The Japan stock market on Tuesday ended the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 60,000-point plateau and it's likely to open in the green again on Wednesday.",
+      "date": "2026-12-08T22:15:13.301191+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-add-to-its-winnings-on-wednesday/57421"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Q3 GDP Expands 1.1%",
+      "description": "South Korea's gross domestic product climbed a seasonally adjusted 1.1 percent on quarter in the third quarter of 2026, the Bank of Korea said on Wednesday.",
+      "date": "2026-12-08T22:14:13.302630+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-q3-gdp-expands-11/57420"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea GDP Gains 1.1% In Q3",
+      "description": "South Korea's gross domestic product expanded a seasonally adjusted 1.1 percent on quarter in the third quarter of 2026, the Bank of Korea said on Wednesday.",
+      "date": "2026-12-08T22:07:13.306596+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-gdp-gains-11-in-q3/57419"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Extend Tuesday's Gains",
+      "description": "The South Korea stock market on Tuesday snapped the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just beneath the 5,330-point plateau and it's likely to see additional support on Wednesday.",
+      "date": "2026-12-08T22:00:13.308159+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-tuesdays-gains/57418"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "NZD",
+      "title": "New Zealand Rate Decision On Tap For Wednesday",
+      "description": "The Reserve Bank of New Zealand will wrap up its monetary policy meeting on Wednesday and then announce its decision on interest rates, highlighting a busy day for Asia-Pacific economic activity. The RBNZ is expected to hike its Official Cash Rate (OCR) to 3.00 percent from 2.75 percent.",
+      "date": "2026-12-08T21:30:13.314450+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/new-zealand-rate-decision-on-tap-for-wednesday/57417"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -96,66 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-labor-productivity-surges-much-more-than-previously-estimated-in-q3/57405"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Trade Deficit Widens Slightly More Than Expected In October",
-      "description": "Reflecting a sharp increase in the value of imports, the Commerce Department released a report on Tuesday showing the U.S. trade deficit widened by slightly more than expected in the month of October.",
-      "date": "2026-12-08T12:37:06.427676+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-trade-deficit-widens-slightly-more-than-expected-in-october/57404"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Trade Surplus Near Record High",
-      "description": "China's trade surplus increased through the year to November to hit another record high this year on strong global demand for AI-related goods despite trade conflicts, while Beijing is struggling to shift its reliance on exports to domestic consumption as the growth engine. Exports climbed 30.2 percent from a year ago, data from the General Administration of Customs showed Tuesday.",
-      "date": "2026-12-08T12:34:06.427916+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-trade-surplus-near-record-high/57403"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Rises Against Majors",
-      "description": "The U.S. dollar strengthened against other major currencies in the Asian session on Tuesday.",
-      "date": "2026-12-08T12:30:06.428252+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-rises-against-majors/57402"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Industrial Output Contracts More Than Forecast",
-      "description": "Germany's industrial output logged a bigger-than-expected contraction in October on weak auto and energy production. Industrial output fell 2.8 percent month-on-month in October, in contrast to the 1.2 percent increase posted in September, data from Destatis showed Tuesday. Production was expected to fall marginally by 0.1 percent.",
-      "date": "2026-12-08T12:10:06.778292+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-industrial-output-contracts-more-than-forecast/57401"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Bay Street Looks Poised For Positive Start",
-      "description": "Canadian stocks are likely to open with a positive bias Tuesday morning, tracking higher oil and precious metals prices. \n\nThe focus is on the monetary policy announcements from the Bank of Canada and the Federal Reserve. Both the central banks are expected to raise their interest rates on Wednesday.",
-      "date": "2026-12-08T11:26:06.778578+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-looks-poised-for-positive-start/57400"
     }
   ]
 }
