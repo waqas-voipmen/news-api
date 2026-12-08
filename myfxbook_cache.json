@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-08T13:33:06.782058+00:00",
+  "fetched_at": "2026-12-08T14:03:06.432338+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Labor Productivity Surges Much More Than Previously Estimated In Q3",
+      "description": "Revised data released by the Labor Department on Tuesday showed U.S. labor productivity surged by much more than previously estimated in the third quarter of 2026.",
+      "date": "2026-12-08T12:40:06.426256+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-labor-productivity-surges-much-more-than-previously-estimated-in-q3/57405"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Trade Deficit Widens Slightly More Than Expected In October",
+      "description": "Reflecting a sharp increase in the value of imports, the Commerce Department released a report on Tuesday showing the U.S. trade deficit widened by slightly more than expected in the month of October.",
+      "date": "2026-12-08T12:37:06.427676+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-trade-deficit-widens-slightly-more-than-expected-in-october/57404"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Trade Surplus Near Record High",
+      "description": "China's trade surplus increased through the year to November to hit another record high this year on strong global demand for AI-related goods despite trade conflicts, while Beijing is struggling to shift its reliance on exports to domestic consumption as the growth engine. Exports climbed 30.2 percent from a year ago, data from the General Administration of Customs showed Tuesday.",
+      "date": "2026-12-08T12:34:06.427916+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-trade-surplus-near-record-high/57403"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Rises Against Majors",
+      "description": "The U.S. dollar strengthened against other major currencies in the Asian session on Tuesday.",
+      "date": "2026-12-08T12:30:06.428252+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-rises-against-majors/57402"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -108,54 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-prices-little-changed-after-three-day-slide/57389"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Edge Higher As Investors Await Fed Decision",
-      "description": "European stocks traded higher on Tuesday, with lower oil prices and softer bond yields boosting investor sentiment ahead of the U.S. Federal Reserve's policy decision on Wednesday.",
-      "date": "2026-12-08T08:16:08.366054+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-as-investors-await-fed-decision/57387"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Shares End Mostly Higher After Choppy Trade",
-      "description": "Asian stocks reversed course to end higher on Tuesday as softer crude oil prices and U.S. bond yields outweighed expectations of a Federal Reserve rate hike this week as well as heightened scrutiny across the artificial intelligence sector.",
-      "date": "2026-12-08T07:40:08.366915+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-end-mostly-higher-after-choppy-trade/57384"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Reserve Bank Of Australia Pauses Rate Hikes",
-      "description": "The Reserve Bank of Australia maintained its key interest rate as policymakers assess the impact of previous tightening measures while elevated inflation continues to pose upside risks to inflation expectations. The board, governed by Michele Bullock, unanimously decided to hold the cash rate target at 4.85 percent.",
-      "date": "2026-12-08T07:11:08.367855+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/reserve-bank-of-australia-pauses-rate-hikes/57382"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "European Shares Seen Higher At Open",
-      "description": "European stocks are seen opening higher on Tuesday as falling oil prices and lower bond yields helped ease concerns surrounding inflation and interest-rate hikes.",
-      "date": "2026-12-08T04:32:08.368341+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-higher-at-open/57378"
     }
   ]
 }
