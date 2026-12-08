@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T12:18:22.743544+00:00",
+  "fetched_at": "2026-12-08T13:33:17.944183+00:00",
   "periods": {
     "week": [
       {
@@ -475,7 +475,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "9.0K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ADP Weekly Employment Change",
@@ -487,8 +488,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "time_label": "Nov 14th",
-        "actual": ""
+        "actual": "9.0K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Trade Balance",
@@ -496,7 +497,7 @@
         "date": "2026-12-08T08:30:00-05:00",
         "impact": "Low",
         "forecast": "4.9B",
-        "previous": "5.4B",
+        "previous": "5.7B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -535,7 +536,7 @@
         "date": "2026-12-08T08:30:00-05:00",
         "impact": "Low",
         "forecast": "-119.3B",
-        "previous": "-105.0B",
+        "previous": "-104.5B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -1292,6 +1293,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-08T13:31:15.584470+00:00"
+  }
 }

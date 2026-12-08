@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-08T12:18:04.267700+00:00",
+  "fetched_at": "2026-12-08T13:33:06.782058+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "German Industrial Output Contracts More Than Forecast",
+      "description": "Germany's industrial output logged a bigger-than-expected contraction in October on weak auto and energy production. Industrial output fell 2.8 percent month-on-month in October, in contrast to the 1.2 percent increase posted in September, data from Destatis showed Tuesday. Production was expected to fall marginally by 0.1 percent.",
+      "date": "2026-12-08T12:10:06.778292+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/german-industrial-output-contracts-more-than-forecast/57401"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Bay Street Looks Poised For Positive Start",
+      "description": "Canadian stocks are likely to open with a positive bias Tuesday morning, tracking higher oil and precious metals prices. \n\nThe focus is on the monetary policy announcements from the Bank of Canada and the Federal Reserve. Both the central banks are expected to raise their interest rates on Wednesday.",
+      "date": "2026-12-08T11:26:06.778578+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/bay-street-looks-poised-for-positive-start/57400"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-seen-higher-at-open/57378"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Modestly Higher In Early Trade",
-      "description": "Indian shares were slightly higher on Tuesday, with falling oil prices and softening U.S. bond yields offering some support.",
-      "date": "2026-12-08T03:22:08.368948+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-modestly-higher-in-early-trade/57375"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Slips To Slight Losses In Mid-market",
-      "description": "The Australian market is slipping to slight losses in mid-market moves on Tuesday after opening in the green, extending the losses in the previous session, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is falling below the 9,150 level, with weakness in mining and energy stocks nearly offset by gains in financial stocks.",
-      "date": "2026-12-08T02:33:08.369556+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-slips-to-slight-losses-in-mid-market/57373"
     }
   ]
 }
