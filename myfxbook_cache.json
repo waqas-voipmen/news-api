@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T22:03:41.582492+00:00",
+  "fetched_at": "2026-12-08T22:22:45.494529+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Ticks Higher Amid Economic Data Releases Ahead Of Tomorrow's Fed Rate Decision",
+      "description": "The U.S. Dollar value crept up on Tuesday, as investors analyzed a spate of economic data releases ahead of tomorrow's interest rate announcement by the U.S. Federal Reserve where a quarter-point hike has been predicted by several analysts.",
+      "date": "2026-12-08T21:00:45.268891+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-ticks-higher-amid-economic-data-releases-ahead-of-tomorrows-fed-rate-decision/57416"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/bay-street-looks-poised-for-positive-start/57400"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "FTSE 100 Flat At Noon; Miners Gain Some Ground",
-      "description": "U.K. stocks showed a mixed trend Tuesday morning with investors largely making cautious moves, reacting to some corporate news and looking ahead to the Federal Reserve's monetary policy meeting.",
-      "date": "2026-12-08T11:09:04.262640+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-flat-at-noon-miners-gain-some-ground/57399"
     }
   ]
 }
