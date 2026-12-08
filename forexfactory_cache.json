@@ -500,7 +500,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.5B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Revised Nonfarm Productivity q/q",
@@ -1292,5 +1293,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-08T13:30:48.089310+00:00"
+  "actuals_at": "2026-12-08T13:31:15.584470+00:00"
 }
