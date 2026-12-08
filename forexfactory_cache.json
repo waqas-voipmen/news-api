@@ -592,7 +592,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Official Cash Rate",
@@ -1308,5 +1309,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-08T23:50:16.122545+00:00"
 }
