@@ -295,7 +295,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "NAB Business Confidence",
@@ -1281,5 +1282,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-07T23:52:24.017150+00:00"
+  "actuals_at": "2026-12-08T00:01:31.301124+00:00"
 }
