@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T11:18:08.035950+00:00",
+  "fetched_at": "2026-12-08T11:33:04.206027+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "ThyssenKrupp Slips To Attributable Loss In FY26, Issues FY27 Outlook; Stock Drops 11%",
+      "description": "Shares of thyssenkrupp AG were losing around 11 percent in the German trading after the conglomerate on Tuesday reported a net loss attributable to shareholders in fiscal 2026, compared to prior year's profit, mainly on the absence of prior year's gains and slightly lower sales in a still challenging economic environment. However, full-year adjusted EBIT, a key earnings metric, and order intake",
+      "date": "2026-12-08T10:23:04.200444+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thyssenkrupp-slips-to-attributable-loss-in-fy26-issues-fy27-outlook-stock-drops-11/57397"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-as-oil-extends-slide-ai-doubts-persist/57371"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Anticipated For Thai Stock Market",
-      "description": "Ahead of Monday's holiday for late King Bhumibol Adulyadej the Great's Birthday, the Thai stock market turned lower again on Friday - one day after snapping the two-day slide in which it had fallen more than a dozen points or 0.8 percent. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau and the losses may accelerate on Tuesday.",
-      "date": "2026-12-08T01:02:08.605234+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-anticipated-for-thai-stock-market/57370"
     }
   ]
 }
