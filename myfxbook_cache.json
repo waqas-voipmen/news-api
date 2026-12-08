@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T00:33:06.499978+00:00",
+  "fetched_at": "2026-12-08T00:48:07.208501+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Continue Its Freefall",
+      "description": "The Taiwan stock market has finished brutally lower in two straight sessions, plummeting more than 3,150 points or 8.5 percent in that span. The Taiwan Stock Exchange now sits just beneath the 38,900-point plateau and it may spin its wheels again on Tuesday.",
+      "date": "2026-12-07T23:32:07.196699+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-continue-its-freefall/57364"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/swiss-smi-closes-lower-as-unemployment-rises-to-8-month-high/57352"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "TSX Modestly Lower In Cautious Trade; Materials Stocks Down Sharply",
-      "description": "After a flat start and a subsequent march up north, the Canadian benchmark S&P/TSX Composite Index retreated and slipped into negative territory Monday morning.The mood in the market was cautious with investors awaiting the monetary policy announcements from the Bank of Canada and the Federal Reserve.",
-      "date": "2026-12-07T15:45:07.178486+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/tsx-modestly-lower-in-cautious-trade-materials-stocks-down-sharply/57351"
     }
   ]
 }
