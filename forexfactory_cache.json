@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T21:51:45.750292+00:00",
+  "fetched_at": "2026-12-08T22:04:32.858864+00:00",
   "periods": {
     "week": [
       {
@@ -579,7 +579,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.231",
+        "actual_src": "fxstreet"
       },
       {
         "title": "M2 Money Stock y/y",
