@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T15:33:20.341679+00:00",
+  "fetched_at": "2026-12-08T15:48:07.863052+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Trade Deficit Widens To $120.3 Billion In October As Imports Spike",
+      "description": "Reflecting a sharp increase in the value of imports, the Commerce Department released a report on Tuesday showing the U.S. trade deficit widened by slightly more than expected in the month of October. The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September. Economists had expected the trade deficit to climb to $119.0 billion.",
+      "date": "2026-12-08T14:46:07.845204+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-trade-deficit-widens-to-1203-billion-in-october-as-imports-spike/57409"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57395"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Holds Steady As Fed Begins Two-day Meeting",
-      "description": "Gold prices held steady on Tuesday after retreating from a more than two-week high in the previous session.",
-      "date": "2026-12-08T09:00:08.365027+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-holds-steady-as-fed-begins-two-day-meeting/57393"
     }
   ]
 }
