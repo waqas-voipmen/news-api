@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T18:33:05.754727+00:00",
+  "fetched_at": "2026-12-08T18:48:14.206042+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Slightly Down After Choppy Trading",
+      "description": "Swiss stocks swung between gains and losses right through the trading session on Tuesday as investors stayed wary of making significant moves amid a lack of triggers.\n\nInvestors looked ahead to the Swiss National Bank's interest rate decision, due on Thursday. The SNB is expected to continue with its ultra-dovish monetary stance.",
+      "date": "2026-12-08T17:31:14.157484+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-slightly-down-after-choppy-trading/57414"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-flat-at-noon-miners-gain-some-ground/57399"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "French Equities Gain Ground Amid Lower Oil, Bond Yields",
-      "description": "French equities gained modest ground Tuesday as lower oil prices and falling bond yields supported sentiment ahead of the Federal Reserve's expected 25 basis point rate increase on Wednesday.",
-      "date": "2026-12-08T10:39:10.275339+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/french-equities-gain-ground-amid-lower-oil-bond-yields/57398"
     }
   ]
 }
