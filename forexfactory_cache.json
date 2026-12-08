@@ -512,7 +512,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.9%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Revised Unit Labor Costs q/q",
@@ -524,7 +525,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-2.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Trade Balance",
@@ -536,7 +538,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-120.3B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "10-y Bond Auction",
@@ -1288,5 +1291,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-08T13:30:48.089310+00:00"
 }
