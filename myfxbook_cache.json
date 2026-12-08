@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T12:03:06.408673+00:00",
+  "fetched_at": "2026-12-08T12:18:04.267700+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "FTSE 100 Flat At Noon; Miners Gain Some Ground",
+      "description": "U.K. stocks showed a mixed trend Tuesday morning with investors largely making cautious moves, reacting to some corporate news and looking ahead to the Federal Reserve's monetary policy meeting.",
+      "date": "2026-12-08T11:09:04.262640+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-flat-at-noon-miners-gain-some-ground/57399"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-slips-to-slight-losses-in-mid-market/57373"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Markets Trade Mostly Higher",
-      "description": "Asian markets are trading mostly higher on Tuesday, despite the broadly negative cues from Wall Street overnight, as crude oil prices continued to ease on expectations of oversupply and softening global demand, despite increasing incidents of attacks on tankers transiting the Strait of Hormuz. Meanwhile, technology and semiconductor shares led declines amid renewed concerns over AI valuations.",
-      "date": "2026-12-08T02:26:08.370041+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-higher/57372"
     }
   ]
 }
