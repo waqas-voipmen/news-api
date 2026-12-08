@@ -308,7 +308,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-19",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Trade Balance",
@@ -1281,5 +1282,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-08T00:30:20.464200+00:00"
 }
