@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T01:48:04.147610+00:00",
+  "fetched_at": "2026-12-09T02:03:21.105737+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Thai Stock Market Tipped To Open To The Upside",
+      "description": "The Thai stock market has moved higher in two of three trading days since the end of the two-day slide in which it had fallen more than a dozen points or 0.8 percent. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau and it may pick up steam on Wednesday.",
+      "date": "2026-12-09T01:00:21.063070+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thai-stock-market-tipped-to-open-to-the-upside/57431"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-gdp-gains-11-in-q3/57419"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Extend Tuesday's Gains",
-      "description": "The South Korea stock market on Tuesday snapped the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just beneath the 5,330-point plateau and it's likely to see additional support on Wednesday.",
-      "date": "2026-12-08T22:00:13.308159+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-tuesdays-gains/57418"
     }
   ]
 }
