@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-09T16:03:07.856094+00:00",
+  "fetched_at": "2026-12-09T16:33:07.093661+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Wholesale Inventories Jump Slightly More Than Expected In October",
+      "description": "Reflecting a sharp increase in inventories of durable goods, the Commerce Department released a report on Wednesday showing wholesale inventories in the U.S. shot up by slightly more than expected in the month of October. The report said wholesale inventories jumped by 1.0 percent in October after climbing by an upwardly revised 0.8 percent in September.",
+      "date": "2026-12-09T15:17:07.085253+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-wholesale-inventories-jump-slightly-more-than-expected-in-october/57475"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Existing Home Sales Extend Nosedive In November, Hit New 16-Year Low",
+      "description": "A report released by the National Association of Realtors on Wednesday showed an extended nosedive in existing home sales in the U.S. in the month of November. NAR said existing home sales plunged by 6.2 percent to an annual rate of 3.49 million in November after plummeting by 6.3 percent to a revised rate of 3.72 million in October.",
+      "date": "2026-12-09T15:03:07.085948+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-existing-home-sales-extend-nosedive-in-november-hit-new-16-year-low/57474"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-up-over-5-safran-rises-on-new-orders/57456"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Rises As Auto, Leisure Stocks Gain",
-      "description": "German stocks moved higher Wednesday morning, led by gains in automobile, travel and leisure sectors thanks largely to encouraging corporate updates. Meanwhile, investors looked ahead to the Federal Reserve's monetary policy announcement due later in the day.",
-      "date": "2026-12-09T09:52:08.506338+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-rises-as-auto-leisure-stocks-gain/57455"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares End Choppy Session Marginally Higher",
-      "description": "Indian shares swung between gains and losses before finishing marginally higher on Wednesday.",
-      "date": "2026-12-09T09:42:08.506607+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-choppy-session-marginally-higher/57453"
     }
   ]
 }
