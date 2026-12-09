@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T18:18:05.957056+00:00",
+  "fetched_at": "2026-12-09T18:33:06.240725+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Markets Close Higher Ahead Of Fed Rate Decision",
+      "description": "European stocks closed on a positive note on Wednesday, with several major markets hitting multi-week highs, even as investors stayed somewhat cautious ahead of the Federal Reserve's monetary policy announcement due later in the day. Traders also awaited Nvidia's quarterly filing.",
+      "date": "2026-12-09T17:21:06.236139+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-close-higher-ahead-of-fed-rate-decision/57477"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/modexus-stock-gains-on-samsungs-145-bln-takeover-to-expand-ai-data-center-cooling/57460"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Falls Against Majors",
-      "description": "The Japanese yen weakened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-09T10:32:08.505877+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-falls-against-majors/57457"
     }
   ]
 }
