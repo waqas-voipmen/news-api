@@ -1,6 +1,90 @@
 {
-  "fetched_at": "2026-12-09T02:33:04.432833+00:00",
+  "fetched_at": "2026-12-09T06:33:03.939375+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "NZ Dollar Rises After RBNZ Rate Hike",
+      "description": "The New Zealand dollar strengthened against other major currencies in the Asian session on Wednesday, after the Reserve Bank of New Zealand raised its benchmark rate by 25 basis points and signaled further tightening in the near term.",
+      "date": "2026-12-09T05:26:03.934366+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/nz-dollar-rises-after-rbnz-rate-hike/57440"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "NZ Dollar Rises Against Majors",
+      "description": "The New Zealand dollar strengthened against other major currencies in the Asian session on Wednesday.",
+      "date": "2026-12-09T04:45:03.935813+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/nz-dollar-rises-against-majors/57439"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Shares Seen Tad Higher At Open Before Fed Decision",
+      "description": "European stocks may open a tad higher on Wednesday after Wall Street's main indexes closed higher overnight, supported by bargain hunting in technology stocks.",
+      "date": "2026-12-09T04:45:03.936048+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-seen-tad-higher-at-open-before-fed-decision/57438"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Modestly Higher In Early Trade",
+      "description": "Indian shares were modestly higher in cautious trade on Wednesday as investors awaited Nvidia's delayed quarterly financial filing and braced for the Federal Reserve's interest-rate decision.",
+      "date": "2026-12-09T03:17:03.936258+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-modestly-higher-in-early-trade/57437"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Maintains Early Losses In Mid-market",
+      "description": "The Australian stock market is maintaining its early losses in mid-market moves on Wednesday, extending the losses in the previous two sessions, with the benchmark S&P/ASX 200 falling to near the 9,100 level, despite the broadly positive cues from Wall Street overnight, with weakness in mining and financial stocks partially offset by gains in technology stocks.",
+      "date": "2026-12-09T02:27:03.936583+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-maintains-early-losses-in-mid-market/57436"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Asian Markets Trade Mostly Lower",
+      "description": "Asian stock markets are trading mostly lower on Wednesday, despite the broadly positive cues from Wall Street overnight, with technology and semiconductor stocks tumbling amid lingering concerns about the AI trade on regulatory worries around Nvidia. Persisting threats to vessels transiting through the Strait of Hormuz and supply disruption worries pushed crude oil prices higher.",
+      "date": "2026-12-09T02:22:03.936786+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-lower/57435"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Seen Flat To Higher At Open",
+      "description": "Indian shares are seen opening flat to slightly higher on Wednesday as investors await Nvidia's delayed quarterly financial filing and brace for the Federal Reserve's interest-rate decision.",
+      "date": "2026-12-09T01:37:03.937102+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-flat-to-higher-at-open/57434"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -72,90 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-slightly-lower/57427"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Higher Open Called For China Stock Market",
-      "description": "The China stock market on Tuesday ended the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just beneath the 3,640-point plateau and it may add to its winnings on Wednesday.",
-      "date": "2026-12-09T00:00:00.781784+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/higher-open-called-for-china-stock-market/57426"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Taiwan Stock Market May See Additional Support",
-      "description": "The Taiwan stock market on Tuesday halted the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just beneath the 39,000-point plateau and it may open to the upside again on Wednesday.",
-      "date": "2026-12-08T23:30:07.780661+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-see-additional-support/57425"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan M2 Money Stock Climbs 1.5% On Year In November",
-      "description": "The M2 money stock in Japan was up 1.5 percent on year in November, he Bank of Japan said on Wednesday - coming in at 1,295.3 trillion yen.",
-      "date": "2026-12-08T23:05:10.287489+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-m2-money-stock-climbs-15-on-year-in-november/57424"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Stock Market May Find Traction On Wednesday",
-      "description": "The Singapore stock market has moved lower in three straight sessions, retreating more than 70 points or 1.4 percent. The Straits Times Index now sits just above the 4,940-point plateau although it may find support on Wednesday.",
-      "date": "2026-12-08T23:00:09.760288+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-find-traction-on-wednesday/57423"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Malaysia Stock Market May Halt Losing Streak On Wednesday",
-      "description": "The Malaysia stock market has moved lower in six straight sessions, falling almost 70 points or 4.2 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,550-point plateau although it may stop the bleeding on Wednesday.",
-      "date": "2026-12-08T22:30:07.857253+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-halt-losing-streak-on-wednesday/57422"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market May Add To Its Winnings On Wednesday",
-      "description": "The Japan stock market on Tuesday ended the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 60,000-point plateau and it's likely to open in the green again on Wednesday.",
-      "date": "2026-12-08T22:15:13.301191+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-may-add-to-its-winnings-on-wednesday/57421"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Q3 GDP Expands 1.1%",
-      "description": "South Korea's gross domestic product climbed a seasonally adjusted 1.1 percent on quarter in the third quarter of 2026, the Bank of Korea said on Wednesday.",
-      "date": "2026-12-08T22:14:13.302630+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-q3-gdp-expands-11/57420"
     }
   ]
 }
