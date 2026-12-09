@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T14:48:03.707783+00:00",
+  "fetched_at": "2026-12-09T15:18:37.386278+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Bank Of Canada Raises Interest Rates By Another Quarter Point",
+      "description": "Following its first interest rate hike in over three years in October, the Bank of Canada on Wednesday announced that it has decided to raise interest rates by another quarter point. The Bank of Canada said it has increased its target for the overnight rate by 25 basis points to 2.75 percent, with the Bank Rate at 3 percent and the deposit rate at 2.70 percent.",
+      "date": "2026-12-09T14:15:37.377914+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/bank-of-canada-raises-interest-rates-by-another-quarter-point/57471"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-edges-higher-as-yields-dip-ahead-of-fed-decision/57452"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Volkswagen Plans To Cut 7,500 Jobs, Revises FY26 View",
-      "description": "German automotive major Volkswagen AG announced plans to cut around 7,500 positions in the short term as it is accelerating the implementation of Future Plan 2030, its ongoing restructuring efforts, amid the increasing competition and market pressure. The company also updated fiscal 2026 forecast citing the expected restructuring expenses of around \u20ac3.5 billion, and positive effects of around \u20ac5",
-      "date": "2026-12-09T09:11:08.507034+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/volkswagen-plans-to-cut-7500-jobs-revises-fy26-view/57451"
     }
   ]
 }
