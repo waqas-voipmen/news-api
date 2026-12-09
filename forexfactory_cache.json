@@ -863,11 +863,12 @@
         "date": "2026-12-09T16:45:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "2.6%",
+        "previous": "2.7%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "BSI Manufacturing Index",
@@ -1319,5 +1320,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T21:46:30.267605+00:00"
 }
