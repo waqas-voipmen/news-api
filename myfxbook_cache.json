@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T19:18:13.933587+00:00",
+  "fetched_at": "2026-12-09T19:33:05.436973+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Fed Raises Interest Rates By Quarter Point, Forecasts Two Rate Hikes Next Year",
+      "description": "In a widely expected move, the Federal Reserve on Wednesday announced its decision to raise interest rates by a quarter point following its final monetary policy meeting of the year. The Fed said it decided to raise the target range for the federal funds rate by 25 basis points to 4 to 4.25 percent in support of its dual goals of maximum employment and inflation at the rate of 2 percent.",
+      "date": "2026-12-09T18:23:05.432411+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/fed-raises-interest-rates-by-quarter-point-forecasts-two-rate-hikes-next-year/57478"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-rises-against-majors/57463"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Modexus Stock Gains On Samsung's $14.5 Bln Takeover To Expand AI Data Center Cooling",
-      "description": "Shares of Modexus Solutions Inc. were jumping around 24 percent in the pre-market activity on the NYSE after the AI Data Center Cooling services firm on Wednesday announced its agreement to be acquired by South Korean tech major Samsung Electronics Co. Ltd. in $14.5 billion equity value deal. For Samsung, the acquisition of the thermal management technology and commercial HVAC solutions provider",
-      "date": "2026-12-09T10:46:08.505521+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/modexus-stock-gains-on-samsungs-145-bln-takeover-to-expand-ai-data-center-cooling/57460"
     }
   ]
 }
