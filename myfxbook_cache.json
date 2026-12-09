@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T15:48:05.874306+00:00",
+  "fetched_at": "2026-12-09T16:03:07.856094+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Stocks Surge On Materials, Energy Gains Despite BoC Rate Hike",
+      "description": "Canadian equities advanced Wednesday morning led by materials, energy, technology, and industrials sectors. The S&P/TSX Composite Index rose 227.70 points to 35,652.81. The Bank of Canada raised its benchmark rate by 25 basis points to 2.75%, signaling further hikes may be unnecessary.",
+      "date": "2026-12-09T14:48:07.844079+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-stocks-surge-on-materials-energy-gains-despite-boc-rate-hike/57473"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-end-choppy-session-marginally-higher/57453"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Edges Higher As Yields Dip Ahead Of Fed Decision",
-      "description": "Gold prices traded higher on Wednesday as investors await the outcome of the Federal Reserve's last meeting for the year and Thursday's U.S. CPI data for clues on the central bank's policy path in 2027.",
-      "date": "2026-12-09T09:17:08.506831+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-edges-higher-as-yields-dip-ahead-of-fed-decision/57452"
     }
   ]
 }
