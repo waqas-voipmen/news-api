@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-09T00:33:07.784201+00:00",
+  "fetched_at": "2026-12-09T01:19:00.802788+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Win Streak May Continue For Hong Kong Shares",
+      "description": "The Hong Kong stock market has finished higher in back-to-back sessions, gathering more than 280 points or 1.2 percent along the way. The Hang Seng Index now sits just above the 22,550-point plateau and it may extend its gains again on Wednesday.",
+      "date": "2026-12-09T00:15:00.780364+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-hong-kong-shares/57428"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Slightly Lower",
+      "description": "Australian shares are trading slightly lower on Wednesday, extending the losses in the previous two sessions, with the benchmark S&P/ASX 200 staying well below the 9,150 level, despite the broadly positive cues from Wall Street overnight, with weakness in mining and financial stocks partially offset by gains in technology stocks.",
+      "date": "2026-12-09T00:12:00.781240+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-slightly-lower/57427"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Higher Open Called For China Stock Market",
+      "description": "The China stock market on Tuesday ended the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just beneath the 3,640-point plateau and it may add to its winnings on Wednesday.",
+      "date": "2026-12-09T00:00:00.781784+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/higher-open-called-for-china-stock-market/57426"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-ticks-higher-amid-economic-data-releases-ahead-of-tomorrows-fed-rate-decision/57416"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Market Ends Slightly Down After Choppy Trading",
-      "description": "Swiss stocks swung between gains and losses right through the trading session on Tuesday as investors stayed wary of making significant moves amid a lack of triggers.\n\nInvestors looked ahead to the Swiss National Bank's interest rate decision, due on Thursday. The SNB is expected to continue with its ultra-dovish monetary stance.",
-      "date": "2026-12-08T17:31:14.157484+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-market-ends-slightly-down-after-choppy-trading/57414"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Markets Close Weak Ahead Of Fed Rate Decision",
-      "description": "European markets declined Tuesday as investors awaited the Federal Reserve's widely expected 25 basis point rate increase on Wednesday. The pan-European Stoxx 600 fell 0.27%, with major indices retreating. Economic data showed weakness in UK retail sales and German industrial output.",
-      "date": "2026-12-08T17:10:26.536971+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-markets-close-weak-ahead-of-fed-rate-decision/57413"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "TSX Pares Early Gains, Flat At Noon; Tech Stocks Find Support",
-      "description": "The Canadian market was a bit subdued around noon on Tuesday with stocks showing a mixed trend as investors largely stayed cautious, looking ahead to the monetary policy announcements from the Bank of Canada and the Federal Reserve.",
-      "date": "2026-12-08T16:10:11.097255+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/tsx-pares-early-gains-flat-at-noon-tech-stocks-find-support/57412"
     }
   ]
 }

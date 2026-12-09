@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T00:33:16.272491+00:00",
+  "fetched_at": "2026-12-09T01:19:23.264742+00:00",
   "periods": {
     "week": [
       {
@@ -605,7 +605,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.00%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "RBNZ Monetary Policy Statement",
