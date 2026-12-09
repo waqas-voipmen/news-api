@@ -818,7 +818,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.25%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "FOMC Economic Projections",
@@ -1318,5 +1319,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T19:00:13.093639+00:00"
 }
