@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-09T22:48:06.262882+00:00",
+  "fetched_at": "2026-12-09T23:44:31.826421+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Halt Losing Streak",
+      "description": "The Malaysia stock market has moved lower in seven straight sessions, falling almost 80 points or 5 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,540-point plateau and it's overdue for support on Thursday.",
+      "date": "2026-12-09T22:30:31.622090+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-halt-losing-streak/57483"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Mild Upside Seen For Japan Stock Market",
+      "description": "The Japan stock market turned lower again on Wednesday, one day after ending the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 59,350-point plateau and it figures to remain in that neighborhood again on Thursday.",
+      "date": "2026-12-09T22:15:31.696129+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/mild-upside-seen-for-japan-stock-market/57482"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Steady Start Eyed For South Korea Shares",
+      "description": "The South Korea stock headed south again on Wednesday, one day after ending the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,260-point plateau although it may tick higher again on Thursday.",
+      "date": "2026-12-09T22:01:31.700009+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/steady-start-eyed-for-south-korea-shares/57481"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-rises-amid-risk-on-mood-fed-rate-decision-in-focus/57470"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Bay Street Likely To Open Somewhat Flat; BoC, Fed Rate Decisions In Focus",
-      "description": "Canadian stocks look headed for a somewhat flat start on Wednesday as investors await the Bank of Canada's interest rate decision. The U.S. Federal Reserve's rate announcement is also due, later in the day.",
-      "date": "2026-12-09T12:29:08.504337+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-likely-to-open-somewhat-flat-boc-fed-rate-decisions-in-focus/57467"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Exports Decline More Than Forecast; Imports Grow",
-      "description": "Germany's exports declined more than expected in October amid weak manufacturing activity, while imports logged an unexpected increase suggesting that the net trade is unlikely to support economic growth in the final quarter of the year. Exports dropped 2.1 percent on a monthly basis in October, in contrast to the 2.2 percent increase seen in September, data from Destatis revealed Wednesday.",
-      "date": "2026-12-09T11:20:08.504624+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-exports-decline-more-than-forecast-imports-grow/57466"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Falls Amid Global Central Bank Rate Tightening Risks",
-      "description": "The Japanese yen weakened against other major currencies in the European session on Wednesday, as the global central banks continue to raise interest rates.",
-      "date": "2026-12-09T11:18:08.504834+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-falls-amid-global-central-bank-rate-tightening-risks/57465"
     }
   ]
 }
