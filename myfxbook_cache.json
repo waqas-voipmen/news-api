@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T23:48:07.881498+00:00",
+  "fetched_at": "2026-12-09T00:03:09.770081+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Find Traction On Wednesday",
+      "description": "The Singapore stock market has moved lower in three straight sessions, retreating more than 70 points or 1.4 percent. The Straits Times Index now sits just above the 4,940-point plateau although it may find support on Wednesday.",
+      "date": "2026-12-08T23:00:09.760288+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-find-traction-on-wednesday/57423"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-trade-deficit-widens-to-1203-billion-in-october-as-imports-spike/57409"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Microsoft Urges For Legal Limits On Most Dangerous AI Capabilities",
-      "description": "Microsoft Corp. has called the U.S. Congress to pass comprehensive artificial intelligence safety legislation by mid-2027, seeking strict legal limits on the most dangerous AI capabilities, with a view to protecting the public. The tech major also urged governments around the world to take bold action to control the development of cutting-edge artificial intelligence models, including systems",
-      "date": "2026-12-08T13:09:05.387935+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/microsoft-urges-for-legal-limits-on-most-dangerous-ai-capabilities/57406"
     }
   ]
 }
