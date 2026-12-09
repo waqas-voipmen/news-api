@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T00:03:09.770081+00:00",
+  "fetched_at": "2026-12-09T00:18:10.294873+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan M2 Money Stock Climbs 1.5% On Year In November",
+      "description": "The M2 money stock in Japan was up 1.5 percent on year in November, he Bank of Japan said on Wednesday - coming in at 1,295.3 trillion yen.",
+      "date": "2026-12-08T23:05:10.287489+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-m2-money-stock-climbs-15-on-year-in-november/57424"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-labor-productivity-surges-49-in-q3-much-more-than-previously-estimated/57411"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Trade Deficit Widens To $120.3 Billion In October As Imports Spike",
-      "description": "Reflecting a sharp increase in the value of imports, the Commerce Department released a report on Tuesday showing the U.S. trade deficit widened by slightly more than expected in the month of October. The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September. Economists had expected the trade deficit to climb to $119.0 billion.",
-      "date": "2026-12-08T14:46:07.845204+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-trade-deficit-widens-to-1203-billion-in-october-as-imports-spike/57409"
     }
   ]
 }
