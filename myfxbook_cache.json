@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T17:18:05.849155+00:00",
+  "fetched_at": "2026-12-09T17:33:04.485918+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Flat After Lackuster Session",
+      "description": "The Switzerland stock market ended flat on Wednesday, as it did a day earlier, as investors once again remained reluctant to make big moves amid a lack of prominent triggers.",
+      "date": "2026-12-09T16:26:04.481361+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-flat-after-lackuster-session/57476"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-falls-against-majors/57457"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "CAC 40 Up Over 5%; Safran Rises On New Orders",
-      "description": "French stocks gained notable ground in positive territory on Wednesday, in line with most of the major markets across Europe, as investors reacted to some corporate news ahead of the Federal Reserve's monetary policy announcement due later in the day.",
-      "date": "2026-12-09T10:16:08.506060+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-up-over-5-safran-rises-on-new-orders/57456"
     }
   ]
 }
