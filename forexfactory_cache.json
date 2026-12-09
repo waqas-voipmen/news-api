@@ -755,7 +755,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.49M",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final Wholesale Inventories m/m",
@@ -767,7 +768,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "BOC Press Conference",
@@ -1315,5 +1317,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T15:00:59.560217+00:00"
 }
