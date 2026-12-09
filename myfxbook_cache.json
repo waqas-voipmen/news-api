@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T22:03:05.225171+00:00",
+  "fetched_at": "2026-12-09T22:18:05.801349+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Inches Lower As Traders Parse Fed's Rate Hike Decision",
+      "description": "The U.S. Dollar value moved lower on Wednesday as investors dissected the logic behind the rate hike by the U.S. Federal Reserve today and the possibilities for further hikes in 2027 amid ongoing disputes in the U.S. Congress to formulate a stopgap spending plan to avoid Friday night's government shutdown.",
+      "date": "2026-12-09T21:01:05.796623+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-inches-lower-as-traders-parse-feds-rate-hike-decision/57479"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-hovers-near-record-high-melrose-soars-23-on-take-over-bid/57464"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Rises Against Majors",
-      "description": "The British pound strengthened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-09T11:05:08.505335+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-rises-against-majors/57463"
     }
   ]
 }
