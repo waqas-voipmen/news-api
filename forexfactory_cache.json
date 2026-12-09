@@ -793,7 +793,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.4M",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Buba President Nagel Speaks",
@@ -1317,5 +1318,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T15:30:32.164224+00:00"
 }
