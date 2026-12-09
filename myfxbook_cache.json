@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-09T01:19:00.802788+00:00",
+  "fetched_at": "2026-12-09T01:48:04.147610+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Inflation Slips 0.2% On Month In November",
+      "description": "Overall consumer prices in China were down a seasonally adjusted 0.2 percent on month in November, the National Bureau of Statistics said on Wednesday.",
+      "date": "2026-12-09T00:38:04.143714+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-inflation-slips-02-on-month-in-november/57430"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indonesia Shares Overdue For Support On Wednesday",
+      "description": "The Indonesia stock market has tracked lower in five straight sessions, sliding more than 115 points or 2.2 percent along the way. The Jakarta Composite Index now sits just above the 5,350-point plateau although it's expected to end its losing streak on Wednesday.",
+      "date": "2026-12-09T00:30:04.144195+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indonesia-shares-overdue-for-support-on-wednesday/57429"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-tuesdays-gains/57418"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "NZD",
-      "title": "New Zealand Rate Decision On Tap For Wednesday",
-      "description": "The Reserve Bank of New Zealand will wrap up its monetary policy meeting on Wednesday and then announce its decision on interest rates, highlighting a busy day for Asia-Pacific economic activity. The RBNZ is expected to hike its Official Cash Rate (OCR) to 3.00 percent from 2.75 percent.",
-      "date": "2026-12-08T21:30:13.314450+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-zealand-rate-decision-on-tap-for-wednesday/57417"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Ticks Higher Amid Economic Data Releases Ahead Of Tomorrow's Fed Rate Decision",
-      "description": "The U.S. Dollar value crept up on Tuesday, as investors analyzed a spate of economic data releases ahead of tomorrow's interest rate announcement by the U.S. Federal Reserve where a quarter-point hike has been predicted by several analysts.",
-      "date": "2026-12-08T21:00:45.268891+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-ticks-higher-amid-economic-data-releases-ahead-of-tomorrows-fed-rate-decision/57416"
     }
   ]
 }
