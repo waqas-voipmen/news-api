@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T02:03:21.105737+00:00",
+  "fetched_at": "2026-12-09T02:18:09.052718+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Significantly Lower",
+      "description": "The Japanese stock market is trading significantly lower on Wednesday, reversing the gains in the previous session, despite the broadly positive cues from Wall Street overnight. The Nikkei 225 is falling well below the 59,450 level, with weakness across most sectors led by financial and technology stocks.",
+      "date": "2026-12-09T01:05:09.043882+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-significantly-lower/57432"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-q3-gdp-expands-11/57420"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea GDP Gains 1.1% In Q3",
-      "description": "South Korea's gross domestic product expanded a seasonally adjusted 1.1 percent on quarter in the third quarter of 2026, the Bank of Korea said on Wednesday.",
-      "date": "2026-12-08T22:07:13.306596+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-gdp-gains-11-in-q3/57419"
     }
   ]
 }
