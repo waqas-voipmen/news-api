@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-09T14:33:04.366771+00:00",
+  "fetched_at": "2026-12-09T14:48:03.707783+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "Pound Rises Amid Risk On Mood, Fed Rate Decision In Focus",
+      "description": "The British pound strengthened against other major currencies in the European session on Wednesday, as investors await the Federal Reserve's rate decision later in the day as well as Thursday's U.S. CPI data for signals on the 2027 rate path.",
+      "date": "2026-12-09T13:28:03.703652+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/pound-rises-amid-risk-on-mood-fed-rate-decision-in-focus/57470"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/volkswagen-plans-to-cut-7500-jobs-revises-fy26-view/57451"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Little Changed On Supply Glut Fears",
-      "description": "Oil prices were little changed on Wednesday after rising for the first time in four sessions on Tuesday following reports of escalating attacks on tankers in the Persian Gulf.",
-      "date": "2026-12-09T08:50:08.508077+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-little-changed-on-supply-glut-fears/57450"
     }
   ]
 }
