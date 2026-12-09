@@ -742,7 +742,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.75%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Existing Home Sales",
@@ -1314,5 +1315,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T14:45:13.616082+00:00"
 }
