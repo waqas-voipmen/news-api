@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T06:48:10.612475+00:00",
+  "fetched_at": "2026-12-09T13:59:19.719177+00:00",
   "periods": {
     "week": [
       {
@@ -689,11 +689,12 @@
         "date": "2026-12-09T02:00:00-05:00",
         "impact": "Low",
         "forecast": "16.7B",
-        "previous": "15.6B",
+        "previous": "15.4B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "11.9B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ECB President Lagarde Speaks",
