@@ -642,7 +642,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "PPI y/y",
@@ -654,7 +655,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "5.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "RBNZ Press Conference",
@@ -1310,5 +1312,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-09T01:30:33.378318+00:00"
 }
