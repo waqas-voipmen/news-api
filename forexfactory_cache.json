@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T00:18:21.373621+00:00",
+  "fetched_at": "2026-12-10T07:08:54.460112+00:00",
   "periods": {
     "week": [
       {
@@ -919,7 +919,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "SNB Monetary Policy Assessment",
