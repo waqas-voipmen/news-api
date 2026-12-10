@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T22:48:14.829757+00:00",
+  "fetched_at": "2026-12-10T00:03:20.088750+00:00",
   "periods": {
     "week": [
       {
@@ -902,7 +902,7 @@
         "date": "2026-12-09T19:01:00-05:00",
         "impact": "Low",
         "forecast": "-37%",
-        "previous": "-36%",
+        "previous": "-37%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -1323,6 +1323,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-10T00:01:47.560364+00:00"
+  }
 }
