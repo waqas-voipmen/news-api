@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-10T00:03:07.986935+00:00",
+  "fetched_at": "2026-12-10T00:18:08.040633+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market Due For Support On Thursday",
+      "description": "The Singapore stock market has moved lower in four straight sessions, retreating more than 100 points or 2.1 percent in that span. The Straits Times Index now sits just above the 4,900-point plateau although it's likely to stop the bleeding on Thursday.",
+      "date": "2026-12-09T23:01:08.024126+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-due-for-support-on-thursday/57484"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/bank-of-canada-raises-interest-rates-by-another-quarter-point/57471"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Rises Amid Risk On Mood, Fed Rate Decision In Focus",
-      "description": "The British pound strengthened against other major currencies in the European session on Wednesday, as investors await the Federal Reserve's rate decision later in the day as well as Thursday's U.S. CPI data for signals on the 2027 rate path.",
-      "date": "2026-12-09T13:28:03.703652+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-rises-amid-risk-on-mood-fed-rate-decision-in-focus/57470"
     }
   ]
 }
