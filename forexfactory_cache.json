@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T07:08:54.460112+00:00",
+  "fetched_at": "2026-12-10T16:19:37.464608+00:00",
   "periods": {
     "week": [
       {
@@ -944,7 +944,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.00%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "SNB Press Conference",
@@ -956,32 +957,6 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
-      },
-      {
-        "title": "M2 Money Supply y/y",
-        "country": "CNY",
-        "date": "2026-12-10T04:03:00-05:00",
-        "impact": "Low",
-        "forecast": "7.1%",
-        "previous": "7.1%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
-        "actual": ""
-      },
-      {
-        "title": "New Loans",
-        "country": "CNY",
-        "date": "2026-12-10T04:03:00-05:00",
-        "impact": "Low",
-        "forecast": "220B",
-        "previous": "-100B",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -1007,7 +982,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Core CPI y/y",
@@ -1019,7 +995,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.9%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CPI m/m",
@@ -1031,7 +1008,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CPI y/y",
@@ -1043,7 +1021,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Claims",
@@ -1055,7 +1034,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "193K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Natural Gas Storage",
@@ -1067,7 +1047,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-23B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "30-y Bond Auction",
@@ -1212,6 +1193,32 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "actual": ""
+      },
+      {
+        "title": "M2 Money Supply y/y",
+        "country": "CNY",
+        "date": "2026-12-11T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "7.1%",
+        "previous": "7.1%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "time_label": "Tentative",
+        "actual": ""
+      },
+      {
+        "title": "New Loans",
+        "country": "CNY",
+        "date": "2026-12-11T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "220B",
+        "previous": "-100B",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
