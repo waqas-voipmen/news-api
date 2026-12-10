@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-10T17:03:05.038547+00:00",
+  "fetched_at": "2026-12-10T21:38:35.049548+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Sharply Lower; SNB Holds Rate",
+      "description": "The Switzerland market ended sharply lower on Thursday, as stocks kept losing ground after opening weak, amid concerns about global economic growth and fears that the Federal Reserve will announce further tightening in the coming months.\n\nThe SNB maintained its policy rate at 0% as inflation remains well within its target range.",
+      "date": "2026-12-10T17:18:35.024165+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-sharply-lower-snb-holds-rate/57536"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Markets Close Weak On Inflation, Rate Concerns",
+      "description": "European stocks tumbled on Thursday, weighed down by concerns about growth after the U.S. Federal Reserve hiked its interest rate by 25 basis points on Wednesday and came out with a somewhat hawkish outlook that signaled possible further tightening in the coming months.",
+      "date": "2026-12-10T16:58:35.026902+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-close-weak-on-inflation-rate-concerns/57534"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "TSX Tumbles As Materials, Tech Stocks Face Heavy Selling",
+      "description": "Materials and technology stocks led declines on the Canadian benchmark index Thursday, with the S&P/TSX Composite Index down 1.48% by noon following Fed tightening signals and persistent inflation.",
+      "date": "2026-12-10T16:16:35.028848+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tsx-tumbles-as-materials-tech-stocks-face-heavy-selling/57533"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/french-stocks-decline-on-fed-rate-hike-global-growth-concerns/57514"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Decline After Fed Hike",
-      "description": "Indian shares fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
-      "date": "2026-12-10T09:27:28.201737+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-decline-after-fed-hike/57513"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Stocks Decline On Fed Action, Tech Sector Weakness",
-      "description": "The DAX benchmark declined 197.59 points to 25,804.47 Thursday morning following the Federal Reserve's rate increase and hawkish guidance. Germany's inflation slowed to 2.6% year-on-year in November, the lowest since June, as tech stock weakness weighed on markets.",
-      "date": "2026-12-10T09:23:28.201920+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-stocks-decline-on-fed-action-tech-sector-weakness/57512"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Slides On Profit Taking Ahead Of US Inflation Test",
-      "description": "Gold prices fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
-      "date": "2026-12-10T08:46:28.202111+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-slides-on-profit-taking-ahead-of-us-inflation-test/57511"
     }
   ]
 }
