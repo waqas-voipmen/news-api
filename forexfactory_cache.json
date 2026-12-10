@@ -906,7 +906,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-41%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Final CPI m/m",
@@ -1323,5 +1324,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-09T23:52:19.200260+00:00"
+  "actuals_at": "2026-12-10T00:01:47.560364+00:00"
 }
