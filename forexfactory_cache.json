@@ -231,7 +231,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "6.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "New Home Prices m/m",
@@ -1597,5 +1598,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-14T23:39:32.293394+00:00"
 }
