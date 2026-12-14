@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-14T23:03:34.753636+00:00",
+  "fetched_at": "2026-12-14T23:40:15.863434+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Losing Streak May Continue For Oversold Malaysia Stock Market",
+      "description": "The Malaysia stock market has moved lower in 10 straight sessions, falling almost 95 points or 5.8 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,525-point plateau although it's likely to open under water again on Tuesday.",
+      "date": "2026-12-14T22:33:15.841241+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-oversold-malaysia-stock-market/57637"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market Tipped To Open In The Red",
+      "description": "The Japan stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 58,680-point plateau although it may see renewed consolidation on Tuesday.",
+      "date": "2026-12-14T22:18:15.842544+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-tipped-to-open-in-the-red/57636"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Shares May Head South Again On Tuesday",
+      "description": "The South Korea stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,130-point plateau although it's likely to hand back those gains on Tuesday.",
+      "date": "2026-12-14T22:03:15.843395+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-shares-may-head-south-again-on-tuesday/57635"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57618"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Drifts Lower On Hawkish Fed Signals",
-      "description": "Gold prices traded sharply lower on Monday due to rate-hike expectations after the U.S. Federal Reserve raised interest rates last week and signaled additional tightening next year.",
-      "date": "2026-12-14T09:11:04.756686+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-drifts-lower-on-hawkish-fed-signals/57617"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK House Prices To Fall 1% In 2027: Rightmove",
-      "description": "UK house prices are forecast to decline again next year after average asking prices for property posted its biggest monthly fall in December since 2012, property website Rightmove said Monday. House prices are projected to fall further by 1 percent nationally in 2027 as elevated mortgage rates and a high number of homes for sale would weigh on price growth, Rightmove said.",
-      "date": "2026-12-14T08:57:04.429119+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-house-prices-to-fall-1-in-2027-rightmove/57616"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Steadies Above Four-month Lows",
-      "description": "Oil prices edged higher on Monday after falling sharply to reach close to four-month lows last week on rising concerns over a global supply glut.",
-      "date": "2026-12-14T08:36:04.978701+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-steadies-above-four-month-lows/57614"
     }
   ]
 }
