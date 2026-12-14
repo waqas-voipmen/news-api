@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T08:33:14.173017+00:00",
+  "fetched_at": "2026-12-14T08:48:04.165108+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Asian Shares Mostly Higher As Tech Stocks Rebound",
+      "description": "Asian stocks rose broadly on Monday as tech stocks rebounded and oil prices fell amid hopes for easing tensions in the Middle East following the swearing-in of Israel's new prime minister, Gadi Eisenkot.",
+      "date": "2026-12-14T07:41:04.158419+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-mostly-higher-as-tech-stocks-rebound/57610"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/china-stock-market-may-reverse-fridays-losses/57593"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Higher Open Predicted For Taiwan Stock Market",
-      "description": "The Taiwan stock market has alternated between positive and negative finishes through the last four trading days since the end of the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just above the 36,800-point plateau although it's likely to find support again on Monday.",
-      "date": "2026-12-13T23:32:31.695616+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/higher-open-predicted-for-taiwan-stock-market/57592"
     }
   ]
 }
