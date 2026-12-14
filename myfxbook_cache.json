@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T10:03:04.433636+00:00",
+  "fetched_at": "2026-12-14T10:18:04.761392+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Drifts Lower On Hawkish Fed Signals",
+      "description": "Gold prices traded sharply lower on Monday due to rate-hike expectations after the U.S. Federal Reserve raised interest rates last week and signaled additional tightening next year.",
+      "date": "2026-12-14T09:11:04.756686+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-drifts-lower-on-hawkish-fed-signals/57617"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japanese-market-sharply-higher/57597"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Rebound Predicted For Indonesia Shares",
-      "description": "The Indonesia stock market headed south again on Friday, one day after ending the six-day losing streak in which it had tumbled more than 200 points or 3.9 percent. The Jakarta Composite Index now sits just beneath the 5,200-point plateau although it's likely to move back to the upside again on Monday.",
-      "date": "2026-12-14T00:32:31.680199+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/rebound-predicted-for-indonesia-shares/57596"
     }
   ]
 }
