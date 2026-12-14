@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:33:10.605993+00:00",
+  "fetched_at": "2026-12-14T09:48:12.955383+00:00",
   "periods": {
     "week": [
       {
@@ -83,7 +83,7 @@
       {
         "title": "M2 Money Supply y/y",
         "country": "CNY",
-        "date": "2026-12-14T04:03:00-05:00",
+        "date": "2026-12-14T04:02:00-05:00",
         "impact": "Low",
         "forecast": "7.1%",
         "previous": "7.1%",
@@ -96,7 +96,7 @@
       {
         "title": "New Loans",
         "country": "CNY",
-        "date": "2026-12-14T04:03:00-05:00",
+        "date": "2026-12-14T04:02:00-05:00",
         "impact": "Low",
         "forecast": "220B",
         "previous": "-100B",

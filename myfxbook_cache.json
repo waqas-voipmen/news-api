@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T09:33:04.560472+00:00",
+  "fetched_at": "2026-12-14T09:48:04.985642+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Steadies Above Four-month Lows",
+      "description": "Oil prices edged higher on Monday after falling sharply to reach close to four-month lows last week on rising concerns over a global supply glut.",
+      "date": "2026-12-14T08:36:04.978701+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-steadies-above-four-month-lows/57614"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/hong-kong-shares-may-find-traction-on-monday/57595"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Markets Slightly Lower",
-      "description": "The Australian stock market is slightly lower on Monday after opening well in the green, extending the losses in the previous session, following the mixed cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is staying well below the 8,900.00 level, with weakness in energy and financial stocks nearly offset by gains in mining and technology stocks.",
-      "date": "2026-12-14T00:04:31.690996+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-markets-slightly-lower/57594"
     }
   ]
 }
