@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T03:03:16.935220+00:00",
+  "fetched_at": "2026-12-14T07:47:09.938517+00:00",
   "periods": {
     "week": [
       {
@@ -64,7 +64,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-1.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "SECO Consumer Climate",

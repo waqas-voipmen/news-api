@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-14T03:03:07.560989+00:00",
+  "fetched_at": "2026-12-14T07:46:17.574509+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Meta's Instagram, Whatsapp, Facebook Face Widespread Global Outage",
+      "description": "Social media giant Meta Platforms, Inc.'s Instagram, Whatsapp, Facebook, and certain other products experienced outage worldwide, starting Sunday. Many of Meta's global users struggled to access their social media pages and send messages. The news comes as many companies reported experiencing outages as well as cybersecurity incidents across regions, including Microsoft.",
+      "date": "2026-12-14T06:35:17.467573+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/metas-instagram-whatsapp-facebook-face-widespread-global-outage/57607"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Seen Opening On Cautious Note",
+      "description": "European stocks are likely to open on a cautious note on Monday amid lingering worries around financing of the artificial intelligence build-out and concerns over stubborn inflation.",
+      "date": "2026-12-14T04:38:17.501162+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-seen-opening-on-cautious-note/57606"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation Data",
+      "description": "Indian shares were moving in a narrow range on Monday as oil prices steadied after tumbling nearly 6 percent to their lowest close since August on Friday amid rising concerns over a global supply glut.",
+      "date": "2026-12-14T03:18:17.502246+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-little-changed-in-lackluster-trade-ahead-of-inflation-data/57602"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Slips To Modest Losses In Mid-market",
+      "description": "The Australian stock market is slipping to modest losses in mid-market trading on Monday after opening well in the green, extending the losses in the previous session, following the mixed cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is staying well below the 8,900.00 level, with weakness in energy and financial stocks partially offset by gains in mining and technology stocks.",
+      "date": "2026-12-14T02:27:17.503130+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-slips-to-modest-losses-in-mid-market/57601"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Asian Markets Trade Mostly Higher",
+      "description": "Asian markets are mostly higher on Monday, following the mixed cues from Wall Street on Friday, aided by a rebound in technology and semiconductor stocks as traders looked to pick up stocks at reduced levels following last week's sell-off. Crude oil prices also continued to fall amid hopes of de-escalation in the Iran conflict following the latest political developments in the U.S. and Israel.",
+      "date": "2026-12-14T02:04:17.503734+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-higher/57600"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -96,66 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/higher-open-predicted-for-taiwan-stock-market/57592"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "BoJ Tankan: Large Manufacturing Index Improves In Q4",
-      "description": "Large manufacturing in Japan accelerated in the fourth quarter of 2026, the Bank of Japan's quarterly Tankan Survey of business sentiment showed on Monday with a diffusion index score of +27.",
-      "date": "2026-12-13T23:12:31.697451+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/boj-tankan-large-manufacturing-index-improves-in-q4/57591"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Stock Market May Extend Friday's Losses",
-      "description": "The Singapore stock market headed south again on Friday, one day after snapping the four-day slide in which it had retreated more than 100 points or 2.1 percent. The Straits Times Index now sits just above the 4,775-point plateau and it's likely to open under water again on Monday.",
-      "date": "2026-12-13T23:02:31.700686+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-fridays-losses/57590"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Malaysia Stock Market Overdue For Support On Monday",
-      "description": "The Malaysia stock market has moved lower in nine straight sessions, falling more than 85 points or 5.3 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,530-point plateau although it may stop the bleeding on Monday.",
-      "date": "2026-12-13T22:32:31.702924+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-stock-market-overdue-for-support-on-monday/57589"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market May See Renewed Support On Monday",
-      "description": "The Japan stock market has alternated between positive and negative finishes through the last four trading days since the end of the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 57,560-point plateau although it's likely to bounce higher again on Monday.",
-      "date": "2026-12-13T22:17:31.704810+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-renewed-support-on-monday/57588"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Tech Bargain Hunting May Boost South Korea Shares",
-      "description": "The South Korea stock market has alternated between positive and negative finishes through the last four trading days since the end of the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,060-point plateau although it may tick higher again on Monday.",
-      "date": "2026-12-13T22:05:31.706175+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/tech-bargain-hunting-may-boost-south-korea-shares/57587"
     }
   ]
 }
