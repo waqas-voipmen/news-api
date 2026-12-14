@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-14T22:03:04.976123+00:00",
+  "fetched_at": "2026-12-14T23:03:34.753636+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Data Due On Tuesday",
+      "description": "China is scheduled to release a batch of data on Tuesday, highlighting an otherwise light day for Asia-Pacific economic activity. On tap are November numbers for house prices, fixed asset investment, industrial production, retail sales and unemployment.",
+      "date": "2026-12-14T21:32:34.067097+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-data-due-on-tuesday/57634"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Advances Amid Inflation Worries After Trump Warns Of Possible Attacks On Iran",
+      "description": "The U.S. Dollar value edges higher on Monday as concerns over a fresh Middle East war renewed after U.S. President Donald Trump stated that he may go on an offensive and finish off Iran. Crude oil prices climbed higher, driving inflation fears and concerns of monetary policy tightening by central banks.",
+      "date": "2026-12-14T21:00:34.126445+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-advances-amid-inflation-worries-after-trump-warns-of-possible-attacks-on-iran/57633"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-steadies-above-four-month-lows/57614"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Edge Higher In Cautious Trade; Puma Shares Plunge 12%",
-      "description": "European stocks were flat to slightly higher on Monday, with banks and automakers pacing the gainers ahead of Thursday's European Central Bank decision.",
-      "date": "2026-12-14T08:13:03.892972+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-in-cautious-trade-puma-shares-plunge-12/57611"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Shares Mostly Higher As Tech Stocks Rebound",
-      "description": "Asian stocks rose broadly on Monday as tech stocks rebounded and oil prices fell amid hopes for easing tensions in the Middle East following the swearing-in of Israel's new prime minister, Gadi Eisenkot.",
-      "date": "2026-12-14T07:41:04.158419+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mostly-higher-as-tech-stocks-rebound/57610"
     }
   ]
 }
