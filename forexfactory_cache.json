@@ -77,7 +77,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-36",
+        "actual_src": "forexfactory"
       },
       {
         "title": "M2 Money Supply y/y",
@@ -1602,5 +1603,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-14T08:00:44.586748+00:00"
 }
