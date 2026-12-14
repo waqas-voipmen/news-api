@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T02:03:19.889535+00:00",
+  "fetched_at": "2026-12-14T02:18:05.552104+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Thai Stock Market May Stop The Bleeding On Monday",
+      "description": "The Thai stock market has finished lower in back-to-back sessions, falling more than 30 points or 2 percent in that span. The Stock Exchange of Thailand now sits just above the 1,435-point plateau although it may find traction on Monday.",
+      "date": "2026-12-14T01:03:05.543608+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thai-stock-market-may-stop-the-bleeding-on-monday/57598"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/boj-tankan-survey-due-on-monday/57586"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "NZD",
-      "title": "New Zealand Performance Of Services Index Slips To 51.0 In November - BusinessNZ",
-      "description": "The services sector in New Zealand continued to expand in November, albeit at a slower rate, the latest survey from BusinessNZ revealed on Monday with a Performance of Services Index score of 51.0.",
-      "date": "2026-12-13T20:57:31.709766+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-zealand-performance-of-services-index-slips-to-510-in-november---businessnz/57585"
     }
   ]
 }
