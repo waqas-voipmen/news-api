@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T09:48:04.985642+00:00",
+  "fetched_at": "2026-12-14T10:03:04.433636+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "UK House Prices To Fall 1% In 2027: Rightmove",
+      "description": "UK house prices are forecast to decline again next year after average asking prices for property posted its biggest monthly fall in December since 2012, property website Rightmove said Monday. House prices are projected to fall further by 1 percent nationally in 2027 as elevated mortgage rates and a high number of homes for sale would weigh on price growth, Rightmove said.",
+      "date": "2026-12-14T08:57:04.429119+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-house-prices-to-fall-1-in-2027-rightmove/57616"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/rebound-predicted-for-indonesia-shares/57596"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Hong Kong Shares May Find Traction On Monday",
-      "description": "The Hong Kong stock market has finished lower in three straight sessions, skidding more than 320 points of 1.5 percent along the way. The Hang Seng Index now sits just above the 22,225-point plateau although it's looking at a steady start on Monday.",
-      "date": "2026-12-14T00:17:31.682006+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/hong-kong-shares-may-find-traction-on-monday/57595"
     }
   ]
 }
