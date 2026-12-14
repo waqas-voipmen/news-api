@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:03:10.968250+00:00",
+  "fetched_at": "2026-12-14T09:18:10.122290+00:00",
   "periods": {
     "week": [
       {
@@ -90,9 +90,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "time_label": "Tentative",
         "actual": "7.1%",
-        "actual_src": "fxstreet"
+        "actual_src": "forexfactory"
       },
       {
         "title": "New Loans",
@@ -104,9 +103,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "time_label": "Tentative",
         "actual": "220B",
-        "actual_src": "fxstreet"
+        "actual_src": "forexfactory"
       },
       {
         "title": "CPI m/m",

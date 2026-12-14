@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T09:03:04.036098+00:00",
+  "fetched_at": "2026-12-14T09:18:03.897275+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Edge Higher In Cautious Trade; Puma Shares Plunge 12%",
+      "description": "European stocks were flat to slightly higher on Monday, with banks and automakers pacing the gainers ahead of Thursday's European Central Bank decision.",
+      "date": "2026-12-14T08:13:03.892972+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-edge-higher-in-cautious-trade-puma-shares-plunge-12/57611"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-markets-slightly-lower/57594"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market May Reverse Friday's Losses",
-      "description": "The China stock market has alternated between positive and negative finishes through the last four trading days since the end of the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just beneath the 3,630-point plateau although it's likely to see renewed support on Monday.",
-      "date": "2026-12-14T00:02:31.692195+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-may-reverse-fridays-losses/57593"
     }
   ]
 }
