@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T12:03:06.903714+00:00",
+  "fetched_at": "2026-12-14T15:48:19.533779+00:00",
   "periods": {
     "week": [
       {
@@ -116,7 +116,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Median CPI y/y",
@@ -128,7 +129,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Trimmed CPI y/y",
@@ -140,19 +142,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
-      },
-      {
-        "title": "Common CPI y/y",
-        "country": "CAD",
-        "date": "2026-12-14T08:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "2.6%",
-        "previous": "2.5%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "actual": ""
+        "actual": "1.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Core CPI m/m",
@@ -164,7 +155,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Manufacturing Sales m/m",
@@ -176,7 +168,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "FOMC Member Musalem Speaks",
@@ -200,7 +193,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "G20 Meetings",
