@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T02:33:04.231268+00:00",
+  "fetched_at": "2026-12-14T02:48:04.166546+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Seen Higher As Oil Prices Slump On Easing Geopolitical Tensions",
+      "description": "Indian shares look set to open higher on Monday as oil prices fell close to four-month lows on rising concerns over a global supply glut, helping ease concerns over inflation and India's import bill.",
+      "date": "2026-12-14T01:33:04.162007+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-as-oil-prices-slump-on-easing-geopolitical-tensions/57599"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/tech-bargain-hunting-may-boost-south-korea-shares/57587"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "BoJ Tankan Survey Due On Monday",
-      "description": "The Bank of Japan will on Monday release its quarterly Tankan Survey of business sentiment, highlighting an otherwise light day for Asia-Pacific economic activity.",
-      "date": "2026-12-13T21:32:31.708153+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/boj-tankan-survey-due-on-monday/57586"
     }
   ]
 }
