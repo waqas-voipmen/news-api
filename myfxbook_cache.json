@@ -1,6 +1,102 @@
 {
-  "fetched_at": "2026-12-14T10:33:04.160912+00:00",
+  "fetched_at": "2026-12-14T21:03:07.289272+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Weak After Cautious Session",
+      "description": "Swiss stocks closed modestly lower on Monday after moving in a narrow range almost throughout the session. Data showing a drop in Swiss consumer sentiment in the month of November hurt a bit. Investors also chose to wait for some crucial economic data from Europe and a few monetary policy announcements for directional clues.",
+      "date": "2026-12-14T17:31:07.264749+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-weak-after-cautious-session/57632"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "European Stocks Close Weak After Cautious Session",
+      "description": "European stocks closed on a weak note on Monday after moving in a tight band for much of the day's session as investors stayed somewhat cautious, looking ahead to several crucial economic events, including monetary policy announcements from the European Central Bank, the Bank of England and the Bank of Japan, and a slew of regional economic data.",
+      "date": "2026-12-14T17:12:07.267517+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-close-weak-after-cautious-session/57631"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Despite Soft Inflation Data, TSX Retreats After Early Upmove",
+      "description": "After an early upmove thanks to soft inflation data, the Canadian market retreated and slipped into negative territory on Monday, weighed down by losses in the materials sector due to weak precious metals prices.",
+      "date": "2026-12-14T16:08:07.269536+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/despite-soft-inflation-data-tsx-retreats-after-early-upmove/57630"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Bay Street May Open On Positive Note",
+      "description": "Canadian shares look headed for a slightly positive start Monday morning, reacting to data showing a drop in the nation's consumper price inflation in the month of November.",
+      "date": "2026-12-14T12:50:07.270860+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/bay-street-may-open-on-positive-note/57627"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "UK Stocks Turning In Mixed Performance",
+      "description": "U.K.'s benchmark index FTSE 100 was flat about half an hour before noon on Monday with stocks turning in a mixed performance as investors awaited crucial economic events including monetary policy meetings of Bank of England, the European Central Bank and the Bank of Japan, as well as the G20 summit.",
+      "date": "2026-12-14T10:38:07.271988+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-stocks-turning-in-mixed-performance/57621"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "French Stocks Mixed As Investors Await Key Economic Events",
+      "description": "France's equity benchmark CAC 40 was up marginally a little past noon on Monday as investors remained cautious, looking ahead to a slew of key economic events this week, including the G20 summit, policy meetings of ECB, BoE and Bank of Japan, and some key regional data.",
+      "date": "2026-12-14T10:16:07.272996+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/french-stocks-mixed-as-investors-await-key-economic-events/57620"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "DAX Up Marginally In Cautious Trade; Auto Stocks Rally",
+      "description": "German stocks have gained modest ground in positive territory Monday morning with investors largely making cautious moves as they await monetary policy announcements from the Bank of England, the European Central Bank and the Bank of Japan this week, in addition to a slew of crucial economic data from the region and elsewhere.",
+      "date": "2026-12-14T09:45:07.274373+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-up-marginally-in-cautious-trade-auto-stocks-rally/57619"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares Give Up Early Gains",
+      "description": "Indian shares erased early gains to end little changed on Monday due to selling in banking and information technology stocks.",
+      "date": "2026-12-14T09:35:07.275671+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57618"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -60,102 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-shares-mostly-higher-as-tech-stocks-rebound/57610"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Meta's Instagram, Whatsapp, Facebook Face Widespread Global Outage",
-      "description": "Social media giant Meta Platforms, Inc.'s Instagram, Whatsapp, Facebook, and certain other products experienced outage worldwide, starting Sunday. Many of Meta's global users struggled to access their social media pages and send messages. The news comes as many companies reported experiencing outages as well as cybersecurity incidents across regions, including Microsoft.",
-      "date": "2026-12-14T06:35:17.467573+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/metas-instagram-whatsapp-facebook-face-widespread-global-outage/57607"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Seen Opening On Cautious Note",
-      "description": "European stocks are likely to open on a cautious note on Monday amid lingering worries around financing of the artificial intelligence build-out and concerns over stubborn inflation.",
-      "date": "2026-12-14T04:38:17.501162+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-opening-on-cautious-note/57606"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation Data",
-      "description": "Indian shares were moving in a narrow range on Monday as oil prices steadied after tumbling nearly 6 percent to their lowest close since August on Friday amid rising concerns over a global supply glut.",
-      "date": "2026-12-14T03:18:17.502246+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-little-changed-in-lackluster-trade-ahead-of-inflation-data/57602"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Slips To Modest Losses In Mid-market",
-      "description": "The Australian stock market is slipping to modest losses in mid-market trading on Monday after opening well in the green, extending the losses in the previous session, following the mixed cues from Wall Street on Friday. The benchmark S&P/ASX 200 index is staying well below the 8,900.00 level, with weakness in energy and financial stocks partially offset by gains in mining and technology stocks.",
-      "date": "2026-12-14T02:27:17.503130+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-slips-to-modest-losses-in-mid-market/57601"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Markets Trade Mostly Higher",
-      "description": "Asian markets are mostly higher on Monday, following the mixed cues from Wall Street on Friday, aided by a rebound in technology and semiconductor stocks as traders looked to pick up stocks at reduced levels following last week's sell-off. Crude oil prices also continued to fall amid hopes of de-escalation in the Iran conflict following the latest political developments in the U.S. and Israel.",
-      "date": "2026-12-14T02:04:17.503734+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-higher/57600"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Seen Higher As Oil Prices Slump On Easing Geopolitical Tensions",
-      "description": "Indian shares look set to open higher on Monday as oil prices fell close to four-month lows on rising concerns over a global supply glut, helping ease concerns over inflation and India's import bill.",
-      "date": "2026-12-14T01:33:04.162007+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-as-oil-prices-slump-on-easing-geopolitical-tensions/57599"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Thai Stock Market May Stop The Bleeding On Monday",
-      "description": "The Thai stock market has finished lower in back-to-back sessions, falling more than 30 points or 2 percent in that span. The Stock Exchange of Thailand now sits just above the 1,435-point plateau although it may find traction on Monday.",
-      "date": "2026-12-14T01:03:05.543608+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/thai-stock-market-may-stop-the-bleeding-on-monday/57598"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Sharply Higher",
-      "description": "The Japanese stock market is sharply higher on Monday, reversing some of the losses in the previous session, following the mixed cues from Wall Street on Friday. The Nikkei 225 is moving well above the 59,000 mark, with gains across most sectors led by index heavyweights, automakers and technology stocks.",
-      "date": "2026-12-14T00:38:31.600053+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-sharply-higher/57597"
     }
   ]
 }
