@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T09:03:04.745031+00:00",
+  "fetched_at": "2026-12-15T09:18:04.377134+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "European Shares Edge Lower Amid AI Worries, Rate-hike Fears",
+      "description": "European stocks traded lower on Tuesday, extending losses from the previous session due to persistent AI worries and amid caution ahead of the European Central Bank and the Bank of England monetary policy decisions due on Thursday.",
+      "date": "2026-12-15T08:12:04.373348+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-edge-lower-amid-ai-worries-rate-hike-fears/57660"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/no-help-yet-for-indonesia-shares/57643"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Modestly Lower",
-      "description": "The Australian market is trading modestly lower on Tuesday, extending the losses in the previous two sessions, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is falling below the 8,850 level, with weakness across most sectors led by mining and financial stocks.",
-      "date": "2026-12-15T00:12:07.167839+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-modestly-lower/57642"
     }
   ]
 }
