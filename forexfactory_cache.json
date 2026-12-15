@@ -603,7 +603,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-13.7B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "API Weekly Statistical Bulletin",
@@ -1619,5 +1620,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T21:01:19.556593+00:00"
 }
