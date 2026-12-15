@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T23:03:06.828082+00:00",
+  "fetched_at": "2026-12-15T23:28:58.292572+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May Take Further Damage On Wednesday",
+      "description": "The Japan stock market has alternated between positive and negative finishes through the last six trading days since the end of the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just beneath the 58,200-point plateau and it may open under pressure again on Wednesday.",
+      "date": "2026-12-15T22:16:58.287393+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-take-further-damage-on-wednesday/57690"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "KOSPI May Give Up Support At 5,000 Points",
+      "description": "The South Korea stock market has alternated between positive and negative finishes through the last six trading days since the end of the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,010-point plateau and may extend its losses on Wednesday.",
+      "date": "2026-12-15T22:01:58.287681+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/kospi-may-give-up-support-at-5000-points/57689"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/swiss-franc-falls-against-majors/57677"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides Against Majors",
-      "description": "The British pound weakened against other major currencies in the European session on Tuesday.",
-      "date": "2026-12-15T11:36:32.670359+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57676"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Economic Sentiment Weakens To 6-Month Low",
-      "description": "Germany's economic confidence weakened to a six-month low in December as stalling reforms momentum weighed on outlook, survey data from the Mannheim-based Centre for European Economic Research, or ZEW, showed Tuesday. The ZEW Indicator of Economic Sentiment fell sharply to 24.0 in December from 35.6 in November.",
-      "date": "2026-12-15T11:34:32.671368+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-economic-sentiment-weakens-to-6-month-low/57675"
     }
   ]
 }
