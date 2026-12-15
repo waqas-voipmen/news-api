@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T17:33:05.767394+00:00",
+  "fetched_at": "2026-12-15T17:48:05.771195+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Lower On Weak Data, Growth Worries",
+      "description": "After moving along the flat line till around mid-morning on Tuesday, Switzerland's equity benchmark SMI kept edging lower and eventually ended the day's session on a weak note as investors remained reluctant to pick up stocks amid concerns about growth and prospects of more interest rate hikes from central banks.\n\nData showing an an increase in producer and import prices weighed as well.",
+      "date": "2026-12-15T16:43:05.756244+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-lower-on-weak-data-growth-worries/57685"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/canadian-dollar-drops-against-most-major/57671"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Slides Against Most Majors",
-      "description": "The New Zealand dollar weakened against most major currencies in the European session on Tuesday.",
-      "date": "2026-12-15T10:43:04.372340+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-slides-against-most-majors/57670"
     }
   ]
 }
