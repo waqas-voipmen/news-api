@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T01:33:05.789006+00:00",
+  "fetched_at": "2026-12-15T01:48:08.509156+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Notably Lower",
+      "description": "The Japanese market is trading notably lower on Tuesday, reversing some of the gains in the previous session, following the broadly negative cues from Wall Street overnight. The Nikkei 225 is falling below the 58,300 level, with weakness in automakers and financial stocks.",
+      "date": "2026-12-15T00:39:08.495602+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57644"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "No Help Yet For Indonesia Shares",
+      "description": "The Indonesia stock market has finished lower in back-to-back sessions, sinking more than 140 points or 2.8 percent along the way. The Jakarta Composite Index now sits just above the 5,170-point plateau and it's likely to open lower again on Tuesday.",
+      "date": "2026-12-15T00:33:08.496619+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/no-help-yet-for-indonesia-shares/57643"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/swiss-market-ends-weak-after-cautious-session/57632"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "European Stocks Close Weak After Cautious Session",
-      "description": "European stocks closed on a weak note on Monday after moving in a tight band for much of the day's session as investors stayed somewhat cautious, looking ahead to several crucial economic events, including monetary policy announcements from the European Central Bank, the Bank of England and the Bank of Japan, and a slew of regional economic data.",
-      "date": "2026-12-14T17:12:07.267517+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-stocks-close-weak-after-cautious-session/57631"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Despite Soft Inflation Data, TSX Retreats After Early Upmove",
-      "description": "After an early upmove thanks to soft inflation data, the Canadian market retreated and slipped into negative territory on Monday, weighed down by losses in the materials sector due to weak precious metals prices.",
-      "date": "2026-12-14T16:08:07.269536+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/despite-soft-inflation-data-tsx-retreats-after-early-upmove/57630"
     }
   ]
 }
