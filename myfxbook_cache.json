@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T23:28:58.292572+00:00",
+  "fetched_at": "2026-12-15T23:48:04.449284+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Losing Streak May Continue For Malaysia Stock Market",
+      "description": "The Malaysia stock market has moved lower in 11 straight sessions, falling more than 95 points or 5.8 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,525-point plateau and it may take further damage again on Wednesday.",
+      "date": "2026-12-15T22:32:04.445785+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-malaysia-stock-market/57691"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-slides-on-weak-uk-labour-data/57678"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Franc Falls Against Majors",
-      "description": "The Swiss franc weakened against other major currencies in the European session on Tuesday.",
-      "date": "2026-12-15T12:18:32.669426+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-franc-falls-against-majors/57677"
     }
   ]
 }
