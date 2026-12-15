@@ -244,7 +244,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.16%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Fixed Asset Investment ytd/y",
@@ -1598,5 +1599,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T01:31:01.706537+00:00"
 }
