@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T07:18:04.378447+00:00",
+  "fetched_at": "2026-12-15T08:48:06.695406+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Asian Shares Fall As AI, Tech Shares Slide On Funding Worries",
+      "description": "Asian stocks ended mostly lower on Tuesday amid concerns over heavy AI investment and fears that higher borrowing costs may weigh on corporate earnings.",
+      "date": "2026-12-15T07:41:06.661829+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-fall-as-ai-tech-shares-slide-on-funding-worries/57659"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Industrial Output Growth Decelerates; Retail Sales Remain Weak",
+      "description": "China industrial production growth decelerated unexpectedly in November despite robust global demand for hi-tech products, while retail sales remained sluggish reflecting subdued consumer spending, official data revealed Tuesday. Industrial production expanded at a slower pace of 4.6 percent on a yearly basis in November, the National Bureau of Statistics reported.",
+      "date": "2026-12-15T06:52:06.662791+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-industrial-output-growth-decelerates-retail-sales-remain-weak/57658"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-modestly-lower/57642"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Soft Start Expected For Hong Kong Shares",
-      "description": "The Hong Kong stock market on Monday snapped the three-day slide in which it had slumped more than 320 points of 1.5 percent. The Hang Seng Index now sits just above the 22,330-point plateau although it's likely to open to the downside again on Tuesday.",
-      "date": "2026-12-15T00:12:07.170076+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/soft-start-expected-for-hong-kong-shares/57641"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market May Open Under Water On Tuesday",
-      "description": "The China stock market has alternated between positive and negative finishes through the last five trading days since the end of the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just above the 3,630-point plateau and it's expected to open in the red on Tuesday.",
-      "date": "2026-12-15T00:09:07.171126+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-may-open-under-water-on-tuesday/57640"
     }
   ]
 }
