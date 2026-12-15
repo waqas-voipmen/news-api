@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T09:33:05.427978+00:00",
+  "fetched_at": "2026-12-15T09:48:04.477641+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
+      "description": "Oil prices fell in choppy session on Tuesday as market attention shifted toward the likelihood of stronger global supply following predictions of oversupply from investment banks and the International Energy Agency.",
+      "date": "2026-12-15T08:35:04.473268+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-prices-hover-near-four-month-lows-on-surplus-concerns/57662"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57644"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "No Help Yet For Indonesia Shares",
-      "description": "The Indonesia stock market has finished lower in back-to-back sessions, sinking more than 140 points or 2.8 percent along the way. The Jakarta Composite Index now sits just above the 5,170-point plateau and it's likely to open lower again on Tuesday.",
-      "date": "2026-12-15T00:33:08.496619+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/no-help-yet-for-indonesia-shares/57643"
     }
   ]
 }
