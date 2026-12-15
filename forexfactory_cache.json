@@ -399,7 +399,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German ZEW Economic Sentiment",
@@ -411,7 +412,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "24.0",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ZEW Economic Sentiment",
@@ -423,7 +425,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "21.6",
+        "actual_src": "forexfactory"
       },
       {
         "title": "FOMC Member Bowman Speaks",
@@ -1609,5 +1612,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T10:00:44.183520+00:00"
 }
