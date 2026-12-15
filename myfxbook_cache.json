@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T22:33:06.936527+00:00",
+  "fetched_at": "2026-12-15T22:48:06.450477+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Data On Tap For Wednesday",
+      "description": "Japan will see several economic reports on Wednesday, highlighting a modest day for Asia-Pacific economic activity. On tap are October results for core machinery orders and the tertiary industry activity index, November trade data and December PMI figures from S&P Global.",
+      "date": "2026-12-15T21:32:06.442799+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-data-on-tap-for-wednesday/57688"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/german-economic-sentiment-weakens-to-6-month-low/57675"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "FTSE 100 Falls Amid BoE Rate Hike Expectations; Banks Hit Hard",
-      "description": "U.K. stocks fell Tuesday with the FTSE 100 declining 77.27 points to 10,680.44 on expectations for a Bank of England rate hike Thursday. Bank stocks led the decline amid concerns about future monetary policy tightening.",
-      "date": "2026-12-15T10:54:32.672449+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-falls-amid-boe-rate-hike-expectations-banks-hit-hard/57672"
     }
   ]
 }
