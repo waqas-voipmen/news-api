@@ -373,7 +373,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "PPI m/m",
@@ -1608,5 +1609,5 @@
       }
     ]
   },
-  "actuals_at": "2026-12-15T07:00:59.781698+00:00"
+  "actuals_at": "2026-12-15T07:02:12.553071+00:00"
 }
