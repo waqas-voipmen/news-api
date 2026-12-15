@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T11:18:04.415453+00:00",
+  "fetched_at": "2026-12-15T11:33:04.392668+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Falls Against Majors",
+      "description": "The Australian dollar weakened against other major currencies in the European session on Tuesday.",
+      "date": "2026-12-15T10:30:04.388397+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/57668"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "UK Jobless Rate Rises As Hiring Slows; Wage Growth Softens",
+      "description": "The UK unemployment rate edged up in the three months to October as firms were reluctant to hire people amid rising employment costs, while wage growth softened and vacancies declined, reducing concerns about inflationary pressures emerging from the labour market. The ILO jobless rate came in at 4.7 percent, up from 4.6 percent in the preceding period, the Office for National Statistics said Tues",
+      "date": "2026-12-15T10:25:04.388673+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-jobless-rate-rises-as-hiring-slows-wage-growth-softens/57667"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-november-trade-surplus-4865-billion/57649"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Industrial Output Climbs 4.6% On Year In November",
-      "description": "Industrial production in China was up 4.6 percent on year in November, the National Bureau of Statistics said on Tuesday - shy of expectations for an increase of 5.0 percent and down from 4.8 percent in October.",
-      "date": "2026-12-15T02:09:04.770156+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-industrial-output-climbs-46-on-year-in-november/57648"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Asian Markets Track Wall Street Lower",
-      "description": "Asian markets are trading mostly lower on Tuesday, following the broadly negative cues from Wall Street overnight, amid renewing inflationary concerns with crude oil prices spiking as U.S. President Donald Trump indicated a possible full-scale military operation against Iran. Recent US inflation data also bolstered expectations of further interest rate hikes by the US Fed next month.",
-      "date": "2026-12-15T01:59:06.655338+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-lower/57647"
     }
   ]
 }
