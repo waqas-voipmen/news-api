@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T11:03:05.477743+00:00",
+  "fetched_at": "2026-12-15T11:18:04.415453+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "DAX Slides On Central Bank Tightening Concerns, AI Trade Jitters",
+      "description": "Germany's DAX index fell 181.79 points to 25,226.05 on Tuesday as investors grappled with AI trade concerns and expectations of monetary tightening. Data showed wholesale price inflation moderated to a three-month low of 0.8% year-over-year in November.",
+      "date": "2026-12-15T10:12:04.411413+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-slides-on-central-bank-tightening-concerns-ai-trade-jitters/57666"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-markets-track-wall-street-lower/57647"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Seen Higher After US-India Trade Pact",
-      "description": "Indian shares look set to open higher on Tuesday despite weak cues from global markets due to AI funding worries and concerns over further Fed tightening.",
-      "date": "2026-12-15T01:45:04.446140+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-after-us-india-trade-pact/57646"
     }
   ]
 }
