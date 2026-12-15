@@ -386,7 +386,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Industrial Production m/m",
@@ -1608,5 +1609,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T07:30:43.948620+00:00"
 }
