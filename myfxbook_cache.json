@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T02:03:06.290527+00:00",
+  "fetched_at": "2026-12-15T02:18:04.367987+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Called For Thai Stock Market",
+      "description": "The Thai stock market on Monday snapped the two-day slide in which it had dropped more than 30 points or 2 percent. The Stock Exchange of Thailand now sits just above the 1,450-point plateau and it's looking at another weak lead for Tuesday's trade.",
+      "date": "2026-12-15T01:03:04.364032+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-called-for-thai-stock-market/57645"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-advances-amid-inflation-worries-after-trump-warns-of-possible-attacks-on-iran/57633"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Market Ends Weak After Cautious Session",
-      "description": "Swiss stocks closed modestly lower on Monday after moving in a narrow range almost throughout the session. Data showing a drop in Swiss consumer sentiment in the month of November hurt a bit. Investors also chose to wait for some crucial economic data from Europe and a few monetary policy announcements for directional clues.",
-      "date": "2026-12-14T17:31:07.264749+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-market-ends-weak-after-cautious-session/57632"
     }
   ]
 }
