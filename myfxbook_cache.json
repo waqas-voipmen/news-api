@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T03:18:04.779858+00:00",
+  "fetched_at": "2026-12-15T03:33:04.386089+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Trims Early Losses In Mid-market",
+      "description": "The Australian market is trimming its early losses in mid-market moves on Tuesday, but extending the losses in the previous two sessions, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is falling below the 8,850 level, with weakness across most sectors led by mining and financial stocks.",
+      "date": "2026-12-15T02:19:04.380327+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-trims-early-losses-in-mid-market/57650"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/singapore-stock-market-tipped-to-remain-rangebound/57638"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Losing Streak May Continue For Oversold Malaysia Stock Market",
-      "description": "The Malaysia stock market has moved lower in 10 straight sessions, falling almost 95 points or 5.8 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,525-point plateau although it's likely to open under water again on Tuesday.",
-      "date": "2026-12-14T22:33:15.841241+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-oversold-malaysia-stock-market/57637"
     }
   ]
 }
