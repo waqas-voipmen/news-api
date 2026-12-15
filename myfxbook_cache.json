@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T18:33:04.581839+00:00",
+  "fetched_at": "2026-12-15T18:48:06.448030+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Stocks Fall To Multi-Week Lows Ahead Of Central Bank Decisions",
+      "description": "European equities declined Tuesday as investors awaited monetary policy announcements from the ECB, Bank of England, and Bank of Japan. Weak regional economic data and AI trade uncertainty pressured markets across the continent.",
+      "date": "2026-12-15T17:30:06.441651+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-fall-to-multi-week-lows-ahead-of-central-bank-decisions/57686"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-falls-amid-boe-rate-hike-expectations-banks-hit-hard/57672"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Canadian Dollar Drops Against Most Major",
-      "description": "The Canadian dollar weakened against other major currencies in the European session on Tuesday.",
-      "date": "2026-12-15T10:49:32.673391+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/canadian-dollar-drops-against-most-major/57671"
     }
   ]
 }
