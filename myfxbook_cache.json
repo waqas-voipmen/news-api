@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T10:33:04.539501+00:00",
+  "fetched_at": "2026-12-15T10:48:04.214473+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares End Choppy Session Modestly Lower",
+      "description": "Indian shares moved in a narrow range before closing modestly lower on Tuesday as inflation worries and weak trade data overshadowed investor optimism over the announcement of an interim trade agreement between India and the U.S. at the G20 Summit.",
+      "date": "2026-12-15T09:32:04.208001+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-end-choppy-session-modestly-lower/57665"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-after-us-india-trade-pact/57646"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Called For Thai Stock Market",
-      "description": "The Thai stock market on Monday snapped the two-day slide in which it had dropped more than 30 points or 2 percent. The Stock Exchange of Thailand now sits just above the 1,450-point plateau and it's looking at another weak lead for Tuesday's trade.",
-      "date": "2026-12-15T01:03:04.364032+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-called-for-thai-stock-market/57645"
     }
   ]
 }
