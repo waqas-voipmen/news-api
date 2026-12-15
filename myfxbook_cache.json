@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T02:18:04.367987+00:00",
+  "fetched_at": "2026-12-15T02:48:04.452603+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Seen Higher After US-India Trade Pact",
+      "description": "Indian shares look set to open higher on Tuesday despite weak cues from global markets due to AI funding worries and concerns over further Fed tightening.",
+      "date": "2026-12-15T01:45:04.446140+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-after-us-india-trade-pact/57646"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/china-data-due-on-tuesday/57634"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Advances Amid Inflation Worries After Trump Warns Of Possible Attacks On Iran",
-      "description": "The U.S. Dollar value edges higher on Monday as concerns over a fresh Middle East war renewed after U.S. President Donald Trump stated that he may go on an offensive and finish off Iran. Crude oil prices climbed higher, driving inflation fears and concerns of monetary policy tightening by central banks.",
-      "date": "2026-12-14T21:00:34.126445+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-advances-amid-inflation-worries-after-trump-warns-of-possible-attacks-on-iran/57633"
     }
   ]
 }
