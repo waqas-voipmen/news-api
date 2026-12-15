@@ -1,6 +1,66 @@
 {
-  "fetched_at": "2026-12-15T01:03:06.604609+00:00",
+  "fetched_at": "2026-12-15T01:18:07.177261+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Modestly Lower",
+      "description": "The Australian market is trading modestly lower on Tuesday, extending the losses in the previous two sessions, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is falling below the 8,850 level, with weakness across most sectors led by mining and financial stocks.",
+      "date": "2026-12-15T00:12:07.167839+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-modestly-lower/57642"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Soft Start Expected For Hong Kong Shares",
+      "description": "The Hong Kong stock market on Monday snapped the three-day slide in which it had slumped more than 320 points of 1.5 percent. The Hang Seng Index now sits just above the 22,330-point plateau although it's likely to open to the downside again on Tuesday.",
+      "date": "2026-12-15T00:12:07.170076+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/soft-start-expected-for-hong-kong-shares/57641"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Stock Market May Open Under Water On Tuesday",
+      "description": "The China stock market has alternated between positive and negative finishes through the last five trading days since the end of the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just above the 3,630-point plateau and it's expected to open in the red on Tuesday.",
+      "date": "2026-12-15T00:09:07.171126+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-stock-market-may-open-under-water-on-tuesday/57640"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Renewed Consolidation Expected For Taiwan Stock Market",
+      "description": "The Taiwan stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just beneath the 37,030-point plateau although it's looking at a soft start on Tuesday.",
+      "date": "2026-12-15T00:08:07.171813+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/renewed-consolidation-expected-for-taiwan-stock-market/57639"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market Tipped To Remain Rangebound",
+      "description": "The Singapore stock market has tracked higher in two of three trading days since the end of the four-day slide in which it had retreated more than 100 points or 2.1 percent. The Straits Times Index now sits just above the 4,820-point plateau although it may head south again on Tuesday.",
+      "date": "2026-12-15T00:07:07.172600+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-tipped-to-remain-rangebound/57638"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -96,66 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/despite-soft-inflation-data-tsx-retreats-after-early-upmove/57630"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Bay Street May Open On Positive Note",
-      "description": "Canadian shares look headed for a slightly positive start Monday morning, reacting to data showing a drop in the nation's consumper price inflation in the month of November.",
-      "date": "2026-12-14T12:50:07.270860+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-may-open-on-positive-note/57627"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK Stocks Turning In Mixed Performance",
-      "description": "U.K.'s benchmark index FTSE 100 was flat about half an hour before noon on Monday with stocks turning in a mixed performance as investors awaited crucial economic events including monetary policy meetings of Bank of England, the European Central Bank and the Bank of Japan, as well as the G20 summit.",
-      "date": "2026-12-14T10:38:07.271988+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-stocks-turning-in-mixed-performance/57621"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "French Stocks Mixed As Investors Await Key Economic Events",
-      "description": "France's equity benchmark CAC 40 was up marginally a little past noon on Monday as investors remained cautious, looking ahead to a slew of key economic events this week, including the G20 summit, policy meetings of ECB, BoE and Bank of Japan, and some key regional data.",
-      "date": "2026-12-14T10:16:07.272996+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/french-stocks-mixed-as-investors-await-key-economic-events/57620"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Up Marginally In Cautious Trade; Auto Stocks Rally",
-      "description": "German stocks have gained modest ground in positive territory Monday morning with investors largely making cautious moves as they await monetary policy announcements from the Bank of England, the European Central Bank and the Bank of Japan this week, in addition to a slew of crucial economic data from the region and elsewhere.",
-      "date": "2026-12-14T09:45:07.274373+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-up-marginally-in-cautious-trade-auto-stocks-rally/57619"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Give Up Early Gains",
-      "description": "Indian shares erased early gains to end little changed on Monday due to selling in banking and information technology stocks.",
-      "date": "2026-12-14T09:35:07.275671+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57618"
     }
   ]
 }
