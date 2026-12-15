@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T04:37:46.468192+00:00",
+  "fetched_at": "2026-12-15T04:48:05.938881+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Give Up Early Gains",
+      "description": "Indian shares slipped into the red on Tuesday after having opened higher earlier in the day on the back of lower oil prices and the announcement of a landmark interim India-U.S. trade deal, which seeks to protect India's sensitive agricultural and dairy sectors.",
+      "date": "2026-12-15T03:40:05.920494+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57653"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/renewed-consolidation-expected-for-taiwan-stock-market/57639"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Stock Market Tipped To Remain Rangebound",
-      "description": "The Singapore stock market has tracked higher in two of three trading days since the end of the four-day slide in which it had retreated more than 100 points or 2.1 percent. The Straits Times Index now sits just above the 4,820-point plateau although it may head south again on Tuesday.",
-      "date": "2026-12-15T00:07:07.172600+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-stock-market-tipped-to-remain-rangebound/57638"
     }
   ]
 }
