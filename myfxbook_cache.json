@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T09:48:04.477641+00:00",
+  "fetched_at": "2026-12-15T10:03:04.069280+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Rebounds As Yields Fall Across The Curve",
+      "description": "Gold prices edged higher on Tuesday after falling sharply in the previous session.",
+      "date": "2026-12-15T08:55:04.065428+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-rebounds-as-yields-fall-across-the-curve/57663"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/lower-open-called-for-thai-stock-market/57645"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Notably Lower",
-      "description": "The Japanese market is trading notably lower on Tuesday, reversing some of the gains in the previous session, following the broadly negative cues from Wall Street overnight. The Nikkei 225 is falling below the 58,300 level, with weakness in automakers and financial stocks.",
-      "date": "2026-12-15T00:39:08.495602+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57644"
     }
   ]
 }
