@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T05:33:04.326088+00:00",
+  "fetched_at": "2026-12-15T06:03:05.482166+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Seen Lower At Open",
+      "description": "European stocks may drift lower at open on Tuesday after Wall Stret retreated overnight on renewed selling of artificial intelligence-related stocks.",
+      "date": "2026-12-15T04:33:05.466151+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-seen-lower-at-open/57654"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/china-stock-market-may-open-under-water-on-tuesday/57640"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Renewed Consolidation Expected For Taiwan Stock Market",
-      "description": "The Taiwan stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just beneath the 37,030-point plateau although it's looking at a soft start on Tuesday.",
-      "date": "2026-12-15T00:08:07.171813+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/renewed-consolidation-expected-for-taiwan-stock-market/57639"
     }
   ]
 }
