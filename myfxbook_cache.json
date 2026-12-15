@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T17:03:09.541810+00:00",
+  "fetched_at": "2026-12-15T17:18:06.586784+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Pares Early Gains; Tecsys Soars",
+      "description": "After a flat start and a subsequent modest climb up north, the Canadian market slipped into negative territory Tuesday morning, hurt by losses in energy and consumer discretionary sectors. \n\nTechnology stocks gained notable ground in positive territory, limiting market's downside to some extent.",
+      "date": "2026-12-15T15:22:06.572077+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-pares-early-gains-tecsys-soars/57684"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/nz-dollar-slides-against-most-majors/57670"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "CAC 40 Slips To 2-week Low In Cautious Trade",
-      "description": "France's equity benchmark CAC 40 slipped to a two-week low on Tuesday as stocks extended losses to a fourth straight session, amid uncertainty about returns on AI-related investments, and concerns about possible monetary tightening by several central banks.",
-      "date": "2026-12-15T10:34:04.372642+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-slips-to-2-week-low-in-cautious-trade/57669"
     }
   ]
 }
