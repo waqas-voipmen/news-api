@@ -590,7 +590,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "91.4",
+        "actual_src": "forexfactory"
       },
       {
         "title": "TIC Long-Term Purchases",
@@ -1618,5 +1619,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T20:02:13.885389+00:00"
 }
