@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T11:33:04.392668+00:00",
+  "fetched_at": "2026-12-15T11:48:04.376949+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "NZ Dollar Slides Against Most Majors",
+      "description": "The New Zealand dollar weakened against most major currencies in the European session on Tuesday.",
+      "date": "2026-12-15T10:43:04.372340+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/nz-dollar-slides-against-most-majors/57670"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "CAC 40 Slips To 2-week Low In Cautious Trade",
+      "description": "France's equity benchmark CAC 40 slipped to a two-week low on Tuesday as stocks extended losses to a fourth straight session, amid uncertainty about returns on AI-related investments, and concerns about possible monetary tightening by several central banks.",
+      "date": "2026-12-15T10:34:04.372642+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-slips-to-2-week-low-in-cautious-trade/57669"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-give-up-early-gains/57653"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Trims Early Losses In Mid-market",
-      "description": "The Australian market is trimming its early losses in mid-market moves on Tuesday, but extending the losses in the previous two sessions, following the broadly negative cues from Wall Street overnight. The benchmark S&P/ASX 200 is falling below the 8,850 level, with weakness across most sectors led by mining and financial stocks.",
-      "date": "2026-12-15T02:19:04.380327+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-trims-early-losses-in-mid-market/57650"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea November Trade Surplus $48.65 Billion",
-      "description": "South Korea posted a seasonally adjusted merchandise trade surplus of $48.65 billion in November, Statistics Korea said on Tuesday.",
-      "date": "2026-12-15T02:13:04.769470+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-november-trade-surplus-4865-billion/57649"
     }
   ]
 }
