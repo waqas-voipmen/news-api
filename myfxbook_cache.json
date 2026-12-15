@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T15:33:10.634097+00:00",
+  "fetched_at": "2026-12-15T16:18:06.320039+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "New York Manufacturing Index Indicates Solid Growth In December",
+      "description": "The Federal Reserve Bank of New York released a report on Tuesday showing regional manufacturing activity grew at a solid pace in the month of December. The New York Fed said its general business conditions index jumped to 15.9 in December after tumbling to 7.8 in November, with a positive reading indicating growth. Economists had expected the index to rise to 10.0.",
+      "date": "2026-12-15T14:25:06.311136+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/new-york-manufacturing-index-indicates-solid-growth-in-december/57683"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Producer Prices Edge Down 0.1% In November Amid Sharply Lower Energy Prices",
+      "description": "Producer prices in the U.S. saw a modest decrease in the month of November, according to a report released by the Labor Department on Tuesday. The Labor Department said its producer price index for final demand edged down by 0.1 percent in November following a downwardly revised 0.1 percent uptick in October. Economists had expected producer prices to dip by 0.2 percent.",
+      "date": "2026-12-15T14:07:06.312051+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-producer-prices-edge-down-01-in-november-amid-sharply-lower-energy-prices/57682"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-slips-to-2-week-low-in-cautious-trade/57669"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Falls Against Majors",
-      "description": "The Australian dollar weakened against other major currencies in the European session on Tuesday.",
-      "date": "2026-12-15T10:30:04.388397+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/57668"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK Jobless Rate Rises As Hiring Slows; Wage Growth Softens",
-      "description": "The UK unemployment rate edged up in the three months to October as firms were reluctant to hire people amid rising employment costs, while wage growth softened and vacancies declined, reducing concerns about inflationary pressures emerging from the labour market. The ILO jobless rate came in at 4.7 percent, up from 4.6 percent in the preceding period, the Office for National Statistics said Tues",
-      "date": "2026-12-15T10:25:04.388673+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-jobless-rate-rises-as-hiring-slows-wage-growth-softens/57667"
     }
   ]
 }
