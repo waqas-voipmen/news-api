@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T21:33:16.080417+00:00",
+  "fetched_at": "2026-12-15T21:48:33.914727+00:00",
   "periods": {
     "week": [
       {
@@ -616,7 +616,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-1.432",
+        "actual_src": "fxstreet"
       },
       {
         "title": "Current Account",
@@ -624,7 +625,7 @@
         "date": "2026-12-15T16:45:00-05:00",
         "impact": "Low",
         "forecast": "-9.14B",
-        "previous": "-1.67B",
+        "previous": "-1.84B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
@@ -996,7 +997,7 @@
         "country": "USD",
         "date": "2026-12-16T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.4",
+        "forecast": "54.5",
         "previous": "53.8",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1020,7 +1021,7 @@
         "country": "USD",
         "date": "2026-12-16T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "26",
+        "forecast": "25",
         "previous": "25",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1185,6 +1186,18 @@
         "actual": ""
       },
       {
+        "title": "BOE Inflation Letter",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": ""
+      },
+      {
         "title": "Main Refinancing Rate",
         "country": "EUR",
         "date": "2026-12-17T08:15:00-05:00",
@@ -1237,7 +1250,7 @@
         "country": "CAD",
         "date": "2026-12-17T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.1%",
         "previous": "-0.2%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1333,7 +1346,7 @@
         "country": "USD",
         "date": "2026-12-17T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.1%",
+        "forecast": "0.2%",
         "previous": "-4.7%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1345,7 +1358,7 @@
         "country": "USD",
         "date": "2026-12-17T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-43B",
         "previous": "-23B",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1565,7 +1578,7 @@
         "country": "USD",
         "date": "2026-12-18T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-327B",
+        "forecast": "-328B",
         "previous": "-246B",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1621,6 +1634,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-15T21:45:35.810358+00:00"
+  }
 }
