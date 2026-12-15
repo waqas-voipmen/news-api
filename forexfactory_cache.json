@@ -257,7 +257,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-8.9%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Industrial Production y/y",
@@ -269,7 +270,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "NBS Press Conference",
@@ -293,7 +295,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Rate",
@@ -305,7 +308,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "5.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German WPI m/m",
@@ -1599,5 +1603,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T02:00:47.778715+00:00"
 }
