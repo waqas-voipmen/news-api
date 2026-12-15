@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-15T03:03:06.663920+00:00",
+  "fetched_at": "2026-12-15T03:18:04.779858+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea November Trade Surplus $48.65 Billion",
+      "description": "South Korea posted a seasonally adjusted merchandise trade surplus of $48.65 billion in November, Statistics Korea said on Tuesday.",
+      "date": "2026-12-15T02:13:04.769470+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-november-trade-surplus-4865-billion/57649"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China Industrial Output Climbs 4.6% On Year In November",
+      "description": "Industrial production in China was up 4.6 percent on year in November, the National Bureau of Statistics said on Tuesday - shy of expectations for an increase of 5.0 percent and down from 4.8 percent in October.",
+      "date": "2026-12-15T02:09:04.770156+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-industrial-output-climbs-46-on-year-in-november/57648"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-oversold-malaysia-stock-market/57637"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market Tipped To Open In The Red",
-      "description": "The Japan stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 58,680-point plateau although it may see renewed consolidation on Tuesday.",
-      "date": "2026-12-14T22:18:15.842544+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-tipped-to-open-in-the-red/57636"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Head South Again On Tuesday",
-      "description": "The South Korea stock market has alternated between positive and negative finishes through the last five trading days since the end of the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,130-point plateau although it's likely to hand back those gains on Tuesday.",
-      "date": "2026-12-14T22:03:15.843395+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-head-south-again-on-tuesday/57635"
     }
   ]
 }
