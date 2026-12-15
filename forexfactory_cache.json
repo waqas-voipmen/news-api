@@ -628,7 +628,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-9.33B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Flash Manufacturing PMI",
@@ -1620,5 +1621,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-15T21:45:35.810358+00:00"
 }
