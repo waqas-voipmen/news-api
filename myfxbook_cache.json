@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T14:33:04.801591+00:00",
+  "fetched_at": "2026-12-16T14:48:04.160339+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Industrial Production Unexpectedly Edges Slightly Lower In November",
+      "description": "Partly reflecting an extended nosedive by utilities output, the Federal Reserve released a report on Wednesday unexpectedly showing a modest decrease in U.S. industrial production in the month of November. The Fed said industrial production edged down by 0.1 percent in November after falling by 0.4 percent in October. Economists had expected industrial production to inch up by 0.1 percent.",
+      "date": "2026-12-16T13:41:04.154127+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-industrial-production-unexpectedly-edges-slightly-lower-in-november/57745"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-tumble-on-weak-global-cues/57722"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Tumbles On Rate-hike Bets",
-      "description": "Gold prices tumbled on Wednesday amid worries about elevated inflation and a higher-for-longer interest rate regime.",
-      "date": "2026-12-16T09:03:03.863566+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-tumbles-on-rate-hike-bets/57721"
     }
   ]
 }

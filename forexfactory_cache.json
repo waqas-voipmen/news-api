@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T14:33:11.971919+00:00",
+  "fetched_at": "2026-12-16T14:48:10.910465+00:00",
   "periods": {
     "week": [
       {
@@ -1098,7 +1098,7 @@
         "country": "AUD",
         "date": "2026-12-16T19:30:00-05:00",
         "impact": "High",
-        "forecast": "23.0K",
+        "forecast": "21.5K",
         "previous": "-43.5K",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1134,7 +1134,7 @@
         "country": "EUR",
         "date": "2026-12-17T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "90.7",
+        "forecast": "90.9",
         "previous": "90.6",
         "source": "ForexFactory",
         "type": "calendar",
@@ -1663,6 +1663,5 @@
         "actual": ""
       }
     ]
-  },
-  "actuals_at": "2026-12-16T14:45:13.745108+00:00"
+  }
 }
