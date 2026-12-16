@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-16T01:03:04.404983+00:00",
+  "fetched_at": "2026-12-16T01:18:04.268862+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Sharply Lower",
+      "description": "Australian shares are trading sharply lower on Wednesday, extending the losses in the previous three sessions, with the benchmark S&P/ASX 200 falling well below the 8,750 level, following the broadly negative cues from Wall Street overnight, with weakness across most sectors led by mining and financial stocks.",
+      "date": "2026-12-16T00:12:04.265148+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-sharply-lower/57700"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Continued Consolidation Predicted For China Stock Market",
+      "description": "The China stock market has alternated between positive and negative finishes through the last six trading days since the end of the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just below the 3,630-point plateau and it's tipped to open in the red again on Wednesday.",
+      "date": "2026-12-16T00:02:04.265549+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/continued-consolidation-predicted-for-china-stock-market/57699"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-data-on-tap-for-wednesday/57688"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "European Stocks Fall To Multi-Week Lows Ahead Of Central Bank Decisions",
-      "description": "European equities declined Tuesday as investors awaited monetary policy announcements from the ECB, Bank of England, and Bank of Japan. Weak regional economic data and AI trade uncertainty pressured markets across the continent.",
-      "date": "2026-12-15T17:30:06.441651+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-stocks-fall-to-multi-week-lows-ahead-of-central-bank-decisions/57686"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Market Ends Lower On Weak Data, Growth Worries",
-      "description": "After moving along the flat line till around mid-morning on Tuesday, Switzerland's equity benchmark SMI kept edging lower and eventually ended the day's session on a weak note as investors remained reluctant to pick up stocks amid concerns about growth and prospects of more interest rate hikes from central banks.\n\nData showing an an increase in producer and import prices weighed as well.",
-      "date": "2026-12-15T16:43:05.756244+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-market-ends-lower-on-weak-data-growth-worries/57685"
     }
   ]
 }
