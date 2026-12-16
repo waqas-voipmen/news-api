@@ -798,7 +798,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "48.7",
+        "actual_src": "forexfactory"
       },
       {
         "title": "French Flash Services PMI",
@@ -810,7 +811,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "45.9",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Flash Manufacturing PMI",
@@ -1646,5 +1648,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T08:15:46.482213+00:00"
 }
