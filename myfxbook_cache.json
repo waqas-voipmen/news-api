@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T09:18:07.441751+00:00",
+  "fetched_at": "2026-12-16T09:33:05.028514+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Shares Inch Lower Ahead Of ECB, BoE Meetings",
+      "description": "European stocks traded lower on Wednesday as investors looked ahead to the European Central Bank (ECB) and Bank of England (BoE) monetary policy announcements on Thursday.",
+      "date": "2026-12-16T08:22:05.023768+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-inch-lower-ahead-of-ecb-boe-meetings/57717"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indonesia-shares-may-extend-losing-streak/57702"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Soft Start Likely For Hong Kong Shares",
-      "description": "The Hong Kong stock market headed south again on Tuesday, one day after ending the three-day slide in which it had slumped more than 320 points of 1.5 percent. The Hang Seng Index now sits just above the 22,125-point plateau and it's got another weak lead for Wednesday's trade.",
-      "date": "2026-12-16T00:17:04.444086+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/soft-start-likely-for-hong-kong-shares/57701"
     }
   ]
 }
