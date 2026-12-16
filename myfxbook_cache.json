@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T10:03:05.466044+00:00",
+  "fetched_at": "2026-12-16T10:18:03.867635+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Tumbles On Rate-hike Bets",
+      "description": "Gold prices tumbled on Wednesday amid worries about elevated inflation and a higher-for-longer interest rate regime.",
+      "date": "2026-12-16T09:03:03.863566+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-tumbles-on-rate-hike-bets/57721"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/lower-open-expected-for-thai-stock-market/57704"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Sharply Lower",
-      "description": "The Japanese stock market is trading sharply lower on Wednesday, extending the losses in the previous session, following the broadly negative cues from Wall Street overnight. The Nikkei 225 is falling below the 57,150 level, with weakness in automakers, exporters and financial stocks.",
-      "date": "2026-12-16T00:39:04.070837+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-sharply-lower/57703"
     }
   ]
 }
