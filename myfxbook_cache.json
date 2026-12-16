@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T05:33:04.267714+00:00",
+  "fetched_at": "2026-12-16T05:48:04.223829+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Shares Set To Follow Wall Street Lower",
+      "description": "European stocks may drift lower at open on Wednesday after major U.S. averages ended deep in the red overnight amid worries about AI profits, elevated inflation and a higher-for-longer interest rate regime.",
+      "date": "2026-12-16T04:39:04.219914+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-set-to-follow-wall-street-lower/57709"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-open-in-the-red-on-wednesday/57697"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan November Trade Shortfall Y1,216.6 Billion",
-      "description": "Japan posted a seasonally adjusted merchandise trade deficit of a,216.6 billion yen in November, the Ministry of Finance said on Wednesday.",
-      "date": "2026-12-15T23:15:04.334196+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-november-trade-shortfall-y12166-billion/57696"
     }
   ]
 }
