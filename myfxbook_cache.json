@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-16T12:03:04.150417+00:00",
+  "fetched_at": "2026-12-16T12:18:04.296952+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Rupee Rises Against U.S. Dollar",
+      "description": "The Indian rupee strengthened against the U.S. dollar in the Asian session on Wednesday, after India's private sector expanded at the fastest pace in seven months in December on strong output and new orders.",
+      "date": "2026-12-16T11:10:04.291067+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-rupee-rises-against-us-dollar/57727"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
+      "description": "The FTSE 100 fell 81.50 points or 0.77% to 15,523.36 at noon Wednesday, weighed by declines in banking and hospitality stocks amid cautious market sentiment before the Bank of England's interest rate announcement.",
+      "date": "2026-12-16T11:10:04.292412+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-retreats-077-on-rate-hike-caution-sector-weakness/57726"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-set-to-follow-wall-street-lower/57709"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Retreat As Banks And IT Stocks Drag",
-      "description": "Indian shares fell notably on Wednesday, mirroring weak cues from global markets amid concerns over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
-      "date": "2026-12-16T03:36:04.406677+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-retreat-as-banks-and-it-stocks-drag/57708"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Extends Early Losses In Mid-market",
-      "description": "The Australian stock market is extending its early losses in mid-market moves on Wednesday, adding to the losses in the previous three sessions, with the benchmark S&P/ASX 200 falling well below the 8,700 level, following the broadly negative cues from Wall Street overnight, with weakness across most sectors led by mining and financial stocks.",
-      "date": "2026-12-16T02:10:04.136326+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-extends-early-losses-in-mid-market/57707"
     }
   ]
 }
