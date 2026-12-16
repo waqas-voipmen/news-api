@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-16T02:03:04.196533+00:00",
+  "fetched_at": "2026-12-16T03:33:04.141601+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Extends Early Losses In Mid-market",
+      "description": "The Australian stock market is extending its early losses in mid-market moves on Wednesday, adding to the losses in the previous three sessions, with the benchmark S&P/ASX 200 falling well below the 8,700 level, following the broadly negative cues from Wall Street overnight, with weakness across most sectors led by mining and financial stocks.",
+      "date": "2026-12-16T02:10:04.136326+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-extends-early-losses-in-mid-market/57707"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Markets A Sea Of Red",
+      "description": "Asian stock markets are a sea of red on Wednesday, following broader sell-off on Wall Street overnight, as concerns about global inflation and the outlook for interest rates continued to weigh on market sentiment after release of stronger-than-expected US producer inflation data. The prospect of higher borrowing costs continued to dampen investor sentiment in the AI sector.",
+      "date": "2026-12-16T01:43:04.137655+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-a-sea-of-red/57706"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Set To Follow Global Peers Lower",
+      "description": "Indian shares look set to open lower on Wednesday, tracking weak cues from global markets as investors fret over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
+      "date": "2026-12-16T01:36:04.137997+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-set-to-follow-global-peers-lower/57705"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Expected For Thai Stock Market",
+      "description": "The Thai stock market turned lower again on Tuesday, one day after ending the two-day slide in which it had dropped more than 30 points or 2 percent. The Stock Exchange of Thailand now sits just above the 1,440-point plateau and it may sin its wheels again on Wednesday.",
+      "date": "2026-12-16T01:02:04.138279+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-expected-for-thai-stock-market/57704"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -108,54 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/new-zealand-has-sa-nz45-billion-current-account-shortfall/57695"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Singapore Stock Market May Extend Tuesday's Losses",
-      "description": "The Singapore stock market has alternated between positive ad negative finishes through the last four trading days since the end of the four-day slide in which it had retreated more than 100 points or 2.1 percent. The Straits Times Index now sits just beneath the 4,760-point plateau and it's expected to open under water again on Wednesday.",
-      "date": "2026-12-15T23:02:04.334704+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-tuesdays-losses/57694"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Core Machinery Orders Rise 0.5% In October",
-      "description": "The value of core machinery orders in Japan was up a seasonally adjusted 0.5 percent on month in October, the Cabinet Office said on Wednesday - coming in at 1,071.7 billion yen.",
-      "date": "2026-12-15T23:02:04.335032+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-core-machinery-orders-rise-05-in-october/57693"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australia Manufacturing PMI Tumbles To 45.7 - S&P Global",
-      "description": "The manufacturing sector in Australia continued to contract in December, and at a faster pace, the latest survey from S&P Global revealed on Wednesday with a manufacturing PMI score of 45.7.",
-      "date": "2026-12-15T22:45:03.795957+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australia-manufacturing-pmi-tumbles-to-457---sp-global/57692"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Losing Streak May Continue For Malaysia Stock Market",
-      "description": "The Malaysia stock market has moved lower in 11 straight sessions, falling more than 95 points or 5.8 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,525-point plateau and it may take further damage again on Wednesday.",
-      "date": "2026-12-15T22:32:04.445785+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-malaysia-stock-market/57691"
     }
   ]
 }
