@@ -927,7 +927,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-20.6B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Core Retail Sales m/m",
@@ -1655,5 +1656,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T10:01:00.105831+00:00"
 }
