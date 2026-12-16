@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-16T16:03:23.643258+00:00",
+  "fetched_at": "2026-12-16T16:33:18.287946+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Stocks Mixed As Weak Economic Data Offsets AI Rally",
+      "description": "U.S. equity markets delivered mixed performance Wednesday amid conflicting signals from AI stocks and economic weakness. The Dow retreated 0.06% to 47,678.05, while the S&P 500 advanced 0.22% to 6,908.35 and the Nasdaq climbed 0.21% to 23,155.34. Retail sales stalled and industrial production fell unexpectedly, while homebuilder sentiment slumped to near 15-year lows.",
+      "date": "2026-12-16T15:24:18.280224+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-stocks-mixed-as-weak-economic-data-offsets-ai-rally/57749"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Homebuilder Confidence Unexpectedly Dips To Nearly 15-Year Low In December",
+      "description": "Homebuilder confidence has dipped to a nearly 15-year low in the month of December, according to a report released by the National Association of Home Builders on Wednesday.",
+      "date": "2026-12-16T15:07:18.281669+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-homebuilder-confidence-unexpectedly-dips-to-nearly-15-year-low-in-december/57748"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-retreats-077-on-rate-hike-caution-sector-weakness/57726"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-      "description": "The CAC 40 fell to a one-month low, declining 0.91% Wednesday, weighed down by flash data showing France's private sector contracted sharply in December and anticipated ECB rate action.",
-      "date": "2026-12-16T10:41:04.195991+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ecb-rate-hike-expectations-weak-pmi-data-pressure-french-stocks/57725"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-      "description": "The DAX benchmark index fell to 24,955.54 points, down 0.83%, as concerns over artificial intelligence trade and anticipated European Central Bank interest rate increases pressured German equities. Manufacturing contracted and services growth slowed.",
-      "date": "2026-12-16T10:23:04.197286+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-stocks-hit-3-week-low-on-rate-hike-fears/57724"
     }
   ]
 }
