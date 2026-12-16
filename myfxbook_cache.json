@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T18:03:36.900572+00:00",
+  "fetched_at": "2026-12-16T18:18:05.123109+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Major European Markets Close At Multi-week Lows As Weak Data, Rate Concerns Hurt Stocks",
+      "description": "European stocks ended notably lower on Wednesday, extending recent losses, as rising worries about more interest rate hikes by several central banks and weak regional economic data from the region rendered the mood bearish.",
+      "date": "2026-12-16T17:14:05.117103+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks/57752"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/eurozone-private-sector-growth-softens/57728"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Rupee Rises Against U.S. Dollar",
-      "description": "The Indian rupee strengthened against the U.S. dollar in the Asian session on Wednesday, after India's private sector expanded at the fastest pace in seven months in December on strong output and new orders.",
-      "date": "2026-12-16T11:10:04.291067+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-rupee-rises-against-us-dollar/57727"
     }
   ]
 }
