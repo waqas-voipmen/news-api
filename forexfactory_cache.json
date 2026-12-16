@@ -720,7 +720,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CPI y/y",
@@ -1640,5 +1641,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T04:30:29.358948+00:00"
 }
