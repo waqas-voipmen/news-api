@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T04:33:04.381283+00:00",
+  "fetched_at": "2026-12-16T04:48:04.410862+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Retreat As Banks And IT Stocks Drag",
+      "description": "Indian shares fell notably on Wednesday, mirroring weak cues from global markets amid concerns over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
+      "date": "2026-12-16T03:36:04.406677+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-retreat-as-banks-and-it-stocks-drag/57708"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-november-trade-shortfall-y12166-billion/57696"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "NZD",
-      "title": "New Zealand Has SA NZ$4.5 Billion Current Account Shortfall",
-      "description": "New Zealand posted a seasonally adjusted current account deficit of NZ$4.5 billion in the third quarter on 2026, Statistics New Zealand said on Wednesday - NZ$278 million wider than in Q2.",
-      "date": "2026-12-15T23:07:04.334482+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-zealand-has-sa-nz45-billion-current-account-shortfall/57695"
     }
   ]
 }
