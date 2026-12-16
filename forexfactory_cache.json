@@ -876,7 +876,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "51.5",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Flash Services PMI",
@@ -888,7 +889,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "50.5",
+        "actual_src": "forexfactory"
       },
       {
         "title": "HPI y/y",
@@ -900,7 +902,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "1.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Italian Trade Balance",
@@ -1652,5 +1655,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T09:30:44.740874+00:00"
 }
