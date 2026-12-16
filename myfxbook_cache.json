@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T17:18:10.646968+00:00",
+  "fetched_at": "2026-12-16T17:48:20.486545+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Remains Weak; First Majestic Silver Down Sharply",
+      "description": "After opening on a weak note, the Canadian market continued to languish in negative territory on Wednesday. Worries about global economic growth amid rising possibility of more monetary tightening by several central banks, and continued uncertainty about sustainability of AI trade appeard to be forcing investors into a defensive mood.",
+      "date": "2026-12-16T16:26:20.480844+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-remains-weak-first-majestic-silver-down-sharply/57751"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-rupee-rises-against-us-dollar/57727"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
-      "description": "The FTSE 100 fell 81.50 points or 0.77% to 15,523.36 at noon Wednesday, weighed by declines in banking and hospitality stocks amid cautious market sentiment before the Bank of England's interest rate announcement.",
-      "date": "2026-12-16T11:10:04.292412+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-retreats-077-on-rate-hike-caution-sector-weakness/57726"
     }
   ]
 }
