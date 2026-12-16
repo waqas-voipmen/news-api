@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T00:03:09.627650+00:00",
+  "fetched_at": "2026-12-16T00:18:09.928963+00:00",
   "periods": {
     "week": [
       {
@@ -668,7 +668,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.1%",
+        "actual_src": "myfxbook"
       },
       {
         "title": "Core Machinery Orders m/m",
