@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-16T00:03:03.799535+00:00",
+  "fetched_at": "2026-12-16T00:33:04.337805+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan November Trade Shortfall Y1,216.6 Billion",
+      "description": "Japan posted a seasonally adjusted merchandise trade deficit of a,216.6 billion yen in November, the Ministry of Finance said on Wednesday.",
+      "date": "2026-12-15T23:15:04.334196+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-november-trade-shortfall-y12166-billion/57696"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "NZD",
+      "title": "New Zealand Has SA NZ$4.5 Billion Current Account Shortfall",
+      "description": "New Zealand posted a seasonally adjusted current account deficit of NZ$4.5 billion in the third quarter on 2026, Statistics New Zealand said on Wednesday - NZ$278 million wider than in Q2.",
+      "date": "2026-12-15T23:07:04.334482+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/new-zealand-has-sa-nz45-billion-current-account-shortfall/57695"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Extend Tuesday's Losses",
+      "description": "The Singapore stock market has alternated between positive ad negative finishes through the last four trading days since the end of the four-day slide in which it had retreated more than 100 points or 2.1 percent. The Straits Times Index now sits just beneath the 4,760-point plateau and it's expected to open under water again on Wednesday.",
+      "date": "2026-12-15T23:02:04.334704+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-tuesdays-losses/57694"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Core Machinery Orders Rise 0.5% In October",
+      "description": "The value of core machinery orders in Japan was up a seasonally adjusted 0.5 percent on month in October, the Cabinet Office said on Wednesday - coming in at 1,071.7 billion yen.",
+      "date": "2026-12-15T23:02:04.335032+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-core-machinery-orders-rise-05-in-october/57693"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -108,54 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/new-york-manufacturing-index-indicates-solid-growth-in-december/57683"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Producer Prices Edge Down 0.1% In November Amid Sharply Lower Energy Prices",
-      "description": "Producer prices in the U.S. saw a modest decrease in the month of November, according to a report released by the Labor Department on Tuesday. The Labor Department said its producer price index for final demand edged down by 0.1 percent in November following a downwardly revised 0.1 percent uptick in October. Economists had expected producer prices to dip by 0.2 percent.",
-      "date": "2026-12-15T14:07:06.312051+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-producer-prices-edge-down-01-in-november-amid-sharply-lower-energy-prices/57682"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "New York Manufacturing Index Jumps More Than Expected In December",
-      "description": "The Federal Reserve Bank of New York released a report on Tuesday showing regional manufacturing activity grew at a solid pace in the month of December.",
-      "date": "2026-12-15T12:42:32.663937+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-york-manufacturing-index-jumps-more-than-expected-in-december/57681"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Producer Prices Edge Slightly Lower In November",
-      "description": "Producer prices in the U.S. saw a modest decrease in the month of November, according to a report released by the Labor Department on Tuesday.",
-      "date": "2026-12-15T12:39:32.666225+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-producer-prices-edge-slightly-lower-in-november/57680"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Bay Street Likely To Open With Positive Bia",
-      "description": "The Canadian market may open higher on Tuesday, with materials stocks gaining some ground, tracking firm precious metals prices. AI-related concerns and tariff worries could weigh on sentiment and limit market's upside.",
-      "date": "2026-12-15T12:29:32.667066+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-likely-to-open-with-positive-bia/57679"
     }
   ]
 }
