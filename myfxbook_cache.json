@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T18:33:04.809852+00:00",
+  "fetched_at": "2026-12-16T18:48:04.401561+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Weak Again After Cautious Session Amid Rate Concerns",
+      "description": "The Switzerland market ended on a weak note on Wednesday, in line with most of the markets across Europe, as investors stayed cautious due to mounting concerns about growth amid possible rate hike moves by central banks, including the ECB and Bank of England.",
+      "date": "2026-12-16T17:36:04.397255+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-weak-again-after-cautious-session-amid-rate-concerns/57753"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/euro-falls-against-majors/57729"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Eurozone Private Sector Growth Softens",
-      "description": "The euro area private sector growth softened at the end of the year as the expansion in Germany moderated while the downturn in France deepened amid political uncertainty, flash purchasing managers' survey results from S&P Global showed Wednesday. The flash composite output index dropped unexpectedly to a six-month low of 51.3 in December from 51.9 in the prior month.",
-      "date": "2026-12-16T11:21:04.904339+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/eurozone-private-sector-growth-softens/57728"
     }
   ]
 }
