@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T10:18:03.867635+00:00",
+  "fetched_at": "2026-12-16T10:33:03.900690+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Tumble On Weak Global Cues",
+      "description": "Indian shares fell sharply on Wednesday, mirroring weak cues from global markets amid concerns over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
+      "date": "2026-12-16T09:26:03.897249+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-tumble-on-weak-global-cues/57722"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-set-to-follow-global-peers-lower/57705"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Expected For Thai Stock Market",
-      "description": "The Thai stock market turned lower again on Tuesday, one day after ending the two-day slide in which it had dropped more than 30 points or 2 percent. The Stock Exchange of Thailand now sits just above the 1,440-point plateau and it may sin its wheels again on Wednesday.",
-      "date": "2026-12-16T01:02:04.138279+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-expected-for-thai-stock-market/57704"
     }
   ]
 }
