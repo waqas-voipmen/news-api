@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T01:18:04.268862+00:00",
+  "fetched_at": "2026-12-16T01:33:04.451377+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Soft Start Likely For Hong Kong Shares",
+      "description": "The Hong Kong stock market headed south again on Tuesday, one day after ending the three-day slide in which it had slumped more than 320 points of 1.5 percent. The Hang Seng Index now sits just above the 22,125-point plateau and it's got another weak lead for Wednesday's trade.",
+      "date": "2026-12-16T00:17:04.444086+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/soft-start-likely-for-hong-kong-shares/57701"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/kospi-may-give-up-support-at-5000-points/57689"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Data On Tap For Wednesday",
-      "description": "Japan will see several economic reports on Wednesday, highlighting a modest day for Asia-Pacific economic activity. On tap are October results for core machinery orders and the tertiary industry activity index, November trade data and December PMI figures from S&P Global.",
-      "date": "2026-12-15T21:32:06.442799+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-data-on-tap-for-wednesday/57688"
     }
   ]
 }
