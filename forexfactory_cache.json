@@ -1017,7 +1017,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "52.2",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Flash Services PMI",
@@ -1029,7 +1030,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "51.7",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Business Inventories m/m",
@@ -1661,5 +1663,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T14:45:13.745108+00:00"
 }
