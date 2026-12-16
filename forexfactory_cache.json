@@ -941,7 +941,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Retail Sales m/m",
@@ -953,7 +954,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "SNB Quarterly Bulletin",
@@ -1657,5 +1659,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T13:30:58.454100+00:00"
 }
