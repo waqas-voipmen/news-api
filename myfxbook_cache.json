@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T22:33:05.954828+00:00",
+  "fetched_at": "2026-12-16T22:48:05.338116+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia Unemployment Data Due On Thursday",
+      "description": "Australia will on Thursday release unemployment numbers for November, highlighting a modest day for Asia-Pacific economic activity.",
+      "date": "2026-12-16T21:31:05.332886+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-unemployment-data-due-on-thursday/57755"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-retail-sales-virtually-unchanged-in-november/57733"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Euro Falls After Eurozone Private Sector Growth Softens",
-      "description": "The Euro weakened against other major currencies in the European session on Wednesday, after the euro area private sector growth softened at the end of the year as the expansion in Germany moderated while the downturn in France deepened amid political uncertainty.",
-      "date": "2026-12-16T11:57:04.903940+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/euro-falls-after-eurozone-private-sector-growth-softens/57732"
     }
   ]
 }
