@@ -1043,7 +1043,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "NAHB Housing Market Index",
@@ -1055,7 +1056,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "24",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Crude Oil Inventories",
@@ -1663,5 +1665,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-16T15:00:16.874797+00:00"
 }
