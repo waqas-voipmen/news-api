@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-16T00:33:04.337805+00:00",
+  "fetched_at": "2026-12-16T00:48:03.918279+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Manufacturing Sector Accelerates In December - S&P Global",
+      "description": "The manufacturing sector in Japan continued to expand in December, and at a faster pace, the latest survey from S&P Global revealed on Wednesday with a manufacturing PMI score of 54.8.",
+      "date": "2026-12-15T23:38:03.914658+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-manufacturing-sector-accelerates-in-december---sp-global/57698"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Open In The Red On Wednesday",
+      "description": "The Taiwan stock market has alternated between positive and negative finishes through the last six trading days since the end of the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just above the 36,100-point plateau and it's looking at another soft start on Wednesday.",
+      "date": "2026-12-15T23:32:03.914954+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-open-in-the-red-on-wednesday/57697"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/swiss-market-ends-lower-on-weak-data-growth-worries/57685"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Canadian Market Pares Early Gains; Tecsys Soars",
-      "description": "After a flat start and a subsequent modest climb up north, the Canadian market slipped into negative territory Tuesday morning, hurt by losses in energy and consumer discretionary sectors. \n\nTechnology stocks gained notable ground in positive territory, limiting market's downside to some extent.",
-      "date": "2026-12-15T15:22:06.572077+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/canadian-market-pares-early-gains-tecsys-soars/57684"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "New York Manufacturing Index Indicates Solid Growth In December",
-      "description": "The Federal Reserve Bank of New York released a report on Tuesday showing regional manufacturing activity grew at a solid pace in the month of December. The New York Fed said its general business conditions index jumped to 15.9 in December after tumbling to 7.8 in November, with a positive reading indicating growth. Economists had expected the index to rise to 10.0.",
-      "date": "2026-12-15T14:25:06.311136+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/new-york-manufacturing-index-indicates-solid-growth-in-december/57683"
     }
   ]
 }
