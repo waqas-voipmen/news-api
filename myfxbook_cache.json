@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-16T10:33:03.900690+00:00",
+  "fetched_at": "2026-12-16T11:48:04.201782+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
+      "description": "The CAC 40 fell to a one-month low, declining 0.91% Wednesday, weighed down by flash data showing France's private sector contracted sharply in December and anticipated ECB rate action.",
+      "date": "2026-12-16T10:41:04.195991+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ecb-rate-hike-expectations-weak-pmi-data-pressure-french-stocks/57725"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "German Stocks Hit 3-Week Low On Rate Hike Fears",
+      "description": "The DAX benchmark index fell to 24,955.54 points, down 0.83%, as concerns over artificial intelligence trade and anticipated European Central Bank interest rate increases pressured German equities. Manufacturing contracted and services growth slowed.",
+      "date": "2026-12-16T10:23:04.197286+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/german-stocks-hit-3-week-low-on-rate-hike-fears/57724"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-extends-early-losses-in-mid-market/57707"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Markets A Sea Of Red",
-      "description": "Asian stock markets are a sea of red on Wednesday, following broader sell-off on Wall Street overnight, as concerns about global inflation and the outlook for interest rates continued to weigh on market sentiment after release of stronger-than-expected US producer inflation data. The prospect of higher borrowing costs continued to dampen investor sentiment in the AI sector.",
-      "date": "2026-12-16T01:43:04.137655+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-a-sea-of-red/57706"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Set To Follow Global Peers Lower",
-      "description": "Indian shares look set to open lower on Wednesday, tracking weak cues from global markets as investors fret over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
-      "date": "2026-12-16T01:36:04.137997+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-set-to-follow-global-peers-lower/57705"
     }
   ]
 }
