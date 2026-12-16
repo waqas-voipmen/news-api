@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T14:03:04.908502+00:00",
+  "fetched_at": "2026-12-16T14:18:04.583965+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Retail Sales Virtually Unchanged In November, In Line With Estimates",
+      "description": "Retail sales in the U.S. came in unchanged in the month of November, according to a report released by the Commerce Department on Wednesday. The Commerce Department said retail sales were essentially flat in November after rising by an upwardly revised 0.3 percent in October. Economists had expected retail sales to come in unchanged.",
+      "date": "2026-12-16T13:06:04.578955+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-retail-sales-virtually-unchanged-in-november-in-line-with-estimates/57737"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-tumbles-on-rate-hike-bets/57721"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Hovers Near Four-month Low",
-      "description": "Oil prices traded near a four-month low on Wednesday amid expectations of a global supply surplus.",
-      "date": "2026-12-16T08:46:05.461266+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-hovers-near-four-month-low/57720"
     }
   ]
 }
