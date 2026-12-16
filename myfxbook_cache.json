@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T23:48:04.449284+00:00",
+  "fetched_at": "2026-12-16T00:03:03.799535+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australia Manufacturing PMI Tumbles To 45.7 - S&P Global",
+      "description": "The manufacturing sector in Australia continued to contract in December, and at a faster pace, the latest survey from S&P Global revealed on Wednesday with a manufacturing PMI score of 45.7.",
+      "date": "2026-12-15T22:45:03.795957+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australia-manufacturing-pmi-tumbles-to-457---sp-global/57692"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/bay-street-likely-to-open-with-positive-bia/57679"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides On Weak U.K. Labour Data",
-      "description": "The British pound weakened against other major currencies in the European session on Tuesday, after the U.K. unemployment rate edged up in the three months to October as firms were reluctant to hire people amid rising employment costs. Further, the slowdown in wage growth eased concerns about inflationary pressures emerging from the labour market.",
-      "date": "2026-12-15T12:26:32.668332+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-on-weak-uk-labour-data/57678"
     }
   ]
 }
