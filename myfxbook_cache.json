@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T22:03:04.487479+00:00",
+  "fetched_at": "2026-12-16T22:18:04.484576+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Advances After Crude Oil Rises As Trump Warns Iran",
+      "description": "The U.S. Dollar value moved higher on Wednesday as the exchange of strong verbal rhetoric between the U.S. and Iranian leaders dimmed the hopes of Strait of Hormuz reopening. Due to the resultant jump in crude oil prices, the U.S. dollar value moved higher with support from hawkish comments by U.S. central bank officials.",
+      "date": "2026-12-16T21:01:04.481048+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-advances-after-crude-oil-rises-as-trump-warns-iran/57754"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/euro-falls-after-eurozone-private-sector-growth-softens/57732"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Euro Falls Against Majors",
-      "description": "The Euro weakened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-16T11:31:04.904139+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/euro-falls-against-majors/57729"
     }
   ]
 }
