@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T06:33:12.125018+00:00",
+  "fetched_at": "2026-12-16T07:41:56.199720+00:00",
   "periods": {
     "week": [
       {
@@ -733,7 +733,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Core CPI y/y",
@@ -745,7 +746,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.8%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "PPI Input m/m",
@@ -757,7 +759,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "PPI Output m/m",
@@ -769,7 +772,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "RPI y/y",
@@ -781,7 +785,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "French Flash Manufacturing PMI",
