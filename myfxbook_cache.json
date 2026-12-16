@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T07:41:47.292145+00:00",
+  "fetched_at": "2026-12-16T07:48:04.372255+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "Pound Slides Against Majors",
+      "description": "The British pound weakened against other major currencies in the pre-European session on Wednesday.",
+      "date": "2026-12-16T06:41:04.365665+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57711"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-manufacturing-sector-accelerates-in-december---sp-global/57698"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Taiwan Stock Market May Open In The Red On Wednesday",
-      "description": "The Taiwan stock market has alternated between positive and negative finishes through the last six trading days since the end of the two-day losing streak in which it had plummeted more than 3,150 points or 8.5 percent. The Taiwan Stock Exchange now sits just above the 36,100-point plateau and it's looking at another soft start on Wednesday.",
-      "date": "2026-12-15T23:32:03.914954+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-open-in-the-red-on-wednesday/57697"
     }
   ]
 }
