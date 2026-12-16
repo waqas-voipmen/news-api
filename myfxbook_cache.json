@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T08:48:05.267379+00:00",
+  "fetched_at": "2026-12-16T09:03:04.922672+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Shares Mostly Lower As AI Worries Persist",
+      "description": "Asian stocks recovered from an early slide on Wednesday but still ended the day mostly lower amid Fed rate hike expectations and concerns over the cost of data-enter buildout.",
+      "date": "2026-12-16T07:46:04.916839+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-mostly-lower-as-ai-worries-persist/57715"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/soft-start-likely-for-hong-kong-shares/57701"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Sharply Lower",
-      "description": "Australian shares are trading sharply lower on Wednesday, extending the losses in the previous three sessions, with the benchmark S&P/ASX 200 falling well below the 8,750 level, following the broadly negative cues from Wall Street overnight, with weakness across most sectors led by mining and financial stocks.",
-      "date": "2026-12-16T00:12:04.265148+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-sharply-lower/57700"
     }
   ]
 }
