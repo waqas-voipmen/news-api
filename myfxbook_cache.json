@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T08:03:03.968040+00:00",
+  "fetched_at": "2026-12-16T08:33:04.078568+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "Pound Slides After U.K. Inflation Data",
+      "description": "The British pound weakened against other major currencies in the pre-European session on Wednesday, after the U.K. consumer price inflation remained stable in November and factory gate inflation slowed marginally.",
+      "date": "2026-12-16T07:23:04.073778+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/pound-slides-after-uk-inflation-data/57714"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-market-sharply-lower/57700"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Continued Consolidation Predicted For China Stock Market",
-      "description": "The China stock market has alternated between positive and negative finishes through the last six trading days since the end of the three-day losing streak in which it had slumped almost 70 points or 1.8 percent. The Shanghai Composite Index now sits just below the 3,630-point plateau and it's tipped to open in the red again on Wednesday.",
-      "date": "2026-12-16T00:02:04.265549+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/continued-consolidation-predicted-for-china-stock-market/57699"
     }
   ]
 }
