@@ -1,6 +1,78 @@
 {
-  "fetched_at": "2026-12-16T12:18:04.296952+00:00",
+  "fetched_at": "2026-12-16T14:03:04.908502+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "UK Inflation Remains Stable Ahead Of BoE Decision",
+      "description": "UK consumer price inflation unexpectedly remained unchanged in November largely due to the fall in petrol prices, official data showed, a day before the Bank of England's monetary policy announcement. \nConsumer prices climbed 3.6 percent on a yearly basis in November, the same rate of growth as seen in October, the Office for National Statistics revealed Wednesday. Prices were forecast to rise 3",
+      "date": "2026-12-16T12:53:04.902633+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/uk-inflation-remains-stable-ahead-of-boe-decision/57735"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Weak Precious Metals Prices Likely To Weigh On Canadian Stocks",
+      "description": "The Canadian market may open with a negative bias on Wednesday with materials stocks tracking weak precious metals prices. Concerns about global economic growth amid prospects of monetary tightening by several central banks could weigh as well.",
+      "date": "2026-12-16T12:43:04.903518+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/weak-precious-metals-prices-likely-to-weigh-on-canadian-stocks/57734"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Retail Sales Virtually Unchanged In November",
+      "description": "Retail sales in the U.S. came in unchanged in the month of November, according to a report released by the Commerce Department on Wednesday.",
+      "date": "2026-12-16T12:34:04.903732+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-retail-sales-virtually-unchanged-in-november/57733"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Euro Falls After Eurozone Private Sector Growth Softens",
+      "description": "The Euro weakened against other major currencies in the European session on Wednesday, after the euro area private sector growth softened at the end of the year as the expansion in Germany moderated while the downturn in France deepened amid political uncertainty.",
+      "date": "2026-12-16T11:57:04.903940+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/euro-falls-after-eurozone-private-sector-growth-softens/57732"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Euro Falls Against Majors",
+      "description": "The Euro weakened against other major currencies in the European session on Wednesday.",
+      "date": "2026-12-16T11:31:04.904139+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/euro-falls-against-majors/57729"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "Eurozone Private Sector Growth Softens",
+      "description": "The euro area private sector growth softened at the end of the year as the expansion in Germany moderated while the downturn in France deepened amid political uncertainty, flash purchasing managers' survey results from S&P Global showed Wednesday. The flash composite output index dropped unexpectedly to a six-month low of 51.3 in December from 51.9 in the prior month.",
+      "date": "2026-12-16T11:21:04.904339+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/eurozone-private-sector-growth-softens/57728"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -84,78 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-hovers-near-four-month-low/57720"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "European Shares Inch Lower Ahead Of ECB, BoE Meetings",
-      "description": "European stocks traded lower on Wednesday as investors looked ahead to the European Central Bank (ECB) and Bank of England (BoE) monetary policy announcements on Thursday.",
-      "date": "2026-12-16T08:22:05.023768+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-inch-lower-ahead-of-ecb-boe-meetings/57717"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Mostly Lower As AI Worries Persist",
-      "description": "Asian stocks recovered from an early slide on Wednesday but still ended the day mostly lower amid Fed rate hike expectations and concerns over the cost of data-enter buildout.",
-      "date": "2026-12-16T07:46:04.916839+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mostly-lower-as-ai-worries-persist/57715"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides After U.K. Inflation Data",
-      "description": "The British pound weakened against other major currencies in the pre-European session on Wednesday, after the U.K. consumer price inflation remained stable in November and factory gate inflation slowed marginally.",
-      "date": "2026-12-16T07:23:04.073778+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-after-uk-inflation-data/57714"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Franc Falls Against Majors",
-      "description": "The Swiss franc weakened against other major currencies in the late Asian session on Wednesday.",
-      "date": "2026-12-16T06:51:03.961966+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-franc-falls-against-majors/57713"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides Against Majors",
-      "description": "The British pound weakened against other major currencies in the pre-European session on Wednesday.",
-      "date": "2026-12-16T06:41:04.365665+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57711"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Set To Follow Wall Street Lower",
-      "description": "European stocks may drift lower at open on Wednesday after major U.S. averages ended deep in the red overnight amid worries about AI profits, elevated inflation and a higher-for-longer interest rate regime.",
-      "date": "2026-12-16T04:39:04.219914+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-set-to-follow-wall-street-lower/57709"
     }
   ]
 }
