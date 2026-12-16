@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T07:48:04.372255+00:00",
+  "fetched_at": "2026-12-16T08:03:03.968040+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Franc Falls Against Majors",
+      "description": "The Swiss franc weakened against other major currencies in the late Asian session on Wednesday.",
+      "date": "2026-12-16T06:51:03.961966+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-franc-falls-against-majors/57713"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/continued-consolidation-predicted-for-china-stock-market/57699"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Manufacturing Sector Accelerates In December - S&P Global",
-      "description": "The manufacturing sector in Japan continued to expand in December, and at a faster pace, the latest survey from S&P Global revealed on Wednesday with a manufacturing PMI score of 54.8.",
-      "date": "2026-12-15T23:38:03.914658+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-manufacturing-sector-accelerates-in-december---sp-global/57698"
     }
   ]
 }
