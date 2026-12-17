@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-17T16:48:07.107748+00:00",
+  "fetched_at": "2026-12-17T18:11:49.365226+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "European Stocks Rise On Chip Deals, ECB Tightens As BoE Pauses",
+      "description": "European equities surged Thursday as AI partnership news and chip export optimism boosted sentiment. The ECB raised rates 25 basis points while the Bank of England held steady. France's manufacturing confidence improved despite weak production expectations.",
+      "date": "2026-12-17T17:04:49.332366+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-rise-on-chip-deals-ecb-tightens-as-boe-pauses/57817"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Philly Fed Index Unexpectedly Dips In December But Still Indicates Growth",
+      "description": "A report released by the Federal Reserve Bank of Philadelphia on Thursday showed an unexpected decrease by its reading on Philadelphia-area manufacturing activity in the month of December. The Philly Fed said its diffusion index for current general activity fell to 2.3 in December from 6.3 in November.",
+      "date": "2026-12-17T15:59:49.347632+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/philly-fed-index-unexpectedly-dips-in-december-but-still-indicates-growth/57816"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-weekly-jobless-claims-unexpectedly-fall-to-181000/57802"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Wall Street Headed For Positive Open Amid Renewed AI Optimism",
-      "description": "Notably higher futures point to a firm start for stocks on Wall Street Thursday morning. Renewed optimism about Aritificial Intelligence trade is set to trigger some hectic buying in the technology space.",
-      "date": "2026-12-17T12:27:31.574637+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/wall-street-headed-for-positive-open-amid-renewed-ai-optimism/57801"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides As BoE Holds Rate Unexpectedly",
-      "description": "The British pound weakened against other major currencies in the European session on Thursday, after the Bank of England maintained its key interest rate, defying market expectations for a second consecutive rate increase.",
-      "date": "2026-12-17T11:55:31.578419+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-as-boe-holds-rate-unexpectedly/57800"
     }
   ]
 }
