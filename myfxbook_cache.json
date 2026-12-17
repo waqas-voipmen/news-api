@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-17T16:33:09.078099+00:00",
+  "fetched_at": "2026-12-17T16:48:07.107748+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Housing Starts Plunge To Six-Month Low In November",
+      "description": "New residential construction in the U.S. plunged by much more than expected in the month of November, the Commerce Department revealed in a report released on Thursday. The Commerce Department said housing starts tumbled by 7.1 percent to an annual rate of 1.191 million in November after surging by 7.1 percent to a revised rate of 1.282 million in October.",
+      "date": "2026-12-17T15:40:07.098965+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-housing-starts-plunge-to-six-month-low-in-november/57814"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Stocks Rally On Commodity Prices, Tech Sentiment",
+      "description": "The S&P/TSX Composite Index rose 293.45 points to 34,534.55 Thursday, driven by energy and materials sectors. Precious metals and crude oil surged, while tech stocks climbed on AI trade optimism and chip partnership news.",
+      "date": "2026-12-17T15:36:07.099993+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-stocks-rally-on-commodity-prices-tech-sentiment/57813"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-slides-as-boe-holds-rate-unexpectedly/57800"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides Against Majors",
-      "description": "The British pound weakened against other major currencies in the European session on Thursday.",
-      "date": "2026-12-17T11:38:31.581601+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/57799"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Slides As Weak GDP Data Tempers Rate Outlook",
-      "description": "The New Zealand dollar weakened against other major currencies in the European session on Thursday, as the weak GDP data underscores the need for a cautious, data-dependent approach to any further tightening.",
-      "date": "2026-12-17T11:18:31.585001+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-slides-as-weak-gdp-data-tempers-rate-outlook/57798"
     }
   ]
 }
