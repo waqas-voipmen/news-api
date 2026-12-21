@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T23:18:03.679493+00:00",
+  "fetched_at": "2026-12-21T23:33:03.827120+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Win Streak May Continue For Japan Stock Market",
+      "description": "The Japan stock market has finished higher in three straight sessions, advancing almost 3,400 points or 5.6 percent in that span. The Nikkei 225 now sits just beneath the 61,450-point plateau and it may extend its gains on Tuesday.",
+      "date": "2026-12-21T22:19:03.822665+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-japan-stock-market/57927"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-advances-luxury-stocks-among-notable-gainers/57908"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Tech Surge Powers DAX To 0.96% Gain Amid AI Optimism",
-      "description": "Germany's DAX index climbed 243.20 points to 25,722.21 Monday morning, driven by technology gains amid AI enthusiasm. MTU Aero Engines jumped 7.5% after considering an offer for GKN Aerospace owner Melrose. Investors awaited U.S. inflation data for clues on Federal Reserve rate direction.",
-      "date": "2026-12-21T09:42:31.547720+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/tech-surge-powers-dax-to-096-gain-amid-ai-optimism/57906"
     }
   ]
 }
