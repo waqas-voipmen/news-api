@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T21:03:04.054276+00:00",
+  "fetched_at": "2026-12-21T21:18:03.587988+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "South Korea Producer Prices Sink 0.4% In November",
+      "description": "Producer prices in South Korea were down 0.4 percent on month in November, the Bank of Korea said on Tuesday - following the flat reading in October.",
+      "date": "2026-12-21T20:10:03.584474+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/south-korea-producer-prices-sink-04-in-november/57924"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-little-changed-ahead-of-us-inflation-test/57903"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Edges Lower After Last Week's Rally",
-      "description": "Oil prices edged lower on Monday after rising sharply last week amid renewed Iranian attacks on commercial shipping in the Middle East.",
-      "date": "2026-12-21T08:48:31.548454+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-edges-lower-after-last-weeks-rally/57902"
     }
   ]
 }
