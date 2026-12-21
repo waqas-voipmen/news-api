@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T18:48:03.879333+00:00",
+  "fetched_at": "2026-12-21T19:03:05.168538+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Flat After Lackluster Session",
+      "description": "The Switzerland market ended slightly up on Monday despite spending a substantial part of the day's trading in negative territory.",
+      "date": "2026-12-21T17:46:05.164290+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-flat-after-lackluster-session/57921"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/openai-halts-experimental-ai-model-after-agents-begin-pursuing-own-creative-work/57901"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Inch Higher As Investors Await US Inflation Data",
-      "description": "European stocks ticked higher on Monday amid eased AI woes and ahead of key U.S. inflation data due this week, which could offer additional clues on the Fed's rate trajectory.",
-      "date": "2026-12-21T08:19:31.549095+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-inch-higher-as-investors-await-us-inflation-data/57900"
     }
   ]
 }
