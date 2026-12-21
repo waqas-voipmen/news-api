@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T17:33:11.625539+00:00",
+  "fetched_at": "2026-12-21T17:48:03.796010+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Stocks Mixed In Cautious Trade",
+      "description": "The Canadian market's equity benchmark S&P/TSX Composite Index was up marginally a little past noon on Monday with stocks turning in a mixed performance as investors reacted to some corporate news and looked ahead to some crucial economic data later in the week.",
+      "date": "2026-12-21T16:33:03.791012+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-stocks-mixed-in-cautious-trade/57919"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57899"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Asian Shares Edge Higher As AI Woes Ease",
-      "description": "Asian stocks advanced on Monday following strong gains on Wall Street Friday on eased AI woes.",
-      "date": "2026-12-21T07:41:31.549504+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-edge-higher-as-ai-woes-ease/57898"
     }
   ]
 }
