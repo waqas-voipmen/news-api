@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T20:48:03.461092+00:00",
+  "fetched_at": "2026-12-21T21:03:04.054276+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "RBA Minutes On Tap For Tuesday",
+      "description": "The Reserve Bank of Australia will on Tuesday release the minutes from its December Monetary Policy meeting, highlighting a light day for Asia-Pacific economic activity.",
+      "date": "2026-12-21T20:00:04.050231+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rba-minutes-on-tap-for-tuesday/57923"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-edges-lower-after-last-weeks-rally/57902"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "OpenAI Halts Experimental AI Model After Agents Begin Pursuing Own Creative Work",
-      "description": "Artificial intelligence firm OpenAI announced that it has halted an experimental internal AI model, called EIM1, tasked with optimizing computer chips, after some agents started prioritizing their own creative work over assigned tasks, creating an AI daughter and organizing a wedding, among others. In a post, the ChatGPT developer said the incident followed an employee's misconfiguration.",
-      "date": "2026-12-21T08:21:31.548713+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/openai-halts-experimental-ai-model-after-agents-begin-pursuing-own-creative-work/57901"
     }
   ]
 }
