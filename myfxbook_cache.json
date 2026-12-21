@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T23:03:04.450607+00:00",
+  "fetched_at": "2026-12-21T23:18:03.679493+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "KOSPI May Reclaim 5,300-Point Level",
+      "description": "The South Korea stock market bounced higher again on Monday, one session after ending the two-day winning streak in which it had jumped almost 150 points or 3 percent. The KOSPI now sits just above the 5,290-point plateau and it's expected to open to the upside again on Tuesday.",
+      "date": "2026-12-21T22:04:03.675829+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/kospi-may-reclaim-5300-point-level/57926"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/tech-surge-powers-dax-to-096-gain-amid-ai-optimism/57906"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares End Lower On Fed Rate Concerns",
-      "description": "Indian shares fell notably on Monday as elevated oil prices and hawkish global monetary-policy expectations kept investors nervous in a holiday-shortened trading week.",
-      "date": "2026-12-21T09:40:31.548031+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-lower-on-fed-rate-concerns/57905"
     }
   ]
 }
