@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T23:33:03.827120+00:00",
+  "fetched_at": "2026-12-21T23:48:03.860349+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Reverse Monday's Losses",
+      "description": "The Malaysia stock market headed south again on Monday, one session after ending the 13-day losing streak in which it had tumbled more than 105 points or 6.5 percent. The Kuala Lumpur Composite Index now sits just beneath the 1,510-point plateau although it's likely to bounce higher again on Tuesday.",
+      "date": "2026-12-21T22:34:03.856188+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-reverse-mondays-losses/57928"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-modestly-higher-anglo-american-imperial-brands-slide/57910"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "CAC Advances; Luxury Stocks Among Notable Gainers",
-      "description": "French stocks gained notable ground in positive territory Monday morning amid improved risk appetite thanks to AI-related optimism. Apart from tech stocks, shares from the luxury sector were among the notable gainers.",
-      "date": "2026-12-21T10:04:31.547432+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-advances-luxury-stocks-among-notable-gainers/57908"
     }
   ]
 }
