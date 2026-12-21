@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T18:18:03.739782+00:00",
+  "fetched_at": "2026-12-21T18:33:03.571224+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Stocks Rally For 3rd Session On Easing AI Concerns",
+      "description": "European stocks extended gains to a third consecutive session Monday as risk appetite improved amid easing AI-trade concerns. The pan-European Stoxx 600 rose 0.52%, with energy, mining, industrials and auto sectors leading. Investors awaited US PCE data for Fed rate guidance.",
+      "date": "2026-12-21T17:18:03.567735+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-rally-for-3rd-session-on-easing-ai-concerns/57920"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-inch-higher-as-investors-await-us-inflation-data/57900"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Rises Against Majors",
-      "description": "The Australian dollar strengthened against other major currencies in the European session on Monday.",
-      "date": "2026-12-21T08:18:31.549308+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/57899"
     }
   ]
 }
