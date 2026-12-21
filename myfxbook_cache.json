@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-21T21:48:03.617063+00:00",
+  "fetched_at": "2026-12-21T22:03:03.590874+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Slips As Strength In Equities Reduces Dollar Demand",
+      "description": "The U.S. Dollar value ticked lower on Monday as the U.S. equities traded positively easing the demand for dollar liquidity which overshadowed the supply disruption worries and the related inflation concerns due to intensifying tanker attack incidents in the Strait of Hormuz.",
+      "date": "2026-12-21T21:01:03.586598+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-slips-as-strength-in-equities-reduces-dollar-demand/57925"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-end-lower-on-fed-rate-concerns/57905"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Little Changed Ahead Of US Inflation Test",
-      "description": "Gold prices were little changed on Monday after falling nearly 2 percent last week on hawkish Federal Reserve expectations.",
-      "date": "2026-12-21T09:05:31.548242+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-little-changed-ahead-of-us-inflation-test/57903"
     }
   ]
 }
