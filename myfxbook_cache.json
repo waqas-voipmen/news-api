@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T22:48:06.695235+00:00",
+  "fetched_at": "2026-12-22T23:03:05.747117+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "KOSPI May Extend Tuesday's Losses",
+      "description": "The South Korea stock market has finished lower in two of three trading day since the end of the two-day winning streak in which it had jumped almost 150 points or 3 percent. The KOSPI now sits just above the 5,170-point plateau and it's expected to open to the downside again on Wednesday.",
+      "date": "2026-12-22T21:59:05.742872+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/kospi-may-extend-tuesdays-losses/57973"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-end-off-days-lows/57955"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Dips Below $3600 On Rate-hike Bets",
-      "description": "Gold prices dropped below $3,600 an ounce on Tuesday amid pressure from a stronger dollar and expectations of another Federal Reserve rate hike in January.",
-      "date": "2026-12-22T09:03:33.512245+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-dips-below-3600-on-rate-hike-bets/57951"
     }
   ]
 }
