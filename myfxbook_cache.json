@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T22:18:05.476182+00:00",
+  "fetched_at": "2026-12-22T22:33:04.576381+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Bank Of Japan Minutes On Tap For Wednesday",
+      "description": "The Bank of Japan will on Wednesday release the minutes from its monetary policy meeting on Oct. 29 and 30, highlighting a modest day for Asia-Pacific economic activity.",
+      "date": "2026-12-22T21:32:04.572600+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/bank-of-japan-minutes-on-tap-for-wednesday/57972"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-dips-below-3600-on-rate-hike-bets/57951"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Extends Gains On Supply Worries",
-      "description": "Oil prices continued to climb on Tuesday as escalating attacks on commercial vessels in the Middle East offset a sharp rebound in Saudi oil exports and production.",
-      "date": "2026-12-22T08:49:33.512919+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-extends-gains-on-supply-worries/57950"
     }
   ]
 }
