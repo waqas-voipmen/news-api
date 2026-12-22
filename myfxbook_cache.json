@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T21:48:04.069300+00:00",
+  "fetched_at": "2026-12-22T22:03:04.817759+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Ticks Lower Amid Rising Oil Supply Concerns, U.S. Consumer Confidence Decline",
+      "description": "The U.S. Dollar value ended almost flat on Tuesday with upside support from the increasing supply disruption concerns following a surge in crude oil prices and the downside pull due to a decline in U.S. consumer confidence index for December.",
+      "date": "2026-12-22T21:02:04.812373+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-ticks-lower-amid-rising-oil-supply-concerns-us-consumer-confidence-decline/57971"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-extends-gains-on-supply-worries/57950"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Extend Gains As Automakers Surge",
-      "description": "European stocks traded higher for a fourth consecutive session on Tuesday despite persistent uncertainty surrounding the artificial intelligence sector and expectations of further Federal Reserve rate hikes.",
-      "date": "2026-12-22T08:31:33.513483+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-extend-gains-as-automakers-surge/57949"
     }
   ]
 }
