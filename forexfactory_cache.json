@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T01:03:09.897925+00:00",
+  "fetched_at": "2026-12-22T19:06:47.524769+00:00",
   "periods": {
     "week": [
       {
@@ -114,7 +114,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Current Account",
@@ -122,11 +123,12 @@
         "date": "2026-12-22T02:00:00-05:00",
         "impact": "Low",
         "forecast": "-20.1B",
-        "previous": "-19.9B",
+        "previous": "-14.0B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-14.0B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Final GDP q/q",
@@ -138,7 +140,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "0.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Public Sector Net Borrowing",
@@ -146,11 +149,12 @@
         "date": "2026-12-22T02:00:00-05:00",
         "impact": "Low",
         "forecast": "10.9B",
-        "previous": "17.0B",
+        "previous": "16.4B",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "8.7B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Revised Business Investment q/q",
@@ -162,20 +166,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
-      },
-      {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-22T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
-        "actual": ""
+        "actual": "2.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "ADP Weekly Employment Change",
@@ -183,11 +175,12 @@
         "date": "2026-12-22T08:15:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "1.3K",
+        "previous": "2.8K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.8K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "NHPI m/m",
@@ -199,7 +192,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.2%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CB Leading Index m/m",
@@ -211,7 +205,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "CB Consumer Confidence",
@@ -219,11 +214,12 @@
         "date": "2026-12-22T10:00:00-05:00",
         "impact": "Medium",
         "forecast": "101.6",
-        "previous": "103.3",
+        "previous": "102.4",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "92.2",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Richmond Manufacturing Index",
@@ -235,7 +231,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4",
+        "actual_src": "forexfactory"
       },
       {
         "title": "API Weekly Statistical Bulletin",
@@ -259,6 +256,31 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
+        "actual": ""
+      },
+      {
+        "title": "German Import Prices m/m",
+        "country": "EUR",
+        "date": "2026-12-23T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.4%",
+        "previous": "1.8%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": ""
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-23T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -338,7 +360,7 @@
         "country": "USD",
         "date": "2026-12-23T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-0.5%",
+        "forecast": "-0.7%",
         "previous": "0.2%",
         "source": "ForexFactory",
         "type": "calendar",
@@ -386,7 +408,7 @@
         "country": "USD",
         "date": "2026-12-23T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.9M",
         "previous": "-2.1M",
         "source": "ForexFactory",
         "type": "calendar",
@@ -398,7 +420,7 @@
         "country": "USD",
         "date": "2026-12-23T12:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-100B",
         "previous": "-55B",
         "source": "ForexFactory",
         "type": "calendar",
