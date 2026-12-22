@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T19:18:12.813716+00:00",
+  "fetched_at": "2026-12-22T19:33:13.706651+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends On Firm Note",
+      "description": "Swiss equities closed higher Tuesday with the SMI benchmark gaining 116.05 points to 14,931.54. European markets rallied despite renewed AI trade concerns following U.S. legislation restricting China's access to advanced chips. Switzerland's third-quarter current account surplus expanded to CHF 20.3 billion.",
+      "date": "2026-12-22T18:21:13.655084+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-on-firm-note/57970"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-extend-gains-as-automakers-surge/57949"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Mixed Amid AI Doubts, Inflation Concerns",
-      "description": "Asian stocks turned in a mixed performance on Tuesday, with tech shares falling after the U.S. House of Representatives unanimously approved legislation imposing strict export controls on the most powerful AI chips to China and other countries the U.S. considers adversaries.",
-      "date": "2026-12-22T07:46:33.514073+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mixed-amid-ai-doubts-inflation-concerns/57948"
     }
   ]
 }
