@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T00:03:03.628510+00:00",
+  "fetched_at": "2026-12-22T00:18:03.968200+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Add To Its Winnings",
+      "description": "The Singapore stock market has moved higher in back-to-back sessions, collecting more than 85 points or 1.8 percent along the way. The Straits Times Index now sits just above the 4,770-point plateau and it may see additional support on Tuesday.",
+      "date": "2026-12-21T23:04:03.963784+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-add-to-its-winnings/57929"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-rises-amid-speculations-on-rba-rate-cut-pause/57911"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "FTSE 100 Modestly Higher; Anglo American, Imperial Brands Slide",
-      "description": "The FTSE 100 gained 0.23% to 10,709.85 Monday morning, underperforming other major European markets. Anglo American fell 2.7% after suspending Los Bronces copper mine operations for 10 days effective December 19 due to environmental concerns. Imperial Brands shed 2.65% following Altria Group and Japan Tobacco's improved \u00a338.50 per-share bid.",
-      "date": "2026-12-21T10:52:31.547218+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-modestly-higher-anglo-american-imperial-brands-slide/57910"
     }
   ]
 }
