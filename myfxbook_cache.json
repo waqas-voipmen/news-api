@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-22T23:18:04.299970+00:00",
+  "fetched_at": "2026-12-22T23:33:04.703491+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Hand Back Tuesday's Gains",
+      "description": "The Malaysia stock market has finished higher in two of three trading days since the end of the 13-day losing streak in which it had tumbled more than 105 points or 6.5 percent. The Kuala Lumpur Composite Index now sits just above the 1,525-point plateau although it's likely to head south again on Wednesday.",
+      "date": "2026-12-22T22:32:04.698616+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-hand-back-tuesdays-gains/57975"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May See Continued Consolidation",
+      "description": "The Japan stock market on Tuesday ended the three-day winning streak in which it had jumped almost 3,400 points or 5.6 percent. The Nikkei 225 now sits just above the 61,000-point plateau and it may take further damage on Wednesday.",
+      "date": "2026-12-22T22:17:04.698998+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-continued-consolidation/57974"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/dax-climbs-to-4-week-peak-as-auto-stocks-rally/57959"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK GDP Growth Revised Down To 0.6%",
-      "description": "The UK economy expanded less than initially estimated in the third quarter though growth rebounded from the preceding quarter, driven by increased business investment, revised data from the Office for National Statistics showed Tuesday. Gross domestic product grew 0.6 percent sequentially, which was revised down from 0.7 percent estimated previously.",
-      "date": "2026-12-22T10:19:33.510563+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-gdp-growth-revised-down-to-06/57958"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares End Off Day's Lows",
-      "description": "Indian shares ended notably lower on Tuesday as elevated oil prices and U.S. Treasury yields fueled concerns over inflation and India's import bill.",
-      "date": "2026-12-22T09:33:33.511446+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-off-days-lows/57955"
     }
   ]
 }
