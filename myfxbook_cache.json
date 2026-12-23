@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-22T23:48:04.202506+00:00",
+  "fetched_at": "2026-12-23T00:03:04.642292+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Rally May Stall For Singapore Stock Market",
+      "description": "The Singapore stock market has moved higher in three straight sessions, collecting almost 100 points or 2 percent along the way. The Straits Times Index now sits just above the 4,780-point plateau although it may run out of steam on Wednesday.",
+      "date": "2026-12-22T23:02:04.634240+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rally-may-stall-for-singapore-stock-market/57976"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-climbs-to-2-week-high-as-market-rises-for-4th-straight-session/57961"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Climbs To 4-Week Peak As Auto Stocks Rally",
-      "description": "Germany's DAX benchmark climbed 0.83% to 25,998.30 on Tuesday, extending gains to a fourth consecutive session and reaching a more than 4-week high. Automobile stocks led advances following a 10th consecutive month of European car sales growth in November.",
-      "date": "2026-12-22T10:29:33.509201+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-climbs-to-4-week-peak-as-auto-stocks-rally/57959"
     }
   ]
 }
