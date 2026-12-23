@@ -438,7 +438,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-101B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "BOC Summary of Deliberations",
@@ -657,5 +658,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-23T17:00:13.173496+00:00"
 }
