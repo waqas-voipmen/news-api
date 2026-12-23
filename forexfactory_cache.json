@@ -463,7 +463,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.7%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "BOJ Gov Ueda Speaks",
@@ -658,5 +659,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-23T23:52:14.496232+00:00"
 }
