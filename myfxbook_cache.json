@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T00:18:05.006161+00:00",
+  "fetched_at": "2026-12-23T00:33:04.449746+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Tech Shares May Drag Taiwan Stock Market Lower",
+      "description": "The Taiwan stock market on Tuesday ended the four-day winning streak in which it had surged more than 3,400 points or 8.9 percent. The Taiwan Stock Exchange now sits just above the 38,660-point plateau and it may open in the red again on Wednesday.",
+      "date": "2026-12-22T23:32:04.444466+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/tech-shares-may-drag-taiwan-stock-market-lower/57978"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/weak-precious-metals-ai-fears-cloud-canadian-market-outlook/57964"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "FTSE 100 Gains Despite Reckitt Benckiser's Revenue Forecast Cut",
-      "description": "The FTSE 100 rose 0.27% to 10,782.79 on Tuesday, extending gains to a fourth consecutive session. Reckitt Benckiser fell over 8% after lowering its like-for-like net revenue guidance for fiscal 2026 to 3%-3.5% from 3.5%-4.5%, while energy and insurance stocks advanced.",
-      "date": "2026-12-22T11:31:33.506111+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-gains-despite-reckitt-benckisers-revenue-forecast-cut/57962"
     }
   ]
 }
