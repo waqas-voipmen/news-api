@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-23T03:18:04.607966+00:00",
+  "fetched_at": "2026-12-23T03:33:04.881296+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Extends Early Gains In Mid-market",
+      "description": "The Australian stock market is extending its early gains in mid-market moves on Wednesday, adding to the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving well above the 8,950 level, despite the broadly negative cues from Wall Street overnight, with gains across most sectors led by mining and energy stocks.",
+      "date": "2026-12-23T02:26:04.876626+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-extends-early-gains-in-mid-market/57989"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Markets Trade Mixed",
+      "description": "Asian stock markets are mixed on Wednesday, following the broadly negative cues from Wall Street overnight, with technology and semiconductor stocks tumbling after the US approved legislation intended to limit China's access to advanced American AI technology. Escalating attacks on oil tankers in the Strait of Hormuz pushed crude oil prices higher, reviving concerns of global inflationary risks.",
+      "date": "2026-12-23T02:16:04.876919+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-trade-mixed/57987"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-hand-back-tuesdays-gains/57975"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market May See Continued Consolidation",
-      "description": "The Japan stock market on Tuesday ended the three-day winning streak in which it had jumped almost 3,400 points or 5.6 percent. The Nikkei 225 now sits just above the 61,000-point plateau and it may take further damage on Wednesday.",
-      "date": "2026-12-22T22:17:04.698998+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-continued-consolidation/57974"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "KOSPI May Extend Tuesday's Losses",
-      "description": "The South Korea stock market has finished lower in two of three trading day since the end of the two-day winning streak in which it had jumped almost 150 points or 3 percent. The KOSPI now sits just above the 5,170-point plateau and it's expected to open to the downside again on Wednesday.",
-      "date": "2026-12-22T21:59:05.742872+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/kospi-may-extend-tuesdays-losses/57973"
     }
   ]
 }
