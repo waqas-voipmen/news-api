@@ -1,6 +1,90 @@
 {
-  "fetched_at": "2026-12-23T00:33:04.449746+00:00",
+  "fetched_at": "2026-12-23T02:55:05.482829+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Set For Cautious Open",
+      "description": "Indian shares look set to open lower on Wednesday, with a resurgence in oil prices and data indicating FII selling for the second day in a row likely to weigh on sentiment ahead of the upcoming Christmas holiday weekend.",
+      "date": "2026-12-23T01:31:05.474594+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-set-for-cautious-open/57985"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Thai Stock Market May Spin Its Wheels On Wednesday",
+      "description": "The Thai stock market has ticked higher in three straight sessions, collecting more than 15 points or 1 percent in that span. The Stock Exchange of Thailand now sits just beneath the 1,455-point plateau although it may be stuck in neutral on Wednesday.",
+      "date": "2026-12-23T01:02:05.475430+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thai-stock-market-may-spin-its-wheels-on-wednesday/57984"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japanese Market Notably Lower",
+      "description": "The Japanese stock market is trading notably lower on Wednesday, extending the losses in the previous session, following the broadly negative cues from Wall Street overnight. The Nikkei 225 is falling below the 60,750 level, with weakness in index heavyweights, financial and technology stocks.",
+      "date": "2026-12-23T00:39:05.476269+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japanese-market-notably-lower/57983"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indonesia Shares May Open Under Pressure",
+      "description": "The Indonesia stock market on Tuesday ended the two-day winning streak in which it had gained more than 130 points or 2.6 percent. The Jakarta Composite Index now sits just above the 5,185-point plateau and the losses may accelerate on Wednesday.",
+      "date": "2026-12-23T00:32:05.476745+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indonesia-shares-may-open-under-pressure/57982"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hong Kong Stock Market May Run Out Of Steam On Wednesday",
+      "description": "The Hong Kong stock market has finished higher in three straight sessions, improving almost 365 points or 1.7 percent along the way. The Hang Seng Index now sits just above the 22,230-point plateau although the rally may stall on Wednesday.",
+      "date": "2026-12-23T00:17:05.477456+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hong-kong-stock-market-may-run-out-of-steam-on-wednesday/57981"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Market Notably Higher",
+      "description": "Australian shares are trading notably higher on Wednesday, extending the gains in the previous four sessions, with the benchmark S&P/ASX 200 moving above the 8,950 level, despite the broadly negative cues from Wall Street overnight, with gains across most sectors led by mining and energy stocks.",
+      "date": "2026-12-23T00:15:05.478253+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-market-notably-higher/57980"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Predicted For China Stock Market",
+      "description": "The China stock market on Tuesday snapped the two-day winning streak in which it had risen almost 10 points or 0.3 percent. The Shanghai Composite Index now sits just above the 3,600-point plateau and it's looking at another soft start again on Wednesday.",
+      "date": "2026-12-23T00:02:05.478876+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-predicted-for-china-stock-market/57979"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -72,90 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/kospi-may-extend-tuesdays-losses/57973"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Bank Of Japan Minutes On Tap For Wednesday",
-      "description": "The Bank of Japan will on Wednesday release the minutes from its monetary policy meeting on Oct. 29 and 30, highlighting a modest day for Asia-Pacific economic activity.",
-      "date": "2026-12-22T21:32:04.572600+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bank-of-japan-minutes-on-tap-for-wednesday/57972"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Ticks Lower Amid Rising Oil Supply Concerns, U.S. Consumer Confidence Decline",
-      "description": "The U.S. Dollar value ended almost flat on Tuesday with upside support from the increasing supply disruption concerns following a surge in crude oil prices and the downside pull due to a decline in U.S. consumer confidence index for December.",
-      "date": "2026-12-22T21:02:04.812373+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-ticks-lower-amid-rising-oil-supply-concerns-us-consumer-confidence-decline/57971"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Market Ends On Firm Note",
-      "description": "Swiss equities closed higher Tuesday with the SMI benchmark gaining 116.05 points to 14,931.54. European markets rallied despite renewed AI trade concerns following U.S. legislation restricting China's access to advanced chips. Switzerland's third-quarter current account surplus expanded to CHF 20.3 billion.",
-      "date": "2026-12-22T18:21:13.655084+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-market-ends-on-firm-note/57970"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Stocks Close Higher Despite U.S. AI Chip Restrictions On China",
-      "description": "Tuesday's trading saw European markets extend gains to a fourth consecutive session, with the Stoxx 600 climbing 0.53% and most regional indexes reaching multi-week highs. Tech stocks declined following U.S. restrictions on China's advanced AI chip access, drawing objections from the European Commission and Council.",
-      "date": "2026-12-22T17:35:33.501017+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-stocks-close-higher-despite-us-ai-chip-restrictions-on-china/57969"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "TSX Retreats As Tech Losses Override Energy Strength",
-      "description": "Canadian equities slipped 0.3% as technology stocks tumbled nearly 2% over U.S. AI chip restrictions and precious metals weakness weighed on materials, offsetting energy sector gains.",
-      "date": "2026-12-22T16:24:33.502562+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/tsx-retreats-as-tech-losses-override-energy-strength/57967"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Consumer Confidence Index Pulls Back Sharply In December",
-      "description": "After reporting a significant improvement in U.S. consumer confidence in the previous month, the Conference Board released a report on Tuesday showing a substantial downturn in consumer confidence in the month of December. The Conference Board said its consumer confidence index plunged to 92.2 in December after surging to a revised 102.4 in November.",
-      "date": "2026-12-22T14:21:33.504003+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-consumer-confidence-index-pulls-back-sharply-in-december/57965"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Weak Precious Metals, AI Fears Cloud Canadian Market Outlook",
-      "description": "Canadian equities are poised for a weak open on Tuesday as precious metals prices decline and AI trade restrictions weigh on sentiment. Energy stocks gain support from rising crude oil, while tech shares face pressure globally following U.S. legislation restricting China's access to advanced AI chips.",
-      "date": "2026-12-22T12:58:33.505011+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/weak-precious-metals-ai-fears-cloud-canadian-market-outlook/57964"
     }
   ]
 }
