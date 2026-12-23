@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T00:03:04.642292+00:00",
+  "fetched_at": "2026-12-23T00:18:05.006161+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "BoJ Minutes: Economy Is Stronger Buy May Need More Support",
+      "description": "Members of the Bank of Japan's monetary policy board felt that Japan's economy has largely recovered, although some weakness still persists, minutes from the central bank's October 29-30 monetary policy meeting revealed on Wednesday.",
+      "date": "2026-12-22T23:10:05.001858+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/boj-minutes-economy-is-stronger-buy-may-need-more-support/57977"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-gains-despite-reckitt-benckisers-revenue-forecast-cut/57962"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "CAC 40 Climbs To 2-week High As Market Rises For 4th Straight Session",
-      "description": "The French stock market's benchmark index CAC 40 has moved higher for a fourth straight session, hitting a two-week high in the process, with shares from several sectors gaining notable ground in positive territory.",
-      "date": "2026-12-22T11:03:33.507700+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-climbs-to-2-week-high-as-market-rises-for-4th-straight-session/57961"
     }
   ]
 }
