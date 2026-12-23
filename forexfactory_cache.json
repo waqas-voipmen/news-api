@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T04:18:11.184268+00:00",
+  "fetched_at": "2026-12-23T09:28:03.025673+00:00",
   "periods": {
     "week": [
       {
@@ -269,20 +269,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
-      },
-      {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-23T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
-        "actual": ""
+        "actual": "-0.3%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "UBS Economic Expectations",
@@ -294,7 +282,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "9.8",
+        "actual_src": "forexfactory"
       },
       {
         "title": "GDP m/m",
@@ -459,6 +448,19 @@
         "impact": "High",
         "forecast": "",
         "previous": "",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "time_label": "Tentative",
+        "actual": ""
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-24T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
