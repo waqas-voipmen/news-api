@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-23T21:18:04.243745+00:00",
+  "fetched_at": "2026-12-23T23:33:05.856631+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May Halt Losing Streak",
+      "description": "The Japan stock market has finished lower in back-to-back sessions, slumping more than 1,400 points or 2.2 percent along the way. The Nikkei 225 now sits just beneath the 60,200-point plateau although it may stop the bleeding on Thursday.",
+      "date": "2026-12-23T22:17:05.851398+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-halt-losing-streak/58033"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "KOSPI May See Tech-Fueled Strength On Thursday",
+      "description": "The South Korea stock market has alternated between positive and negative finishes through the last four trading days since the end of the two-day winning streak in which it had jumped almost 150 points or 3 percent. The KOSPI now sits just above the 5,220-point plateau and it may add to its winnings on Thursday.",
+      "date": "2026-12-23T22:02:05.852832+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/kospi-may-see-tech-fueled-strength-on-thursday/58032"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Producer Price Data Due On Thursday",
+      "description": "Japan will on Thursday release November numbers for producer prices, highlighting a light day for Asia-Pacific economic activity. Prices are expected to rise 4.0 percent on year, easing from 4.2 percent in October.",
+      "date": "2026-12-23T21:32:05.853181+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-producer-price-data-due-on-thursday/58031"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Inches Higher As Expectations Over Fed Rate Hike Continue To Strengthen",
+      "description": "The U.S. Dollar value moved higher on Wednesday as today's economic data did not radically alter predictions about a rate hike in the U.S., next month. The gains were capped as oil-linked inflation concerns eased following a plunge in crude oil prices after U.S. President Donald Trump deferred plans to attack Iran.",
+      "date": "2026-12-23T21:01:05.853385+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-inches-higher-as-expectations-over-fed-rate-hike-continue-to-strengthen/58030"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -108,54 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-durable-goods-orders-slump-much-more-than-expected-in-november/58017"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Weekly Jobless Claims Unexpectedly Unchanged At 181,000",
-      "description": "A report released by the Labor Department on Wednesday showed first-time claims for U.S. unemployment benefits unexpectedly came in flat in the week ended December 19th.",
-      "date": "2026-12-23T12:45:44.027129+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-weekly-jobless-claims-unexpectedly-unchanged-at-181000/58016"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. PCE Price Index Inches Up 0.1% In November",
-      "description": "The Commerce Department released a closely watched report on Wednesday showing a modest increase in consumer prices in the U.S. in the month of November.",
-      "date": "2026-12-23T12:42:44.027323+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-pce-price-index-inches-up-01-in-november/58015"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CAD",
-      "title": "Bay Street Likely To Open Mixed With Key Economic Data In Focus",
-      "description": "Canadian equities are seen opening on a mixed note Wednesday with investors monitoring Canadian GDP data for October and November, alongside crucial US PCE inflation figures expected to influence rate decisions.",
-      "date": "2026-12-23T12:05:44.027528+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/bay-street-likely-to-open-mixed-with-key-economic-data-in-focus/58013"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "FTSE 100 Extends Gains To 5th Session As Banks, Miners Rise",
-      "description": "U.K.'s equity benchmark FTSE 100 advanced on Wednesday, gaining for a fifth straight session, with stocks from the mining sector contributing significantly for the rise this time. Bank stocks progressed as well.\n\nEnergy stocks showed weakness due to a sharp drop in oil prices amid signals of de-escalation in the Middle East.",
-      "date": "2026-12-23T11:10:44.027795+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-extends-gains-to-5th-session-as-banks-miners-rise/58011"
     }
   ]
 }
