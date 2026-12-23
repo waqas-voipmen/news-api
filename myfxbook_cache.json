@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T17:03:07.861207+00:00",
+  "fetched_at": "2026-12-23T17:18:04.610035+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Up Firmly In Positive Territory",
+      "description": "After a somewhat flat start, the Canadian market gained notable ground in positive territory Wednesday morning, supported by gains in utilities, industrials and consumer sectors. Investors digested the latest batch of Canadian and U.S. economic data, and also weighed the potential impact of the proposed legislation of the U.S. lawmakers to restrict China's access to advanced AI chips.",
+      "date": "2026-12-23T16:02:04.601637+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-up-firmly-in-positive-territory/58025"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-dollar-rises-amid-us-fed-rate-hike-speculation/58009"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "German Stocks Rally On Sector Strength, Energy Retreat",
-      "description": "German stocks climbed for a fifth consecutive session Wednesday, driven by strong gains in automotive, banking, and technology sectors. The DAX benchmark index rose 332.50 points to 26,283.72. Lower oil prices and easing Middle East tensions supported market sentiment.",
-      "date": "2026-12-23T09:57:44.028598+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/german-stocks-rally-on-sector-strength-energy-retreat/58008"
     }
   ]
 }
