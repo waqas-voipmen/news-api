@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T18:18:07.170582+00:00",
+  "fetched_at": "2026-12-23T18:33:04.239656+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "European Stocks Rise For 5th Straight Session",
+      "description": "European stocks extended gains to a fifth successive session as sharply lower oil prices helped underpin sentiment on Wednesday even as investors continued to weigh the potential impact of restrictions on AI chips exports. The pan European Stoxx 600 finished with a gain of 1.02%. The U.K. market's FTSE 100 gained 0.97%, Germany's DAX climbed 1.41% and France's CAC 40 settled with a gain of 1.07%.",
+      "date": "2026-12-23T17:17:04.234671+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-rise-for-5th-straight-session/58027"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/french-stocks-move-up-for-5th-straight-session/58010"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Dollar Rises Amid U.S. Fed Rate-hike Speculation",
-      "description": "The U.S. dollar strengthened against other major currencies in the European session on Wednesday, amid expectations that the Federal Reserve will raise interest rates by another quarter point late next month.",
-      "date": "2026-12-23T10:15:44.028403+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-dollar-rises-amid-us-fed-rate-hike-speculation/58009"
     }
   ]
 }
