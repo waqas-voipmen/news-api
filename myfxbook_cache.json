@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-23T18:48:05.270912+00:00",
+  "fetched_at": "2026-12-23T19:03:13.548462+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CHF",
+      "title": "Swiss Market Ends Higher On Strong Investor Sentiment Data",
+      "description": "Swiss equities climbed 159.30 points on Wednesday, buoyed by improved investor sentiment in December and easing Middle East tensions. The SMI advanced 1.07% to 15,090.84, with most blue-chip stocks posting gains ahead of the Christmas break.",
+      "date": "2026-12-23T17:49:12.794479+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/swiss-market-ends-higher-on-strong-investor-sentiment-data/58028"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-extends-gains-to-5th-session-as-banks-miners-rise/58011"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "French Stocks Move Up For 5th Straight Session",
-      "description": "French equities advanced for a fifth consecutive session Wednesday as oil prices fell nearly 4% following Middle East de-escalation signals. President Trump's comments on AI chip restrictions and upcoming U.S. PCE inflation data supported market sentiment. CAC 40 climbed 75.96 points to 8,343.05.",
-      "date": "2026-12-23T10:24:44.028112+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/french-stocks-move-up-for-5th-straight-session/58010"
     }
   ]
 }
