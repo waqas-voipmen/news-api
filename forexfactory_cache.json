@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T01:03:11.647123+00:00",
+  "fetched_at": "2026-12-24T11:51:01.072805+00:00",
   "periods": {
     "week": [
       {
@@ -469,27 +469,13 @@
       {
         "title": "BOJ Gov Ueda Speaks",
         "country": "JPY",
-        "date": "2026-12-23T20:05:00-05:00",
+        "date": "2026-12-23T22:44:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": "",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "time_label": "Tentative",
-        "actual": ""
-      },
-      {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-24T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
         "actual": ""
       },
       {
@@ -591,6 +577,19 @@
         "type": "calendar",
         "link": null,
         "time_label": "All Day",
+        "actual": ""
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-25T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "time_label": "Tentative",
         "actual": ""
       },
       {
