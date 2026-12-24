@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T18:33:04.172513+00:00",
+  "fetched_at": "2026-12-24T18:48:05.138033+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Ends On Firm Note; Cipher Pharma Soars 15%",
+      "description": "The S&P/TSX Composite Index gained 185.41 points to 35,460.25 during a shortened trading session Thursday. Cipher Pharmaceuticals soared 15% after completing a $30 mln acquisition of Azelex U.S. product rights from Almirall. Canada's wholesale sales rose 1.3% in November.",
+      "date": "2026-12-24T17:35:05.131723+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-ends-on-firm-note-cipher-pharma-soars-15/58075"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-shares-advance-in-cautious-trade/58057"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Advances Against Most Majors",
-      "description": "The New Zealand dollar strengthened against most major currencies in the Asian session on Thursday.",
-      "date": "2026-12-24T06:58:50.673967+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-advances-against-most-majors/58054"
     }
   ]
 }
