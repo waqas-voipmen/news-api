@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-24T12:33:06.068902+00:00",
+  "fetched_at": "2026-12-24T12:48:06.196250+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "CAD",
+      "title": "Canadian Market Likely To Open Higher",
+      "description": "Bay Street is likely to open on a positive note Thursday morning, tracking firm precious metals prices. Energy stocks may find the going a bit tough due to oil's weakness.\n\nTrading volume is likely to remain thin due to a long weekend ahead.",
+      "date": "2026-12-24T11:45:06.191996+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/canadian-market-likely-to-open-higher/58071"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Slides Against Majors",
+      "description": "The Japanese yen weakened against other major currencies in the European session on Thursday.",
+      "date": "2026-12-24T11:37:06.192480+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-slides-against-majors/58070"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-seen-higher-in-thin-holiday-trade/58051"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Edge Lower In Cautious Trade",
-      "description": "Indian shares opened lower on Thursday despite a sharp fall in crude oil prices the previous day amid easing geopolitical tensions in the Middle East.",
-      "date": "2026-12-24T03:48:50.674597+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-edge-lower-in-cautious-trade/58049"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Market Closes Early With Notable Gains",
-      "description": "The Australian market is closed early after half day trading for Christmas Eve with notable gains on Thursday, extending the gains in the previous five sessions, following the broadly positive cues from Wall Street overnight. The benchmark S&P/ASX 200 is moving well above the 9,000 mark, with gains in mining and financial stocks partially offset by weakness in technology stocks.",
-      "date": "2026-12-24T02:42:50.674845+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-market-closes-early-with-notable-gains/58046"
     }
   ]
 }
