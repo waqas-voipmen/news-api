@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T00:33:04.865117+00:00",
+  "fetched_at": "2026-12-24T00:48:06.017023+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Stop The Bleeding On Thursday",
+      "description": "The Taiwan stock market has moved lower in two straight sessions, tumbling almost 2,250 points or 6 percent in that span. The Taiwan Stock Exchange now sits just above the 37,270-point plateau although it's due for support on Thursday.",
+      "date": "2026-12-23T23:32:06.012668+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-stop-the-bleeding-on-thursday/58037"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-durable-goods-orders-slump-16-in-november-much-more-than-expected/58022"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Weekly Jobless Claims Unexpectedly Hold At Multi-Decade Low",
-      "description": "A report released by the Labor Department on Wednesday showed first-time claims for U.S. unemployment benefits unexpectedly came in flat in the week ended December 19th. The Labor Department said initial jobless claims came in at 181,000, unchanged from\nthe previous week's unrevised level. Economists had expected jobless claims to climb to 190,000.",
-      "date": "2026-12-23T14:13:44.026306+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low/58021"
     }
   ]
 }
