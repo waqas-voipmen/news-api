@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-23T23:33:05.856631+00:00",
+  "fetched_at": "2026-12-24T00:18:04.474126+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Producer Prices Rise 3.7% On Year",
+      "description": "Producer prices in Japan were up 3.7 percent on year in November, the Bank of Japan said on Thursday.",
+      "date": "2026-12-23T23:06:04.470050+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-producer-prices-rise-37-on-year/58036"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market Tipped To Open In The Green",
+      "description": "The Singapore stock market has moved higher in four straight sessions, collecting almost 120 points or 2.5 percent along the way. The Straits Times Index now sits just above the 4,800-point plateau and it's likely to see additional support on Thursday.",
+      "date": "2026-12-23T23:02:04.470329+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-tipped-to-open-in-the-green/58035"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Win Streak May Continue For Malaysia Stock Market",
+      "description": "The Malaysia stock market has finished higher in two straight sessions, gathering more than 25 points or 1.7 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,535-point plateau and it may extend its gains on Thursday.",
+      "date": "2026-12-23T22:32:04.470633+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-continue-for-malaysia-stock-market/58034"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -120,42 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/us-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low/58021"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Consumer Prices Inch Higher In November, Annual Growth Exceeds Estimates",
-      "description": "The Commerce Department released a closely watched report on Wednesday showing a modest increase in consumer prices in the U.S. in the month of November. The report said the personal consumption expenditures (PCE) price index inched up by 0.1 percent in November after rising by 0.3 percent in October. Economists had expected the index to come in unchanged.",
-      "date": "2026-12-23T13:57:44.026509+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-consumer-prices-inch-higher-in-november-annual-growth-exceeds-estimates/58020"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Q3 GDP Growth Unrevised At 4.3%",
-      "description": "U.S. economic growth in the third quarter of 2026 was unrevised from the previous estimate, according to a report released by the Commerce Department on Wednesday.",
-      "date": "2026-12-23T12:50:44.026711+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-q3-gdp-growth-unrevised-at-43/58018"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "U.S. Durable Goods Orders Slump Much More Than Expected In November",
-      "description": "Largely reflecting a steep drop in orders for transportation equipment, a report released by the Commerce Department on Wednesday showed new orders for U.S. manufactured durable goods tumbled by much more than expected in the month of November.",
-      "date": "2026-12-23T12:47:44.026922+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/us-durable-goods-orders-slump-much-more-than-expected-in-november/58017"
     }
   ]
 }
