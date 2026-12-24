@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T22:03:07.169696+00:00",
+  "fetched_at": "2026-12-24T22:18:06.741370+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Slides As Decline In Crude Oil Prices Continues To Ease Inflation Concerns",
+      "description": "The U.S. Dollar value inches lower on Thursday with the slump in crude oil since Tuesday following U.S. President Donald Trump's announcement on pausing military attacks on Iran even while traders assessed Wednesday's inflation data that supported U.S. rate hike possibilities.",
+      "date": "2026-12-24T21:01:06.732811+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-slides-as-decline-in-crude-oil-prices-continues-to-ease-inflation-concerns/58077"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/antipodean-currencies-rise-as-asian-stock-markets-traded-higher/58058"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Advance In Cautious Trade",
-      "description": "Asian stocks rose broadly on Thursday after U.S. tech stocks rebounded overnight, oil prices slumped and the U.S. and China agreed to extend their trade truce by six months.",
-      "date": "2026-12-24T07:39:50.673647+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-advance-in-cautious-trade/58057"
     }
   ]
 }
