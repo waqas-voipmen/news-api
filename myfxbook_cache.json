@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T13:03:09.837430+00:00",
+  "fetched_at": "2026-12-24T13:18:04.327238+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Slides Amid BoJ Rate-hike Uncertainty",
+      "description": "The Japanese yen weakened against other major currencies in the European session on Thursday, amid rising uncertainty surrounding the timing and pace of Bank of Japan (BoJ) rate increases.",
+      "date": "2026-12-24T12:16:04.323738+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-slides-amid-boj-rate-hike-uncertainty/58072"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/58053"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Seen Higher In Thin Holiday Trade",
-      "description": "Most European stock markets remain closed today for Christmas Eve, though Amsterdam, Brussels, Dublin, Oslo, Paris and London will have shortened trading sessions.",
-      "date": "2026-12-24T04:47:50.674345+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-higher-in-thin-holiday-trade/58051"
     }
   ]
 }
