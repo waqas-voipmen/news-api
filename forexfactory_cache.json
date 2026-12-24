@@ -527,7 +527,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.1%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Unemployment Rate",
@@ -539,7 +540,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Housing Starts y/y",
@@ -658,5 +660,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-24T23:30:46.336941+00:00"
 }
