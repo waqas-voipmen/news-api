@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T18:18:04.121380+00:00",
+  "fetched_at": "2026-12-24T18:33:04.172513+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "European Stocks Continue To Climb Higher",
+      "description": "European equity markets closed higher Thursday on subdued oil prices and a U.S.-China agreement to extend their trade truce by six months. The FTSE 100 rose to 10,938.00, while France's CAC 40 reached 8,382.20, with thin trading volumes ahead of Christmas.",
+      "date": "2026-12-24T17:24:04.168188+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-stocks-continue-to-climb-higher/58074"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/nz-dollar-advances-against-most-majors/58054"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Australian Dollar Rises Against Majors",
-      "description": "The Australian dollar strengthened against other major currencies in the Asian session on Thursday.",
-      "date": "2026-12-24T06:48:50.674157+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/58053"
     }
   ]
 }
