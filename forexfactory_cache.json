@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T10:18:16.650806+00:00",
+  "fetched_at": "2026-12-25T14:13:04.506636+00:00",
   "periods": {
     "week": [
       {
@@ -583,19 +583,6 @@
         "actual": ""
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-25T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%",
-        "source": "ForexFactory",
-        "type": "calendar",
-        "link": null,
-        "time_label": "Tentative",
-        "actual": ""
-      },
-      {
         "title": "German Bank Holiday",
         "country": "EUR",
         "date": "2026-12-25T02:02:00-05:00",
@@ -633,6 +620,19 @@
         "link": null,
         "time_label": "All Day",
         "actual": ""
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-25T04:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": "-4.6%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Bank Holiday",
