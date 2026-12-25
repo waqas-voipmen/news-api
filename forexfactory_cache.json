@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T23:33:23.304545+00:00",
+  "fetched_at": "2026-12-25T06:22:21.019395+00:00",
   "periods": {
     "week": [
       {
@@ -553,7 +553,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "4.9%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Bank Holiday",
