@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T12:03:13.618735+00:00",
+  "fetched_at": "2026-12-28T14:26:27.356392+00:00",
   "periods": {
     "week": [
       {
@@ -102,7 +102,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-162.7B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Prelim Wholesale Inventories m/m",
@@ -111,6 +112,19 @@
         "impact": "Low",
         "forecast": "0.5%",
         "previous": "1.0%",
+        "source": "ForexFactory",
+        "type": "calendar",
+        "link": null,
+        "actual": "0.2%",
+        "actual_src": "forexfactory"
+      },
+      {
+        "title": "President Trump Speaks",
+        "country": "USD",
+        "date": "2026-12-28T09:30:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": "",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
