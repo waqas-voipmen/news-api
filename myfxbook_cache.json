@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T08:33:05.202276+00:00",
+  "fetched_at": "2026-12-28T08:48:06.064005+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Asian Shares Retreat In Thin Holiday Trade",
+      "description": "Asian stocks declined in thin trade on Monday, with markets in Australia and New Zealand closed for holidays.",
+      "date": "2026-12-28T07:41:06.054306+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-retreat-in-thin-holiday-trade/58101"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-retail-sales-climb-22-on-year-in-november/58084"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Industrial Output Expands 0.2% In November",
-      "description": "Industrial production in Japan was up a seasonally adjusted 0.2 percent on month in November, the Ministry of Economy, Trade and Industry said on Monday.",
-      "date": "2026-12-27T22:57:12.975394+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-industrial-output-expands-02-in-november/58083"
     }
   ]
 }
