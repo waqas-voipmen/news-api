@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T05:18:07.139244+00:00",
+  "fetched_at": "2026-12-28T08:03:06.244422+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Set For Cautious Open",
+      "description": "European stocks are seen opening little changed on Monday as traders return to their desks after a long holiday weekend for Christmas.",
+      "date": "2026-12-28T04:40:06.224893+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-set-for-cautious-open/58095"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-industrial-output-expands-02-in-november/58083"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Malaysia Stock Market May See Continued Support",
-      "description": "Ahead of Friday's holiday for Christmas, the Malaysia stock market had finished higher in three straight sessions, gathering more than 35 points or 2.4 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,550-point plateau and it may extend its gains on Monday.",
-      "date": "2026-12-27T22:34:12.976591+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-see-continued-support/58082"
     }
   ]
 }
