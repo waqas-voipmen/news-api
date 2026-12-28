@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-28T23:18:04.653353+00:00",
+  "fetched_at": "2026-12-28T23:33:10.750006+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market May Run Out Of Steam On Tuesday",
+      "description": "The Malaysia stock market had finished higher almost 50 points or 3.2 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,560-point plateau although the rally may stall on Tuesday.",
+      "date": "2026-12-28T22:31:10.727728+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-run-out-of-steam-on-tuesday/58123"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Japan Stock Market May See Continued Consolidation",
+      "description": "The Japan stock market has finished lower in back-to-back sessions, slumping more than 650 points or 1.2 percent in that span. The Nikkei 225 now sits just shy of the 59,950-point plateau and it may take further damage on Tuesday.",
+      "date": "2026-12-28T22:16:10.728176+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-continued-consolidation/58122"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-tumbles-after-trump-announces-strikes-on-cuba/58106"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Holds Steady Amid Ongoing Tanker Attacks In Middle East",
-      "description": "Oil prices held steady on Monday as renewed attacks on oil infrastructure and tankers in the Middle East offset hopes of a diplomatic breakthrough between the U.S. and Iran.",
-      "date": "2026-12-28T08:31:03.911574+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-holds-steady-amid-ongoing-tanker-attacks-in-middle-east/58105"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "NZ Dollar Slides Against Most Majors",
-      "description": "The New Zealand dollar weakened against most major currencies in the European session on Monday.",
-      "date": "2026-12-28T08:13:04.097563+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/nz-dollar-slides-against-most-majors/58104"
     }
   ]
 }
