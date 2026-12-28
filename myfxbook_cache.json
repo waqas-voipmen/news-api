@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T22:18:08.133202+00:00",
+  "fetched_at": "2026-12-28T22:33:04.782123+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Thai Trade Data On Tap For Tuesday",
+      "description": "Thailand is on Tuesday scheduled to release November numbers for imports, exports, trade balance and current account, highlighting a light day for Asia-Pacific economic activity.",
+      "date": "2026-12-28T21:31:04.776322+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thai-trade-data-on-tap-for-tuesday/58120"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-falls-against-majors/58103"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "European Shares Inch Higher In Lackluster Trade",
-      "description": "European stocks rose for a seventh straight session on Monday, edging towards one-month highs as traders returned from the Christmas break.",
-      "date": "2026-12-28T07:59:04.098040+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-inch-higher-in-lackluster-trade/58102"
     }
   ]
 }
