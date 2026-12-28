@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-28T10:18:04.068897+00:00",
+  "fetched_at": "2026-12-28T10:33:07.663041+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Antipodean Currencies Fall As Asian Shares Traded Lower",
+      "description": "The Antipodean currencies such as the Australia and the New Zealand dollars weakened against their major currencies in the pre-European session on Monday, as Asian stock markets traded lower following the lack of cues from global markets due to Christmas Holidays, with thin regional volumes due to holidays in Australia and New Zealand. Technology and semiconductor stocks are taking a hit after US President Donald Trump indicated he would allow legislation limiting China's access to advanced AI chips to become law.",
+      "date": "2026-12-28T09:22:07.657854+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/antipodean-currencies-fall-as-asian-shares-traded-lower/58109"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Indian Shares Reverse Early Losses",
+      "description": "Indian shares fluctuated before ending modestly higher on Monday, supported by buying interest in banking, realty and information technology stocks.",
+      "date": "2026-12-28T09:20:07.659273+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-reverse-early-losses/58108"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/mild-upside-seen-for-thai-stock-market/58091"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indonesia Stock Market Likely To Remain Rangebound On Monday",
-      "description": "Ahead of the holiday break for Christmas, the Indonesia stock market had ticked higher again on Wednesday, one day after ending the two-day winning streak in which it had risen more than 30 points or 0.6 percent. The Jakarta Composite Index now sits just shy of the 5,190-point plateau and it's expected to inch higher again on Monday.",
-      "date": "2026-12-28T00:34:12.963232+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indonesia-stock-market-likely-to-remain-rangebound-on-monday/58090"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "High Open Predicted For Hong Kong Stock Market",
-      "description": "Ahead of Friday's Christmas holiday, the Hong Kong stock market had finished higher in five straight sessions, improving almost 820 points or 3.9 percent along the way. The Hang Seng Index now sits just beneath the 22,700-point plateau and it's expected to see additional upside on Monday.",
-      "date": "2026-12-28T00:19:12.965109+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/high-open-predicted-for-hong-kong-stock-market/58089"
     }
   ]
 }
