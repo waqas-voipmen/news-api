@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T09:48:03.915498+00:00",
+  "fetched_at": "2026-12-28T10:03:03.938367+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Tumbles After Trump Announces Strikes On Cuba",
+      "description": "Gold prices slipped to around $3,600 an ounce on Monday after suffering a third consecutive weekly decline.",
+      "date": "2026-12-28T08:50:03.934647+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-tumbles-after-trump-announces-strikes-on-cuba/58106"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/high-open-predicted-for-hong-kong-stock-market/58089"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japanese Market Modestly Lower",
-      "description": "The Japanese stock market is modestly lower on Monday, extending the losses in the previous session, following the lack of cues from global markets due to Christmas Holidays. The Nikkei 225 is falling well below the 60,100 level, with weakness in index heavyweights and technology stocks partially offset by gains in financial stocks.",
-      "date": "2026-12-28T00:07:12.966718+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japanese-market-modestly-lower/58088"
     }
   ]
 }
