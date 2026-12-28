@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-28T11:03:04.047226+00:00",
+  "fetched_at": "2026-12-28T11:18:04.173897+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "DAX Hits 6-Week High, Extends Winning Streak To Sixth Day",
+      "description": "German stocks climbed to a six-week high Monday, extending gains for the sixth consecutive session. The DAX advanced 0.07% to 26,323.95, though thin trading volumes reflected holiday closures and geopolitical concerns.",
+      "date": "2026-12-28T10:16:04.170200+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-hits-6-week-high-extends-winning-streak-to-sixth-day/58113"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "JPY",
+      "title": "Yen Falls Against Majors",
+      "description": "The Japanese yen weakened against other major currencies in the European session on Monday.",
+      "date": "2026-12-28T10:16:04.170569+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/yen-falls-against-majors/58112"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-lower/58093"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Seen Higher At Open",
-      "description": "Indian shares are seen opening higher on Monday as traders return to their desks after a long holiday weekend for Christmas.",
-      "date": "2026-12-28T01:42:12.960176+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-higher-at-open/58092"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Mild Upside Seen For Thai Stock Market",
-      "description": "The Thai stock market has tracked higher in two straight sessions, rising almost 15 points or 1 percent along the way. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau and it may tick higher again on Monday.",
-      "date": "2026-12-28T01:04:12.961743+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/mild-upside-seen-for-thai-stock-market/58091"
     }
   ]
 }
