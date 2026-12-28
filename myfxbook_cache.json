@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T09:33:03.880340+00:00",
+  "fetched_at": "2026-12-28T09:48:03.915498+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Holds Steady Amid Ongoing Tanker Attacks In Middle East",
+      "description": "Oil prices held steady on Monday as renewed attacks on oil infrastructure and tankers in the Middle East offset hopes of a diplomatic breakthrough between the U.S. and Iran.",
+      "date": "2026-12-28T08:31:03.911574+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-holds-steady-amid-ongoing-tanker-attacks-in-middle-east/58105"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japanese-market-modestly-lower/58088"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "China Stock Market May Bounce Higher Again On Monday",
-      "description": "The China stock market turned lower again on Friday, one day after ending the two-day slide in which it had dropped almost 50 points or 1.4 percent. The Shanghai Composite Index now sits just beneath the 3,560-point plateau although it's tipped to move back to the upside again on Monday.",
-      "date": "2026-12-28T00:04:12.968109+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/china-stock-market-may-bounce-higher-again-on-monday/58087"
     }
   ]
 }
