@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T11:48:04.189365+00:00",
+  "fetched_at": "2026-12-28T12:03:06.343186+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "CAC 40 Edges Higher, Rising For 7th Straight Day",
+      "description": "France's equity benchmark CAC 40 moved up on Monday, risng for a seventh straight session. However, geopolitical concerns and fears of further rate hikes from the Federal Reserve rendered the mood a bit cautious and limited market's upside.",
+      "date": "2026-12-28T10:43:06.339069+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-edges-higher-rising-for-7th-straight-day/58114"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-open-lower-in-cautious-trade/58094"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Asian Markets Trade Mostly Lower",
-      "description": "Asian stock markets are trading mostly lower on Monday, following the lack of cues from global markets due to Christmas Holidays, with thin regional volumes due to holidays in Australia and New Zealand. Technology and semiconductor stocks are taking a hit after US President Donald Trump indicated he would allow legislation limiting China's access to advanced AI chips to become law.",
-      "date": "2026-12-28T02:16:12.958681+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-trade-mostly-lower/58093"
     }
   ]
 }
