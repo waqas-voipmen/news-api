@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T00:48:04.316380+00:00",
+  "fetched_at": "2026-12-29T01:03:04.580464+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Losing Streak May Continue For China Stock Market",
+      "description": "The China stock market has finished lower in two straight sessions, giving up more than 30 points or 0.8 percent along the way. The Shanghai Composite Index now sits just above the 3,550-point plateau and it's likely to open in the red again on Tuesday.",
+      "date": "2026-12-29T00:01:04.576627+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-china-stock-market/58126"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-falls-against-majors/58112"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "AUD",
-      "title": "Antipodean Currencies Fall As Asian Shares Traded Lower",
-      "description": "The Antipodean currencies such as the Australia and the New Zealand dollars weakened against their major currencies in the pre-European session on Monday, as Asian stock markets traded lower following the lack of cues from global markets due to Christmas Holidays, with thin regional volumes due to holidays in Australia and New Zealand. Technology and semiconductor stocks are taking a hit after US President Donald Trump indicated he would allow legislation limiting China's access to advanced AI chips to become law.",
-      "date": "2026-12-28T09:22:07.657854+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/antipodean-currencies-fall-as-asian-shares-traded-lower/58109"
     }
   ]
 }
