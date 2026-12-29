@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T08:33:04.445753+00:00",
+  "fetched_at": "2026-12-29T08:48:05.657794+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Shares Advance As Tech Stocks Rally",
+      "description": "Asian stocks advanced on Tuesday as investors looked past U.S. military action on Cuba to focus on earnings, inflation and growth.",
+      "date": "2026-12-29T07:38:05.646706+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-shares-advance-as-tech-stocks-rally/58142"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-run-out-of-steam-on-tuesday/58123"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Japan Stock Market May See Continued Consolidation",
-      "description": "The Japan stock market has finished lower in back-to-back sessions, slumping more than 650 points or 1.2 percent in that span. The Nikkei 225 now sits just shy of the 59,950-point plateau and it may take further damage on Tuesday.",
-      "date": "2026-12-28T22:16:10.728176+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-continued-consolidation/58122"
     }
   ]
 }
