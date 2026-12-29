@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T02:33:07.198310+00:00",
+  "fetched_at": "2026-12-29T02:48:04.320538+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Seen Tad Higher In Cautious Trade",
+      "description": "Indian shares may open on a firm note on Tuesday as investors react to IIP data and escalating geopolitical tensions. A U.S. military strike on Cuba had not drawn any retaliation, raising hopes the incident would be contained.",
+      "date": "2026-12-29T01:31:04.312179+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-seen-tad-higher-in-cautious-trade/58131"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/swiss-market-ends-higher-for-5th-straight-session/58118"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Falls Amid Rising Fx Intervention Signals",
-      "description": "The Japanese yen weakened against other major currencies in the European session on Monday, as traders remained attentive to the risk of intervention by Japanese authorities.",
-      "date": "2026-12-28T11:50:21.328067+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-falls-amid-rising-fx-intervention-signals/58116"
     }
   ]
 }
