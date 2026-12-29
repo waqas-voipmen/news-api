@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T00:18:20.725030+00:00",
+  "fetched_at": "2026-12-29T00:33:07.523151+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Take Further Damage On Tuesday",
+      "description": "The Taiwan stock market headed south again on Monday, one session after ending the two-day slide in which it had plummeted almost 2,250 points or 6 percent. The Taiwan Stock Exchange now sits just above the 37,870-point plateau and it's expected to open under water again on Tuesday.",
+      "date": "2026-12-28T23:31:07.516921+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-take-further-damage-on-tuesday/58125"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/antipodean-currencies-fall-as-asian-shares-traded-lower/58109"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Indian Shares Reverse Early Losses",
-      "description": "Indian shares fluctuated before ending modestly higher on Monday, supported by buying interest in banking, realty and information technology stocks.",
-      "date": "2026-12-28T09:20:07.659273+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-reverse-early-losses/58108"
     }
   ]
 }
