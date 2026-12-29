@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T03:18:04.873946+00:00",
+  "fetched_at": "2026-12-29T03:33:05.600057+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Asian Markets Trading Mostly Higher",
+      "description": "Asian markets rise Tuesday on technology and defense strength despite weak U.S. lead. Australia's S&P/ASX 200 gains 0.67% on China tariff cut signals. Japan's Nikkei 225 advances 1.03%, South Korea's KOSPI climbs 1.5% on semiconductor buying.",
+      "date": "2026-12-29T02:18:05.593853+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/asian-markets-trading-mostly-higher/58133"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-stocks-close-higher-again/58119"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "CHF",
-      "title": "Swiss Market Ends Higher For 5th Straight Session",
-      "description": "Switzerland's SMI index climbed 76.14 points to 15,166.98, extending gains for a fifth consecutive session as investors bought stocks despite U.S. military strikes on Cuban targets. Major Swiss stocks including UBS Group, Swiss Re, and Novartis advanced.",
-      "date": "2026-12-28T16:35:04.194605+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/swiss-market-ends-higher-for-5th-straight-session/58118"
     }
   ]
 }
