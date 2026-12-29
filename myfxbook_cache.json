@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T02:03:04.454406+00:00",
+  "fetched_at": "2026-12-29T02:18:04.001260+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Thai Stock Market May Spin Its Wheels On Tuesday",
+      "description": "The Thai stock market has tracked higher in three straight sessions, rising more than 15 points or 1 percent along the way. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau although it may run out of steam on Tuesday.",
+      "date": "2026-12-29T01:01:03.996958+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/thai-stock-market-may-spin-its-wheels-on-tuesday/58130"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/yen-falls-amid-rising-fx-intervention-signals/58116"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "CAC 40 Edges Higher, Rising For 7th Straight Day",
-      "description": "France's equity benchmark CAC 40 moved up on Monday, risng for a seventh straight session. However, geopolitical concerns and fears of further rate hikes from the Federal Reserve rendered the mood a bit cautious and limited market's upside.",
-      "date": "2026-12-28T10:43:06.339069+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-edges-higher-rising-for-7th-straight-day/58114"
     }
   ]
 }
