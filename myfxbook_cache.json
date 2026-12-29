@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T01:18:04.566919+00:00",
+  "fetched_at": "2026-12-29T01:33:04.425638+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Hong Kong Stock Market Poised To Open Under Water",
+      "description": "The Hong Kong stock market on Monday halted the five-day winning streak in which it had accelerated  almost 820 points or 3.9 percent. The Hang Seng Index now sits just above the 22,380-point plateau and it's looking at a soft start again on Tuesday.",
+      "date": "2026-12-29T00:16:04.420830+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/hong-kong-stock-market-poised-to-open-under-water/58127"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/dax-hits-6-week-high-extends-winning-streak-to-sixth-day/58113"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "JPY",
-      "title": "Yen Falls Against Majors",
-      "description": "The Japanese yen weakened against other major currencies in the European session on Monday.",
-      "date": "2026-12-28T10:16:04.170569+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/yen-falls-against-majors/58112"
     }
   ]
 }
