@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T05:33:06.007953+00:00",
+  "fetched_at": "2026-12-29T05:48:05.639234+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Shares Seen Higher As Investors Shrug Off US-Cuba Tensions",
+      "description": "European stocks may open on a firm note on Tuesday as oil markets remain unmoved by the U.S.-Cuba conflict.",
+      "date": "2026-12-29T04:33:05.627630+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-seen-higher-as-investors-shrug-off-us-cuba-tensions/58136"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-mondays-losses/58121"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Thai Trade Data On Tap For Tuesday",
-      "description": "Thailand is on Tuesday scheduled to release November numbers for imports, exports, trade balance and current account, highlighting a light day for Asia-Pacific economic activity.",
-      "date": "2026-12-28T21:31:04.776322+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/thai-trade-data-on-tap-for-tuesday/58120"
     }
   ]
 }
