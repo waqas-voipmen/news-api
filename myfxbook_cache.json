@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T10:18:05.669760+00:00",
+  "fetched_at": "2026-12-29T11:30:23.857560+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Decline On Geopolitical Tensions",
+      "description": "Indian shares fell modestly on Tuesday as rising geopolitical tensions and the U.S.-China chip rift curbed investor's appetite for risk.",
+      "date": "2026-12-29T09:31:23.850121+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-decline-on-geopolitical-tensions/58151"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-markets-trading-mostly-higher/58133"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Seen Tad Higher In Cautious Trade",
-      "description": "Indian shares may open on a firm note on Tuesday as investors react to IIP data and escalating geopolitical tensions. A U.S. military strike on Cuba had not drawn any retaliation, raising hopes the incident would be contained.",
-      "date": "2026-12-29T01:31:04.312179+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-seen-tad-higher-in-cautious-trade/58131"
     }
   ]
 }
