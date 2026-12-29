@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T09:18:08.327202+00:00",
+  "fetched_at": "2026-12-29T09:33:05.870557+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "FTSE 100 Little Changed; Energy Stocks Rise Amid Hormuz Tanker Attacks",
+      "description": "U.K. stocks were little changed on Tuesday as traders returned to their desks after a long holiday weekend.",
+      "date": "2026-12-29T08:28:05.857164+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-little-changed-energy-stocks-rise-amid-hormuz-tanker-attacks/58145"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-china-stock-market/58126"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Taiwan Stock Market May Take Further Damage On Tuesday",
-      "description": "The Taiwan stock market headed south again on Monday, one session after ending the two-day slide in which it had plummeted almost 2,250 points or 6 percent. The Taiwan Stock Exchange now sits just above the 37,870-point plateau and it's expected to open under water again on Tuesday.",
-      "date": "2026-12-28T23:31:07.516921+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-take-further-damage-on-tuesday/58125"
     }
   ]
 }
