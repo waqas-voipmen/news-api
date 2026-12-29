@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T01:33:04.425638+00:00",
+  "fetched_at": "2026-12-29T01:48:04.255222+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Lower Open Predicted For Indonesia Stock Market",
+      "description": "The Indonesia stock market has finished lower in two of three trading days since the end of the two-day winning streak in which it had risen more than 30 points or 0.6 percent. The Jakarta Composite Index now sits just above the 5,170-point plateau and it may see continued consolidation on Tuesday.",
+      "date": "2026-12-29T00:31:04.250374+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/lower-open-predicted-for-indonesia-stock-market/58128"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-edges-higher-rising-for-7th-straight-day/58114"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Hits 6-Week High, Extends Winning Streak To Sixth Day",
-      "description": "German stocks climbed to a six-week high Monday, extending gains for the sixth consecutive session. The DAX advanced 0.07% to 26,323.95, though thin trading volumes reflected holiday closures and geopolitical concerns.",
-      "date": "2026-12-28T10:16:04.170200+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-hits-6-week-high-extends-winning-streak-to-sixth-day/58113"
     }
   ]
 }
