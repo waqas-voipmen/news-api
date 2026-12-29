@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-29T10:03:06.244184+00:00",
+  "fetched_at": "2026-12-29T10:18:05.669760+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "XAU",
+      "title": "Gold Edges Higher On Dip-buying; Fed Minutes In Focus",
+      "description": "Gold prices ticked higher on Tuesday as oil markets remained unmoved by the U.S.-Cuba conflict and focus shifted to the minutes from the Federal Reserve's latest policy meeting due Wednesday, which could offer fresh insights into the outlook for interest rates in 2027.",
+      "date": "2026-12-29T09:15:05.660693+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/gold-edges-higher-on-dip-buying-fed-minutes-in-focus/58150"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Oil Edges Higher As Fresh Tanker Attacks Stoke Supply Concerns",
+      "description": "Oil prices rose on Tuesday after three more tankers were struck while transiting the Strait of Hormuz, raising concerns over potential disruptions to regional oil flows.",
+      "date": "2026-12-29T09:02:05.661457+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oil-edges-higher-as-fresh-tanker-attacks-stoke-supply-concerns/58149"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-seen-tad-higher-in-cautious-trade/58131"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Thai Stock Market May Spin Its Wheels On Tuesday",
-      "description": "The Thai stock market has tracked higher in three straight sessions, rising more than 15 points or 1 percent along the way. The Stock Exchange of Thailand now sits just beneath the 1,470-point plateau although it may run out of steam on Tuesday.",
-      "date": "2026-12-29T01:01:03.996958+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/thai-stock-market-may-spin-its-wheels-on-tuesday/58130"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Lower Open Predicted For Indonesia Stock Market",
-      "description": "The Indonesia stock market has finished lower in two of three trading days since the end of the two-day winning streak in which it had risen more than 30 points or 0.6 percent. The Jakarta Composite Index now sits just above the 5,170-point plateau and it may see continued consolidation on Tuesday.",
-      "date": "2026-12-29T00:31:04.250374+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/lower-open-predicted-for-indonesia-stock-market/58128"
     }
   ]
 }
