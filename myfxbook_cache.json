@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-29T09:03:13.289032+00:00",
+  "fetched_at": "2026-12-29T09:18:08.327202+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "CAC 40 Little Changed In Lackluster Trade",
+      "description": "French stocks were flat to slightly higher on Tuesday as investors looked past U.S. military action on Cuba to focus on earnings, inflation, and growth.",
+      "date": "2026-12-29T08:11:08.309976+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-little-changed-in-lackluster-trade/58144"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "EUR",
+      "title": "DAX Edges Higher In Cautious Trade",
+      "description": "German stocks traded higher on Tuesday after U.S. President Donald Trump called the U.S. military strike against Cuba \"a complete success in every facet\" and Cuba's aging military left it with few ways to strike back, easing investors' concerns about further escalation.",
+      "date": "2026-12-29T08:00:08.311786+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/dax-edges-higher-in-cautious-trade/58143"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-take-further-damage-on-tuesday/58125"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Rally May Stall For Singapore Stock Market",
-      "description": "The Singapore stock market has moved higher in six straight sessions, collecting more than 140 points or 3 percent along the way. The Straits Times Index now sits just above the 4,825-point plateau although investors may lock in gains on Tuesday.",
-      "date": "2026-12-28T23:01:14.426737+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/rally-may-stall-for-singapore-stock-market/58124"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Malaysia Stock Market May Run Out Of Steam On Tuesday",
-      "description": "The Malaysia stock market had finished higher almost 50 points or 3.2 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,560-point plateau although the rally may stall on Tuesday.",
-      "date": "2026-12-28T22:31:10.727728+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/malaysia-stock-market-may-run-out-of-steam-on-tuesday/58123"
     }
   ]
 }
