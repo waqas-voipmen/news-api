@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-28T23:48:46.209027+00:00",
+  "fetched_at": "2026-12-29T00:03:14.477954+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Rally May Stall For Singapore Stock Market",
+      "description": "The Singapore stock market has moved higher in six straight sessions, collecting more than 140 points or 3 percent along the way. The Straits Times Index now sits just above the 4,825-point plateau although investors may lock in gains on Tuesday.",
+      "date": "2026-12-28T23:01:14.426737+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rally-may-stall-for-singapore-stock-market/58124"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-reverse-early-losses/58108"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Tumbles After Trump Announces Strikes On Cuba",
-      "description": "Gold prices slipped to around $3,600 an ounce on Monday after suffering a third consecutive weekly decline.",
-      "date": "2026-12-28T08:50:03.934647+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-tumbles-after-trump-announces-strikes-on-cuba/58106"
     }
   ]
 }
