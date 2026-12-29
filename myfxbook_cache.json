@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-29T11:33:03.776548+00:00",
+  "fetched_at": "2026-12-29T15:00:25.876500+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Nissan Recalls Around 197K Vehicles Over Software Error Affecting Rearview Camera",
+      "description": "Nissan North America, Inc., affiliated to Japanese automaker Nissan Motor Co., Ltd., is recalling around 196,600 vehicles citing a software error affecting rearview camera, the National ?Highway Traffic Safety Administration or NHTSA announced. The recall of 196,617 vehicles involves certain 2026 Kicks and Sentra vehicles.",
+      "date": "2026-12-29T11:43:25.865170+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/nissan-recalls-around-197k-vehicles-over-software-error-affecting-rearview-camera/58154"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "GBP",
+      "title": "Pound Rises Against Majors",
+      "description": "The British pound strengthened against other major currencies in the European session on Tuesday.",
+      "date": "2026-12-29T11:08:25.866036+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/pound-rises-against-majors/58153"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-seen-higher-as-investors-shrug-off-us-cuba-tensions/58136"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Marginally Lower In Early Trade",
-      "description": "Indian shares were flat to slightly lower in early trade on Tuesday as investors digested weak industrial output data and monitored escalating geopolitical tensions following a U.S. military strike on Cuba.",
-      "date": "2026-12-29T03:10:04.303525+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-marginally-lower-in-early-trade/58134"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Markets Trading Mostly Higher",
-      "description": "Asian markets rise Tuesday on technology and defense strength despite weak U.S. lead. Australia's S&P/ASX 200 gains 0.67% on China tariff cut signals. Japan's Nikkei 225 advances 1.03%, South Korea's KOSPI climbs 1.5% on semiconductor buying.",
-      "date": "2026-12-29T02:18:05.593853+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-markets-trading-mostly-higher/58133"
     }
   ]
 }
