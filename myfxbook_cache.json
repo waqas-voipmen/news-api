@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T08:18:03.828585+00:00",
+  "fetched_at": "2026-12-29T08:33:04.445753+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Rises Against Majors",
+      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday.",
+      "date": "2026-12-29T07:24:04.439242+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/58141"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/japan-stock-market-may-see-continued-consolidation/58122"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "South Korea Shares May Extend Monday's Losses",
-      "description": "The South Korea stock market on Monday snapped the two-day winning streak in which it had collected more than 70 points or 1.4 percent. The KOSPI now sits just beneath the 5,140-point plateau and the losses may accelerate on Tuesday.",
-      "date": "2026-12-28T22:01:05.215974+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/south-korea-shares-may-extend-mondays-losses/58121"
     }
   ]
 }
