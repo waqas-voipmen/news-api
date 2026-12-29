@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T15:03:05.508770+00:00",
+  "fetched_at": "2026-12-29T19:48:11.253324+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Shares Finish Mixed, Little Changed",
+      "description": "The major European markets were stuck in neutral on Tuesday, opening slightly higher but hugging the line and finally finishing little changed and on oppositive sides.",
+      "date": "2026-12-29T17:01:11.217949+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-finish-mixed-little-changed/58157"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/australian-dollar-rises-against-majors/58141"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Seen Higher As Investors Shrug Off US-Cuba Tensions",
-      "description": "European stocks may open on a firm note on Tuesday as oil markets remain unmoved by the U.S.-Cuba conflict.",
-      "date": "2026-12-29T04:33:05.627630+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-seen-higher-as-investors-shrug-off-us-cuba-tensions/58136"
     }
   ]
 }

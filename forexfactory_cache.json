@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T15:03:15.284764+00:00",
+  "fetched_at": "2026-12-29T19:48:22.257748+00:00",
   "periods": {
     "week": [
       {
@@ -245,7 +245,7 @@
         "country": "USD",
         "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.5M",
         "previous": "0.8M",
         "source": "ForexFactory",
         "type": "calendar",
