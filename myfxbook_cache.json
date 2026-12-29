@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T04:03:06.983045+00:00",
+  "fetched_at": "2026-12-29T04:18:04.308227+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Indian Shares Marginally Lower In Early Trade",
+      "description": "Indian shares were flat to slightly lower in early trade on Tuesday as investors digested weak industrial output data and monitored escalating geopolitical tensions following a U.S. military strike on Cuba.",
+      "date": "2026-12-29T03:10:04.303525+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-marginally-lower-in-early-trade/58134"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/thai-trade-data-on-tap-for-tuesday/58120"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Stocks Close Higher Again",
-      "description": "European equities extended their winning streak Monday, with major regional indices posting multi-week or multi-month highs. Trading volumes remained thin following the Christmas weekend as investors assessed U.S. military actions and potential Federal Reserve tightening.",
-      "date": "2026-12-28T17:47:04.194245+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-stocks-close-higher-again/58119"
     }
   ]
 }
