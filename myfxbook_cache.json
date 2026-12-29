@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T09:33:05.870557+00:00",
+  "fetched_at": "2026-12-29T09:48:06.261926+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "European Shares Struggle For Direction In Lackluster Trade",
+      "description": "European stocks struggled for direction on Tuesday as rising geopolitical tensions and the U.S.-China chip rift curbed investor's appetite for risk.",
+      "date": "2026-12-29T08:42:06.252663+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-shares-struggle-for-direction-in-lackluster-trade/58146"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/hong-kong-stock-market-poised-to-open-under-water/58127"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Losing Streak May Continue For China Stock Market",
-      "description": "The China stock market has finished lower in two straight sessions, giving up more than 30 points or 0.8 percent along the way. The Shanghai Composite Index now sits just above the 3,550-point plateau and it's likely to open in the red again on Tuesday.",
-      "date": "2026-12-29T00:01:04.576627+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/losing-streak-may-continue-for-china-stock-market/58126"
     }
   ]
 }
