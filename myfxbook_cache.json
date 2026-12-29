@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T09:48:06.261926+00:00",
+  "fetched_at": "2026-12-29T10:03:06.244184+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "AUD",
+      "title": "Australian Dollar Rises Amid Risk-On Mood",
+      "description": "The Australian dollar strengthened against other major currencies in the European session on Tuesday, as European stocks traded higher as oil markets remain unmoved by the U.S.-Cuba conflict.",
+      "date": "2026-12-29T08:58:06.235167+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/australian-dollar-rises-amid-risk-on-mood/58148"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/lower-open-predicted-for-indonesia-stock-market/58128"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Hong Kong Stock Market Poised To Open Under Water",
-      "description": "The Hong Kong stock market on Monday halted the five-day winning streak in which it had accelerated  almost 820 points or 3.9 percent. The Hang Seng Index now sits just above the 22,380-point plateau and it's looking at a soft start again on Tuesday.",
-      "date": "2026-12-29T00:16:04.420830+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/hong-kong-stock-market-poised-to-open-under-water/58127"
     }
   ]
 }
