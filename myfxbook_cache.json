@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T23:03:06.578232+00:00",
+  "fetched_at": "2026-12-30T23:33:04.156802+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Malaysia Stock Market Due For Profit Taking",
+      "description": "The Malaysia stock market has finished higher in six straight sessions, improving more than 70 points or 4.7 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,580-point plateau although the rally may stall on Thursday.",
+      "date": "2026-12-30T22:21:04.151374+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/malaysia-stock-market-due-for-profit-taking/58204"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/spain-inflation-slows-to-6-month-low/58190"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares Reverse Early Gains Ahead Of Fed Minutes",
-      "description": "Indian shares reversed early gains to end lower on Wednesday as a stronger dollar in overseas markets along with rising U.S. Treasury yields on concerns about the outlook for rates overshadowed investor relief over easing oil prices.",
-      "date": "2026-12-30T09:32:19.708692+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-reverse-early-gains-ahead-of-fed-minutes/58189"
     }
   ]
 }
