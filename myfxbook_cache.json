@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T14:48:06.420415+00:00",
+  "fetched_at": "2026-12-30T15:03:06.025105+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Chicago Business Barometer Drops Much More Than Expected In December",
+      "description": "A report released by MNI Indicators on Wednesday showed its reading on Chicago-area business activity fell by much more than expected in the month of December. MNI Indicators said its Chicago business barometer slid to 53.9 in December from 57.4 in November. While a reading above 50 still indicates growth, economists had expected the index to show a more modest decrease to 56.0.",
+      "date": "2026-12-30T14:01:06.003703+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/chicago-business-barometer-drops-much-more-than-expected-in-december/58199"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-extend-gains-in-cautious-trade/58181"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Asian Shares Mixed As AI Worries Mount, Yields Climb",
-      "description": "Asian stocks turned in a mixed performance on Wednesday amid worries over the AI trade as well as rising U.S. Treasury yields on inflation concerns and expectations of increased government spending.",
-      "date": "2026-12-30T07:40:19.717333+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/asian-shares-mixed-as-ai-worries-mount-yields-climb/58179"
     }
   ]
 }
