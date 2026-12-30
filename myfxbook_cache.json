@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T22:33:08.853453+00:00",
+  "fetched_at": "2026-12-30T22:48:07.857712+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "China PMI Data Due On Thursday",
+      "description": "China will on Thursday release December results for its manufacturing, non-manufacturing and composite PMIs from the National Bureau of Statistics, highlighting a light day for Asia-Pacific economic activity. In November, their scores were 49.4, 49.7 and 50.0, respectively.",
+      "date": "2026-12-30T21:34:07.829888+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/china-pmi-data-due-on-thursday/58203"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-reverse-early-gains-ahead-of-fed-minutes/58189"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Prices Mixed Ahead Of Fed Minutes",
-      "description": "Gold prices were mixed on Wednesday as the U.S. dollar index held near a 22-month high and Treasury yields rose due to concerns over inflation and spending amid the escalation of international conflicts.",
-      "date": "2026-12-30T08:57:19.709668+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-prices-mixed-ahead-of-fed-minutes/58186"
     }
   ]
 }
