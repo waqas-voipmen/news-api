@@ -244,7 +244,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "53.9",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Crude Oil Inventories",
@@ -488,5 +489,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-30T14:45:15.031827+00:00"
 }
