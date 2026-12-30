@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T14:03:07.964166+00:00",
+  "fetched_at": "2026-12-30T14:33:04.729505+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "CAC 40 Edges Up Above The Flatline",
+      "description": "The CAC 40 benchmark remained insulated from global worries about the artificial intelligence trade, rising mildly on Wednesday amid thin year-end trading.",
+      "date": "2026-12-30T13:05:04.724887+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/cac-40-edges-up-above-the-flatline/58197"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/european-shares-likely-to-open-higher-ahead-of-fed-minutes/58175"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Indian Shares Rally As Oil Prices Dip",
-      "description": "Indian shares were sharply higher in early trade on Wednesday amid a drop in crude oil prices and lingering worries over the AI trade elsewhere across Asia.",
-      "date": "2026-12-30T03:32:19.719567+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-rally-as-oil-prices-dip/58174"
     }
   ]
 }
