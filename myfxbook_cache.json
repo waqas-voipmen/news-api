@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T21:48:11.730046+00:00",
+  "fetched_at": "2026-12-30T22:03:07.981599+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Crept Up As Fed's December MoM Presents A Hawkish Outlook",
+      "description": "The U.S. Dollar value ticked higher on Wednesday following the release of the minutes of December month's meeting of the U.S. Federal Reserve that showed that almost all the participants supported the idea of rate hikes in the coming months.",
+      "date": "2026-12-30T21:01:07.957318+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-crept-up-as-feds-december-mom-presents-a-hawkish-outlook/58202"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/gold-prices-mixed-ahead-of-fed-minutes/58186"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Prices Retreat Despite Fresh Houthi Strikes",
-      "description": "Oil prices traded lower on Wednesday after industry data showed a significant rise in U.S. stockpiles.",
-      "date": "2026-12-30T08:43:19.713106+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-prices-retreat-despite-fresh-houthi-strikes/58184"
     }
   ]
 }
