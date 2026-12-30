@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T20:18:15.106258+00:00",
+  "fetched_at": "2026-12-30T13:33:47.767927+00:00",
   "periods": {
     "week": [
       {
@@ -166,7 +166,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "8.5",
+        "actual_src": "fxstreet"
       },
       {
         "title": "Nationwide HPI m/m",
@@ -178,7 +179,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-0.4%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "KOF Economic Barometer",
@@ -186,11 +188,12 @@
         "date": "2026-12-30T03:00:00-05:00",
         "impact": "Low",
         "forecast": "105.6",
-        "previous": "106.1",
+        "previous": "105.4",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "103.9",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Spanish Flash CPI y/y",
@@ -202,7 +205,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.5%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "M3 Money Supply y/y",
@@ -214,7 +218,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "2.9%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Private Loans y/y",
@@ -226,7 +231,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "3.0%",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Chicago PMI",
@@ -245,7 +251,7 @@
         "country": "USD",
         "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-0.5M",
+        "forecast": "0.5M",
         "previous": "0.8M",
         "source": "ForexFactory",
         "type": "calendar",
@@ -331,7 +337,7 @@
         "country": "USD",
         "date": "2026-12-31T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-92B",
         "previous": "-101B",
         "source": "ForexFactory",
         "type": "calendar",
