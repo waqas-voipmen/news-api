@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-30T15:03:06.025105+00:00",
+  "fetched_at": "2026-12-30T21:40:19.322842+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "European Markets Finish With Modest Gains",
+      "description": "The major European markets finished with modest gains on Wednesday, making back some of what they had given up in the previous session.",
+      "date": "2026-12-30T19:22:19.310531+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/european-markets-finish-with-modest-gains/58201"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
+      "description": "In the minutes of its December monetary policy meeting, the Federal Reserve on Wednesday revealed that \"almost all\" participants judged the further interest rate hikes would likely be appropriate. The minutes said some participants noted they had raised their assessments of the appropriate policy rate path relative to their September projection.",
+      "date": "2026-12-30T18:14:19.312320+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes/58200"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/oil-prices-retreat-despite-fresh-houthi-strikes/58184"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "UK House Prices To Increase 1% Next Year: Nationwide",
-      "description": "UK house prices are expected to rise by a 'modest 1 percent' next year as the housing market remains subdued in the near term due to elevated mortgage rates and soft buyer enquiries, Nationwide Building Society said on Wednesday. Nationwide's Chief Economist Robert Gardner expects the Bank Rate to rise a little further as the Bank of England seeks to contain the inflationary consequences of the",
-      "date": "2026-12-30T08:21:19.714290+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/uk-house-prices-to-increase-1-next-year-nationwide/58182"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "European Shares Extend Gains In Cautious Trade",
-      "description": "European stocks were flat to slightly higher on Wednesday as oil prices fell despite fresh Houthi strikes and investors waited for minutes from the Federal Reserve's December meeting for additional clues on the Fed's rate trajectory.",
-      "date": "2026-12-30T08:17:19.715739+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-extend-gains-in-cautious-trade/58181"
     }
   ]
 }

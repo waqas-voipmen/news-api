@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T15:03:13.880351+00:00",
+  "fetched_at": "2026-12-30T21:40:31.760955+00:00",
   "periods": {
     "week": [
       {
@@ -257,7 +257,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "5.0M",
+        "actual_src": "forexfactory"
       },
       {
         "title": "FOMC Meeting Minutes",
