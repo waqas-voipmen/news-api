@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-30T14:33:04.729505+00:00",
+  "fetched_at": "2026-12-30T14:48:06.420415+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "FTSE 100 Extends Gains",
+      "description": "The FTSE 100 benchmark firmed up on Wednesday, extending its winning streak for the eighth session. The improving risk appetite in the meanwhile weakened the demand for safe-haven government bonds.",
+      "date": "2026-12-30T13:40:06.412427+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/ftse-100-extends-gains/58198"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/asian-shares-mixed-as-ai-worries-mount-yields-climb/58179"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "European Shares Likely To Open Higher Ahead Of Fed Minutes",
-      "description": "European stocks may open on a firm note on Wednesday as investors react to falling crude oil prices and await the release of minutes from the Federal Reserve's December meeting later in the day for directional cues.",
-      "date": "2026-12-30T04:43:19.718492+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/european-shares-likely-to-open-higher-ahead-of-fed-minutes/58175"
     }
   ]
 }
