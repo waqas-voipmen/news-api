@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-31T00:03:04.653903+00:00",
+  "fetched_at": "2026-12-31T00:18:04.258462+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Singapore Stock Market May Extend Wednesday's Losses",
+      "description": "The Singapore stock market on Wednesday ended the seven-day winning streak in which it had climbed more than 200 points or 4.3 percent. The Straits Times Index now sits just beneath the 4,860-point plateau and it may take further damage on Thursday.",
+      "date": "2026-12-30T23:05:04.254423+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/singapore-stock-market-may-extend-wednesdays-losses/58205"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/pound-slides-against-majors/58191"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "Spain Inflation Slows To 6-Month Low",
-      "description": "Spain's consumer price inflation slowed to a six-month low in December, flash data from the statistical office INE showed on Wednesday. Consumer prices grew 3.5 percent on a yearly basis in December, which was the weakest since June. Prices were expected to rise 3.7 percent after climbing 4.0 percent in the previous month.",
-      "date": "2026-12-30T09:40:19.707134+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/spain-inflation-slows-to-6-month-low/58190"
     }
   ]
 }
