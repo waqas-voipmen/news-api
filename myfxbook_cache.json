@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-31T02:33:03.978041+00:00",
+  "fetched_at": "2026-12-31T02:48:04.335203+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Set For Muted Opening",
+      "description": "Indian shares are seen opening largely unchanged on Thursday as investors weigh volatile oil prices and growing uncertainty around the AI trade against expectations of further interest rate hikes by the U.S. Federal Reserve. Global cues remain unfavorable on the last trading session of 2026.",
+      "date": "2026-12-31T01:39:04.331068+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-set-for-muted-opening/58210"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-edges-up-above-the-flatline/58197"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
-      "description": "The euro declined against its major counterparts during Wednesday's European session, as the European Central Bank's tightening cycle appeared to be approaching its peak.",
-      "date": "2026-12-30T11:40:19.702334+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/euro-slides-amid-rising-ecb-tightening-french-fiscal-worries-loom/58194"
     }
   ]
 }
