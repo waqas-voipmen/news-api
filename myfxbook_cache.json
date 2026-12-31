@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-31T01:03:04.326424+00:00",
+  "fetched_at": "2026-12-31T01:18:04.404142+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Rally May Stall For China Stock Market",
+      "description": "The China stock market has tracked higher in back-to-back sessions, advancing almost 30 points or 0.8 percent along the way. The Shanghai Composite Index now sits just above the 3,580-point plateau although it's likely to open under pressure on Thursday.",
+      "date": "2026-12-31T00:05:04.400194+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/rally-may-stall-for-china-stock-market/58208"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/dax-extends-gains/58193"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "Euro Slides Against Majors",
-      "description": "The euro weakened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-30T11:08:19.704855+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/euro-slides-against-majors/58192"
     }
   ]
 }
