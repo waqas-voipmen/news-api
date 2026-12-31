@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-31T01:18:04.404142+00:00",
+  "fetched_at": "2026-12-31T01:33:03.990554+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Win Streak May End For Hong Kong Stock Market",
+      "description": "The Hong Kong stock market has moved higher in two straight sessions, advancing more than 440 points or 1.9 percent in that span. The Hang Seng Index now sits just above the 22,720-point plateau although it's likely to open in the red on Thursday.",
+      "date": "2026-12-31T00:20:03.986556+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/win-streak-may-end-for-hong-kong-stock-market/58209"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/euro-slides-amid-rising-ecb-tightening-french-fiscal-worries-loom/58194"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "EUR",
-      "title": "DAX Extends Gains",
-      "description": "Positive sentiment prevails in German stock markets helping the DAX extend its winning streak to the best since May 2025. The benchmark of performance of the 40 largest companies listed on the Frankfurt Stock Exchange is currently trading firmly above the flatline, outperforming most other European peers.",
-      "date": "2026-12-30T11:12:19.703689+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/dax-extends-gains/58193"
     }
   ]
 }
