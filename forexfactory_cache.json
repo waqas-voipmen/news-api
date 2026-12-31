@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T03:48:10.453952+00:00",
+  "fetched_at": "2026-12-31T19:48:20.656611+00:00",
   "periods": {
     "week": [
       {
@@ -330,11 +330,12 @@
         "date": "2026-12-31T08:30:00-05:00",
         "impact": "Low",
         "forecast": "188K",
-        "previous": "181K",
+        "previous": "182K",
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "188K",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Natural Gas Storage",
@@ -346,7 +347,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "-79B",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Bank Holiday",
