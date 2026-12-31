@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-31T00:33:04.509958+00:00",
+  "fetched_at": "2026-12-31T00:48:03.918757+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Taiwan Stock Market May Run Out Of Steam On Thursday",
+      "description": "The Taiwan stock market has finished higher in two straight trading days, advancing more than 1,300 points or 3.2 percent along the way. The Taiwan Stock Exchange now sits just above the 39,075-point plateau although it figures to head south again on Thursday.",
+      "date": "2026-12-30T23:35:03.914943+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/taiwan-stock-market-may-run-out-of-steam-on-thursday/58207"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/euro-slides-against-majors/58192"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "GBP",
-      "title": "Pound Slides Against Majors",
-      "description": "The British pound weakened against other major currencies in the European session on Wednesday.",
-      "date": "2026-12-30T10:48:19.706023+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/pound-slides-against-majors/58191"
     }
   ]
 }
