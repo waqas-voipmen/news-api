@@ -295,7 +295,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "49.5",
+        "actual_src": "forexfactory"
       },
       {
         "title": "Non-Manufacturing PMI",
@@ -307,7 +308,8 @@
         "source": "ForexFactory",
         "type": "calendar",
         "link": null,
-        "actual": ""
+        "actual": "50.0",
+        "actual_src": "forexfactory"
       },
       {
         "title": "German Bank Holiday",
@@ -490,5 +492,6 @@
         "actual": ""
       }
     ]
-  }
+  },
+  "actuals_at": "2026-12-31T01:31:13.314973+00:00"
 }
