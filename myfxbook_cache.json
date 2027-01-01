@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-31T20:33:05.837975+00:00",
+  "fetched_at": "2027-01-01T03:33:03.946835+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Indian Shares Look Headed For Weak Start",
+      "description": "Indian shares poised for weak start Friday as crude oil jumps over 5% amid inflation concerns and expected Federal Reserve rate hikes in 2027. Corporate newsflow includes NCC's ?1,760 crore order win and Lupin's Vortioxetine US launch.",
+      "date": "2027-01-01T02:07:03.940560+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/indian-shares-look-headed-for-weak-start/58238"
+    },
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "USD",
+      "title": "U.S. Dollar Advances Amid Reports Hinting At Possible U.S. Attacks On Iran",
+      "description": "The U.S. Dollar value moved higher on Thursday as inflation concerns resurfaced following reports hinting at the possibility of fresh U.S. military strikes on Iran. In addition, increasing expectations of a potential January interst rate hike in the U.S. supported the dollar.",
+      "date": "2026-12-31T21:04:03.941936+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/us-dollar-advances-amid-reports-hinting-at-possible-us-attacks-on-iran/58237"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -132,30 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/cac-40-drifts-lower-in-cautious-trade/58225"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "XAU",
-      "title": "Gold Edges Higher On New Year's Eve",
-      "description": "Gold prices traded higher in thin trade on Thursday ahead of the New Year holiday period.",
-      "date": "2026-12-31T08:42:08.516831+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/gold-edges-higher-on-new-years-eve/58223"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "WTI",
-      "title": "Oil Prices Surge On Fears Of Fresh US Attack On Iran",
-      "description": "Oil prices soared on Thursday following reports that U.S. President Doanld Trump was considering fresh attacks on Iran.",
-      "date": "2026-12-31T08:20:08.517815+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/oil-prices-surge-on-fears-of-fresh-us-attack-on-iran/58221"
     }
   ]
 }
