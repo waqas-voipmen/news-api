@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T06:03:06.655792+00:00",
+  "fetched_at": "2027-01-01T06:18:08.722151+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Sensex, Nifty Recover After Sharp Early Setback; Cupid Soars Nearly 13%",
+      "description": "Indian equity markets recovered early losses Friday as investors bought at lower levels, though trading remained thin during global New Year holidays. Oil prices and geopolitical tensions weighed on sentiment.",
+      "date": "2027-01-01T05:12:08.712507+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/sensex-nifty-recover-after-sharp-early-setback-cupid-soars-nearly-13/58239"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/indian-shares-end-higher-on-final-trading-day-of-2026/58227"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "CAC 40 Drifts Lower In Cautious Trade",
-      "description": "French equities retreated Thursday as the final trading session of 2026 saw investors hesitant ahead of the New Year weekend. The CAC 40 benchmark dropped 0.64% amid cyberattack concerns, AI trade uncertainty, and Federal Reserve tightening.",
-      "date": "2026-12-31T09:12:08.515464+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/cac-40-drifts-lower-in-cautious-trade/58225"
     }
   ]
 }
