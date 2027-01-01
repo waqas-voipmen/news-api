@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T10:48:08.363617+00:00",
+  "fetched_at": "2027-01-01T11:18:04.571969+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "WTI",
+      "title": "Sensex, Nifty Close Weak After Volatile Session",
+      "description": "Indian equity benchmarks declined on Friday, the first trading day of 2027, as rising oil prices, AI trade uncertainty, and expectations of Federal Reserve rate hikes pressured sentiment. The Sensex fell 0.12% while Nifty50 dropped 0.14%.",
+      "date": "2027-01-01T09:59:04.568439+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/sensex-nifty-close-weak-after-volatile-session/58241"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/nz-dollar-falls-against-majors/58229"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "General",
-      "title": "FTSE 100 Down Slightly Despite Mining Strength",
-      "description": "U.K.'s equity benchmark FTSE 100 retreated after a positive start on Thursday as investors made cautious moves in the shortened trading session. Strong gains in the mining sector limited market's downside.",
-      "date": "2026-12-31T09:34:08.512965+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/ftse-100-down-slightly-despite-mining-strength/58228"
     }
   ]
 }
