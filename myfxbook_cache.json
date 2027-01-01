@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T06:48:14.315102+00:00",
+  "fetched_at": "2027-01-01T08:47:14.820616+00:00",
   "events": [
+    {
+      "source": "Myfxbook",
+      "type": "news",
+      "country": "General",
+      "title": "Oculis' Licaminlimab Fails To Meet Primary Endpoint In Phase 3 Dry Eye Disease Trial; Stock Down",
+      "description": "Oculis Holding AG (OCS) announced that its PREDICT-1 registrational trial evaluating Licaminlimab, an investigational eye drop for dry eye disease, failed to meet its primary and key secondary endpoints.",
+      "date": "2027-01-01T07:19:14.807746+00:00",
+      "impact": "News",
+      "forecast": "",
+      "previous": "",
+      "link": "https://www.myfxbook.com/news/oculis-licaminlimab-fails-to-meet-primary-endpoint-in-phase-3-dry-eye-disease-trial-stock-down/58240"
+    },
     {
       "source": "Myfxbook",
       "type": "news",
@@ -144,18 +156,6 @@
       "forecast": "",
       "previous": "",
       "link": "https://www.myfxbook.com/news/ftse-100-down-slightly-despite-mining-strength/58228"
-    },
-    {
-      "source": "Myfxbook",
-      "type": "news",
-      "country": "USD",
-      "title": "Indian Shares End Higher On Final Trading Day Of 2026",
-      "description": "Indian shares closed Thursday's session higher despite weak cues from global markets, selling by foreign investors and expectations of additional rate hikes by the U.S. Federal Reserve in 2027.",
-      "date": "2026-12-31T09:26:08.514168+00:00",
-      "impact": "News",
-      "forecast": "",
-      "previous": "",
-      "link": "https://www.myfxbook.com/news/indian-shares-end-higher-on-final-trading-day-of-2026/58227"
     }
   ]
 }
